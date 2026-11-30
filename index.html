@@ -19,7 +19,7 @@
   --volt:#c8ff2e;--volt-soft:rgba(200,255,46,.12);--hot:#ff4d6d;
   --r:20px;--ease:cubic-bezier(.2,.8,.2,1);
 }
-*{box-sizing:border-box}html{scroll-behavior:smooth}
+*{box-sizing:border-box}html{scroll-behavior:smooth}[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
@@ -209,19 +209,63 @@ section{padding:120px 0 0}
 .gal-frame{border-radius:18px;padding:10px;background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px solid var(--line2)}
 .gal-frame img{width:100%;height:auto;aspect-ratio:1360/880;object-fit:cover;object-position:top;border-radius:10px;transition:opacity .25s}
 
+/* ===== promoções ===== */
+.navlinks a.promo{color:#ffe600;display:inline-flex;align-items:center;gap:6px}
+.navlinks a.promo::before{content:"";width:7px;height:7px;border-radius:50%;background:#ffe600;box-shadow:0 0 10px #ffe600;animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.3}}
+.promo-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+.promo-head .sh{margin-bottom:0}
+.promo-stats{display:flex;gap:10px;flex-wrap:wrap}
+.pstat{padding:12px 16px;border-radius:14px;background:var(--s1);border:1px solid var(--line);min-width:120px}
+.pstat b{display:block;font:700 22px "JetBrains Mono",monospace;color:#ffe600}
+.pstat span{font-size:12px;color:var(--muted)}
+.ticker{overflow:hidden;border-radius:14px;background:#ffe600;color:#1d1f4d;margin-bottom:22px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.ticker .tt{display:inline-flex;gap:34px;padding:11px 0;white-space:nowrap;animation:mq 46s linear infinite;font:700 14px Inter}
+.ticker:hover .tt{animation-play-state:paused}
+.ticker a{display:inline-flex;gap:8px;align-items:center}.ticker a b{background:#1d1f4d;color:#ffe600;border-radius:99px;padding:1px 8px;font-size:12px}
+.spot{display:grid;grid-template-columns:1.05fr 1fr;border-radius:26px;overflow:hidden;border:1px solid rgba(255,230,0,.35);background:var(--s1);margin-bottom:22px;position:relative;box-shadow:0 40px 120px -50px rgba(255,230,0,.35)}
+.spot .pic{background:#fff;display:grid;place-items:center;position:relative;min-height:340px;overflow:hidden}
+.spot .pic img{max-width:78%;max-height:300px;object-fit:contain;transition:transform .6s var(--ease)}
+.spot:hover .pic img{transform:scale(1.06) rotate(-1deg)}
+.spot .burst{position:absolute;top:22px;left:22px;width:96px;height:96px;border-radius:50%;background:#00a650;color:#fff;display:grid;place-items:center;text-align:center;font:800 26px/1 Unbounded,sans-serif;transform:rotate(-12deg);box-shadow:0 10px 30px rgba(0,166,80,.45)}
+.spot .burst small{display:block;font:700 11px Inter;letter-spacing:.1em}
+.spot .info{padding:38px;display:flex;flex-direction:column;gap:12px;justify-content:center}
+.spot .lbl{font:600 12px "JetBrains Mono",monospace;color:#ffe600;text-transform:uppercase;letter-spacing:.14em}
+.spot h3{font-size:clamp(22px,2.4vw,30px);line-height:1.15}
+.spot p{color:var(--muted);margin:0;font-size:16px}
+.spot .pr s{color:var(--dim);font:500 16px "JetBrains Mono",monospace}
+.spot .pr b{display:block;font:800 44px/1.05 Unbounded,sans-serif;letter-spacing:-.03em}
+.save{display:inline-flex;align-self:flex-start;align-items:center;gap:6px;padding:5px 12px;border-radius:99px;background:rgba(0,166,80,.14);color:#4ade80;font:700 13px Inter}
+.mlbtn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 26px;border-radius:14px;background:#ffe600;color:#1d1f4d;font:800 16px Inter;transition:transform .2s var(--ease),box-shadow .2s;box-shadow:0 14px 36px -14px rgba(255,230,0,.8)}
+.mlbtn:hover{transform:translateY(-2px);box-shadow:0 0 0 6px rgba(255,230,0,.15),0 18px 40px -12px rgba(255,230,0,.9)}
+.mlbtn svg{width:18px;height:18px}
+.ptools{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:16px}
+.pchips{display:flex;gap:8px;flex-wrap:wrap}
+.pchip{padding:8px 14px;border-radius:99px;border:1px solid var(--line2);background:none;color:var(--muted);font-weight:600;font-size:14px;cursor:pointer;transition:all .2s}
+.pchip:hover{color:var(--text)}
+.pchip[aria-pressed=true]{background:#ffe600;color:#1d1f4d;border-color:#ffe600}
+.pchip i{font-style:normal;opacity:.6;margin-left:4px;font-size:12px}
+.psort{height:40px;border-radius:11px;background:var(--s1);border:1px solid var(--line2);color:var(--text);padding:0 12px;font:600 14px Inter}
 .offers{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.offer{background:var(--s1);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .3s var(--ease),border-color .3s}
-.offer:hover{transform:translateY(-4px);border-color:#ffe600}
-.offer .img{aspect-ratio:1/1;background:#fff;display:grid;place-items:center;position:relative}
-.offer .img img{max-height:82%;max-width:82%;object-fit:contain}
-.offer .off{position:absolute;top:12px;right:12px;background:#00a650;color:#fff;font:700 13px Inter;padding:4px 10px;border-radius:99px}
-.offer .flag{position:absolute;top:12px;left:12px;background:#000;color:var(--volt);font:600 12px Inter;padding:4px 10px;border-radius:99px}
-.offer .body{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
-.offer .cat{font:600 11px "JetBrains Mono",monospace;color:var(--volt);text-transform:uppercase;letter-spacing:.1em}
+.offer{background:var(--s1);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .35s var(--ease),border-color .3s,box-shadow .3s;animation:cardIn .5s var(--ease) both}
+@keyframes cardIn{from{opacity:0;transform:translateY(18px) scale(.98)}}
+.offer:hover{transform:translateY(-6px);border-color:rgba(255,230,0,.6);box-shadow:0 24px 60px -30px rgba(255,230,0,.45)}
+.offer .img{aspect-ratio:1/1;background:#fff;display:grid;place-items:center;position:relative;overflow:hidden}
+.offer .img img{max-height:80%;max-width:80%;object-fit:contain;transition:transform .5s var(--ease)}
+.offer:hover .img img{transform:scale(1.07)}
+.offer .off{position:absolute;top:12px;right:12px;background:#00a650;color:#fff;font:800 13px Inter;padding:5px 10px;border-radius:99px}
+.offer .flag{position:absolute;top:12px;left:12px;background:#0a0a0a;color:#ffe600;font:700 11px Inter;padding:5px 10px;border-radius:99px;letter-spacing:.04em}
+.offer .body{padding:16px;display:flex;flex-direction:column;gap:7px;flex:1}
+.offer .cat{font:600 11px "JetBrains Mono",monospace;color:#ffe600;text-transform:uppercase;letter-spacing:.1em}
 .offer h3{font:600 15px/1.35 Inter,sans-serif;letter-spacing:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.offer .price{margin-top:auto;padding-top:6px}.offer s{color:var(--dim);font-size:13px;display:block}
-.offer .price b{font:700 22px "JetBrains Mono",monospace}
-.offer .ml{margin-top:10px;height:42px;border-radius:12px;background:#ffe600;color:#2d3277;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:14px}
+.offer .ds{margin:0;color:var(--muted);font-size:13px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.offer .price{margin-top:auto;padding-top:8px}.offer s{color:var(--dim);font:500 13px "JetBrains Mono",monospace;display:block}
+.offer .price b{font:700 24px "JetBrains Mono",monospace}
+.offer .save{margin-top:2px}
+.offer .ml{margin-top:10px;height:44px;border-radius:12px;background:#ffe600;color:#1d1f4d;font-weight:800;display:flex;align-items:center;justify-content:center;gap:8px;font-size:14px;transition:filter .2s}
+.offer:hover .ml{filter:brightness(1.05)}
+@media(max-width:1020px){.spot{grid-template-columns:1fr}.spot .pic{min-height:260px}}
+@media(max-width:640px){.spot .info{padding:24px}.spot .pr b{font-size:34px}}
 .note{color:var(--dim);font-size:13px;text-align:center;margin-top:18px}
 
 .dl{position:relative;margin-top:130px;border-radius:32px;padding:80px 40px;text-align:center;overflow:hidden;background:#0a0b0e;border:1px solid var(--line2)}
@@ -276,7 +320,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 
 <nav id="nav"><div class="wrap">
   <a class="brand" href="#"><i><svg><use href="#pulse"/></svg></i>Pulsar</a>
-  <div class="navlinks"><a href="#demo">Antes × depois</a><a href="#app">Teste o app</a><a href="#inputlag">Input lag</a><a href="#recursos">Recursos</a><a href="#ofertas" id="nav-ofertas" hidden>Ofertas</a><a href="#faq">Dúvidas</a></div>
+  <div class="navlinks"><a href="#demo">Antes × depois</a><a href="#app">Teste o app</a><a href="#inputlag">Input lag</a><a href="#recursos">Recursos</a><a href="#ofertas" id="nav-ofertas" class="promo" hidden>Promoções</a><a href="#faq">Dúvidas</a></div>
   <a class="btn volt sm" href="#baixar"><svg><use href="#dl"/></svg>Baixar grátis</a>
 </div></nav>
 
@@ -289,6 +333,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
       <a class="btn volt xl" href="#baixar"><svg><use href="#win"/></svg>Baixar para Windows</a>
       <a class="btn xl" href="#demo">Ver na prática</a>
     </div>
+    <a href="#ofertas" id="hero-promo" hidden style="display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:9px 16px;border-radius:99px;background:rgba(255,230,0,.1);border:1px solid rgba(255,230,0,.35);color:#ffe600;font-weight:600;font-size:14px">🔥 Promoções de setup no Mercado Livre: até <b>0%</b> OFF →</a>
     <div class="trust"><span><svg><use href="#ck"/></svg>100% grátis</span><span><svg><use href="#ck"/></svg>Sem conta</span><span><svg><use href="#ck"/></svg>Tudo reversível</span><span><svg><use href="#ck"/></svg>Seguro p/ anti-cheat</span></div>
   </div>
 
@@ -434,9 +479,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 </div></section>
 
 <section id="ofertas" hidden><div class="wrap">
-  <div class="sh"><span class="eyebrow">Ofertas</span><h2>Upgrades com <span class="volt">preço bom</span></h2><p>Periféricos e peças selecionados no Mercado Livre.</p></div>
+  <div class="promo-head">
+    <div class="sh"><span class="eyebrow" style="color:#ffe600">Promoções</span><h2>Upgrade no setup, <span style="color:#ffe600">preço de promoção</span></h2><p>Monitores, periféricos, notebooks e peças escolhidos a dedo no Mercado Livre.</p></div>
+    <div class="promo-stats"><div class="pstat"><b id="ps-n">0</b><span>ofertas no ar</span></div><div class="pstat"><b id="ps-max">0%</b><span>maior desconto</span></div><div class="pstat"><b id="ps-upd">–</b><span>atualizado em</span></div></div>
+  </div>
+  <div class="ticker" aria-hidden="true"><div class="tt" id="ticker"></div></div>
+  <div id="spot"></div>
+  <div class="ptools"><div class="pchips" id="pchips" role="group" aria-label="Filtrar por categoria"></div>
+    <select class="psort" id="psort" aria-label="Ordenar ofertas"><option value="off">Maior desconto</option><option value="low">Menor preço</option><option value="high">Maior preço</option></select></div>
   <div class="offers" id="offers"></div>
-  <p class="note">Links de afiliado do Mercado Livre: comprando por eles o Pulsar recebe uma pequena comissão, sem custo extra para você. Preços e estoque podem mudar.</p>
+  <p class="note">Links de afiliado do Mercado Livre: comprando por eles o Pulsar recebe uma pequena comissão, sem custo extra para você. Preços e estoque podem mudar no site do Mercado Livre.</p>
 </div></section>
 
 <div class="wrap" id="baixar"><div class="dl reveal">
@@ -673,15 +725,49 @@ $$('.gtab').forEach((t) => t.addEventListener('click', () => {
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const brl = (n) => Number(n).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
 const okLink = (u) => { try { const x = new URL(u); return x.protocol === 'https:' && /(^|\.)(mercadolivre\.com\.br|mercadolibre\.com|meli\.la)$/i.test(x.hostname); } catch { return false; } };
+/* ===== promoções ===== */
+const okImg = (u) => { try { const x = new URL(u); return x.protocol === 'https:' && /(^|\.)mlstatic\.com$/i.test(x.hostname); } catch { return false; } };
+const offPct = (o) => (o.precoAntigo > o.preco ? Math.round((1 - o.preco / o.precoAntigo) * 100) : 0);
+const extIco = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>';
 fetch('ofertas.json?t=' + Date.now()).then((r) => r.json()).then((d) => {
-  const list = (d.ofertas || []).filter((o) => okLink(o.link)).sort((a, b) => (b.destaque ? 1 : 0) - (a.destaque ? 1 : 0)).slice(0, 8);
-  if (!list.length) return;
-  $('#offers').innerHTML = list.map((o) => {
-    const off = o.precoAntigo > o.preco ? Math.round((1 - o.preco / o.precoAntigo) * 100) : 0;
-    return `<a class="offer" href="${esc(o.link)}" target="_blank" rel="sponsored noopener"><div class="img">${o.imagem ? `<img src="${esc(o.imagem)}" alt="" loading="lazy">` : ''}${o.destaque ? '<span class="flag">Destaque</span>' : ''}${off ? `<span class="off">-${off}%</span>` : ''}</div>
-      <div class="body"><div class="cat">${esc(o.categoria)}</div><h3>${esc(o.titulo)}</h3><div class="price">${o.precoAntigo ? `<s>${brl(o.precoAntigo)}</s>` : ''}${o.preco ? `<b>${brl(o.preco)}</b>` : ''}</div><div class="ml">Ver no Mercado Livre</div></div></a>`;
-  }).join('');
+  const all = (d.ofertas || []).filter((o) => okLink(o.link) && o.titulo && o.preco);
+  if (!all.length) return;
+  all.forEach((o) => { o._off = offPct(o); o._img = okImg(o.imagem) ? o.imagem : ''; });
+  // números do topo
+  $('#ps-n').textContent = all.length;
+  $('#ps-max').textContent = Math.max(...all.map((o) => o._off)) + '%';
+  if (d.atualizado) $('#ps-upd').textContent = new Date(d.atualizado + 'T12:00:00').toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' });
+  // faixa rolando
+  const tick = all.filter((o) => o._off).map((o) => `<a href="${esc(o.link)}" target="_blank" rel="sponsored noopener">🔥 ${esc(o.titulo.split(/[,|-]/)[0].slice(0, 46))} <b>-${o._off}%</b></a>`).join('');
+  $('#ticker').innerHTML = tick + tick;
+  // destaque principal: maior desconto entre os marcados como destaque
+  const top = [...all].sort((a, b) => (b.destaque ? 1 : 0) - (a.destaque ? 1 : 0) || b._off - a._off)[0];
+  $('#spot').innerHTML = `<a class="spot" href="${esc(top.link)}" target="_blank" rel="sponsored noopener">
+    <div class="pic">${top._img ? `<img src="${esc(top._img)}" alt="${esc(top.titulo)}">` : ''}${top._off ? `<div class="burst"><div>-${top._off}%<small>OFF</small></div></div>` : ''}</div>
+    <div class="info"><div class="lbl">⚡ Oferta em destaque · ${esc(top.categoria || '')}</div><h3>${esc(top.titulo)}</h3>${top.descricao ? `<p>${esc(top.descricao)}</p>` : ''}
+      <div class="pr">${top.precoAntigo ? `<s>${brl(top.precoAntigo)}</s>` : ''}<b>${brl(top.preco)}</b></div>
+      ${top.precoAntigo > top.preco ? `<span class="save">Você economiza ${brl(top.precoAntigo - top.preco)}</span>` : ''}
+      <span class="mlbtn">Ver oferta no Mercado Livre ${extIco}</span></div></a>`;
+  // filtros e ordenação
+  const cats = [...new Set(all.map((o) => o.categoria).filter(Boolean))];
+  let cat = 'Todas'; let sort = 'off';
+  const chips = () => { $('#pchips').innerHTML = ['Todas', ...cats].map((c) => `<button class="pchip" aria-pressed="${c === cat}" data-c="${esc(c)}">${esc(c)}<i>${c === 'Todas' ? all.length : all.filter((o) => o.categoria === c).length}</i></button>`).join(''); };
+  const grid = () => {
+    let list = all.filter((o) => o !== top && (cat === 'Todas' || o.categoria === cat));
+    if (cat !== 'Todas' && top.categoria === cat) list = [top, ...list];
+    list.sort(sort === 'low' ? (a, b) => a.preco - b.preco : sort === 'high' ? (a, b) => b.preco - a.preco : (a, b) => b._off - a._off);
+    $('#offers').innerHTML = list.map((o, i) => `<a class="offer" href="${esc(o.link)}" target="_blank" rel="sponsored noopener" style="animation-delay:${Math.min(i, 8) * 45}ms">
+      <div class="img">${o._img ? `<img src="${esc(o._img)}" alt="" loading="lazy">` : ''}${o.destaque ? '<span class="flag">DESTAQUE</span>' : ''}${o._off ? `<span class="off">-${o._off}%</span>` : ''}</div>
+      <div class="body"><div class="cat">${esc(o.categoria || '')}</div><h3>${esc(o.titulo)}</h3>${o.descricao ? `<p class="ds">${esc(o.descricao)}</p>` : ''}
+        <div class="price">${o.precoAntigo ? `<s>${brl(o.precoAntigo)}</s>` : ''}<b>${brl(o.preco)}</b></div>
+        ${o.precoAntigo > o.preco ? `<span class="save">Economize ${brl(o.precoAntigo - o.preco)}</span>` : ''}
+        <div class="ml">Ver no Mercado Livre</div></div></a>`).join('') || '<p class="note">Nenhuma oferta nesta categoria.</p>';
+  };
+  $('#pchips').addEventListener('click', (e) => { const b = e.target.closest('[data-c]'); if (!b) return; cat = b.dataset.c; chips(); grid(); });
+  $('#psort').addEventListener('change', (e) => { sort = e.target.value; grid(); });
+  chips(); grid();
   $('#ofertas').hidden = false; $('#nav-ofertas').hidden = false;
+  const hp = $('#hero-promo'); if (hp) { hp.querySelector('b').textContent = $('#ps-max').textContent; hp.hidden = false; }
 }).catch(() => {});
 fetch('versao.json?t=' + Date.now()).then((r) => r.json()).then((v) => $$('.ver').forEach((e) => (e.textContent = v.versao))).catch(() => {});
 </script>
