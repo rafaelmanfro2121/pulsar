@@ -168,7 +168,7 @@ section{padding:120px 0 0}
 .gauge{display:grid;grid-template-columns:240px 1fr;gap:24px;align-items:center}
 .gauge>svg{width:240px;height:150px;max-width:100%}
 .netm{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.netm div{background:var(--s2);border:1px solid var(--line);border-radius:12px;padding:12px}
+.netm>div{background:var(--s2);border:1px solid var(--line);border-radius:12px;padding:12px;min-width:0}
 .netm .l{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
 .netm .v{font:700 22px "JetBrains Mono",monospace}
 .timeline{display:grid;gap:10px;margin-top:16px}
@@ -294,7 +294,7 @@ footer{margin-top:120px;border-top:1px solid var(--line);padding:44px 0 60px;col
 footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 
 @media(max-width:1020px){.hero-grid,.react-wrap,.gal{grid-template-columns:1fr}.feat{grid-template-columns:1fr 1fr}.nums,.cmp-legend,.steps{grid-template-columns:1fr 1fr}.offers{grid-template-columns:1fr 1fr}.navlinks{display:none}.mock{grid-template-columns:1fr}.mock-side{display:flex;overflow-x:auto;gap:6px;border-right:0;border-bottom:1px solid var(--line)}.mock-side .b{display:none}.mtab{white-space:nowrap;width:auto}.gal-tabs{grid-template-columns:repeat(3,1fr)}.cmp{aspect-ratio:16/9}}
-@media(max-width:640px){.feat,.nums,.offers,.steps,.cmp-legend{grid-template-columns:1fr}.fc.wide{grid-column:auto}.sim-action{flex-direction:column}.term{height:64px}.gauge{grid-template-columns:1fr}.gal-tabs{grid-template-columns:1fr 1fr}.dl{padding:56px 20px}nav .btn{display:none}.netm{grid-template-columns:1fr}.metric .v{font-size:18px}}
+@media(max-width:640px){.feat,.nums,.offers,.steps,.cmp-legend{grid-template-columns:1fr}.fc.wide{grid-column:auto}.sim-action{flex-direction:column}.term{height:64px}.gauge{grid-template-columns:1fr}.gal-tabs{grid-template-columns:1fr 1fr}.dl{padding:56px 20px}nav .btn{display:none}.metric .v{font-size:18px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.hero h1 .line span{transform:none}}
 </style>
 </head>
