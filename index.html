@@ -3,291 +3,687 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pulsar — Otimizador de Windows grátis para gamers</title>
-<meta name="description" content="Pulsar deixa o Windows mais rápido, com menos input lag e mais FPS. 87 ajustes reversíveis, limpeza, rede, overlay e muito mais. Grátis, leve e sem conta.">
-<meta property="og:title" content="Pulsar — Otimizador de Windows grátis">
-<meta property="og:description" content="Mais FPS, menos input lag e um Windows limpo. Grátis e leve.">
-<meta property="og:image" content="img/painel.png">
+<title>Pulsar — Mais FPS, menos input lag. Grátis.</title>
+<meta name="description" content="Pulsar é um otimizador de Windows gratuito para gamers: Modo Jogo automático, menos input lag, limpeza, rede e 87 ajustes que você pode desfazer.">
+<meta property="og:title" content="Pulsar — Mais FPS, menos input lag">
+<meta property="og:description" content="Otimizador de Windows gratuito para quem joga. Leve, sem conta e reversível.">
+<meta property="og:image" content="https://rafaelmanfro2121.github.io/pulsar/img/painel.png">
+<meta name="theme-color" content="#060608">
 <link rel="icon" href="img/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#07080e;--bg2:#0d1019;--panel:#121624;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.14);--text:#eef0f8;--muted:#9aa3bf;--dim:#69718c;--a:#8b5cf6;--b:#22d3ee;--ok:#34d399;--grad:linear-gradient(135deg,#8b5cf6,#22d3ee)}
+:root{
+  --bg:#060608;--s1:#0b0c10;--s2:#111219;--s3:#181a22;--line:rgba(255,255,255,.07);--line2:rgba(255,255,255,.13);
+  --text:#f4f5f7;--muted:#9a9cab;--dim:#5e6070;
+  --volt:#c8ff2e;--volt-soft:rgba(200,255,46,.12);--hot:#ff4d6d;
+  --r:20px;--ease:cubic-bezier(.2,.8,.2,1);
+}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
-h1,h2,h3{font-family:Sora,Inter,sans-serif;letter-spacing:-.02em;line-height:1.15;margin:0}
-.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
-.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.ic{width:22px;height:22px;flex:none}
-:focus-visible{outline:2px solid var(--b);outline-offset:3px;border-radius:8px}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+h1,h2,h3{font-family:Unbounded,Inter,sans-serif;font-weight:700;letter-spacing:-.03em;line-height:1.05;margin:0}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+.wrap{max-width:1200px;margin:0 auto;padding:0 22px}
+.volt{color:var(--volt)}
+:focus-visible{outline:2px solid var(--volt);outline-offset:3px;border-radius:10px}
+::selection{background:var(--volt);color:#000}
+.bg-grid{position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(900px 600px at 80% -10%,rgba(200,255,46,.10),transparent 60%),radial-gradient(700px 500px at -10% 30%,rgba(92,225,255,.06),transparent 60%),
+  linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px) 0 0/56px 56px,linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px) 0 0/56px 56px,var(--bg)}
 
-/* nav */
-nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:rgba(7,8,14,.72);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;gap:28px;height:64px}
-.brand{display:flex;align-items:center;gap:10px;font:700 19px Sora,sans-serif}
-.brand img{width:30px;height:30px;border-radius:8px}
-.links{display:flex;gap:24px;margin-left:auto;color:var(--muted);font-weight:500;font-size:15px}
-.links a:hover{color:var(--text)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:48px;padding:0 22px;border-radius:13px;font-weight:600;font-size:16px;border:1px solid var(--line2);background:rgba(255,255,255,.04);transition:transform .15s,filter .15s,background .15s;cursor:pointer;white-space:nowrap}
-.btn:hover{background:rgba(255,255,255,.08)}
-.btn.primary{background:var(--grad);border:0;color:#fff;box-shadow:0 12px 40px -12px #8b5cf6}
-.btn.primary:hover{filter:brightness(1.08);transform:translateY(-1px)}
-.btn.sm{height:38px;padding:0 16px;font-size:14px;border-radius:10px}
-.btn.xl{height:60px;padding:0 32px;font-size:18px;border-radius:16px}
+nav{position:sticky;top:0;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+nav.solid{background:rgba(6,6,8,.82);backdrop-filter:blur(14px);border-color:var(--line)}
+nav .wrap{display:flex;align-items:center;height:70px;gap:32px}
+.brand{display:flex;align-items:center;gap:10px;font:700 18px Unbounded,sans-serif}
+.brand i{width:30px;height:30px;border-radius:9px;background:var(--volt);display:grid;place-items:center;box-shadow:0 0 24px rgba(200,255,46,.45)}
+.brand i svg{width:18px;height:18px;color:#000}
+.navlinks{display:flex;gap:26px;margin-left:auto;font-weight:500;color:var(--muted);font-size:15px}
+.navlinks a:hover{color:var(--text)}
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;height:50px;padding:0 24px;border-radius:14px;font-weight:700;font-size:16px;border:1px solid var(--line2);background:rgba(255,255,255,.03);cursor:pointer;transition:transform .2s var(--ease),background .2s,box-shadow .2s;white-space:nowrap}
+.btn:hover{background:rgba(255,255,255,.07);transform:translateY(-2px)}
+.btn.volt{background:var(--volt);color:#0a0a0a;border:0;box-shadow:0 14px 40px -12px rgba(200,255,46,.6)}
+.btn.volt:hover{box-shadow:0 0 0 6px rgba(200,255,46,.12),0 18px 50px -10px rgba(200,255,46,.7)}
+.btn.sm{height:40px;padding:0 16px;font-size:14px;border-radius:11px}
+.btn.xl{height:62px;padding:0 34px;font-size:18px;border-radius:17px}
+.btn svg{width:20px;height:20px;flex:none}
 
-/* hero */
-.hero{position:relative;padding:90px 0 60px;text-align:center;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:-200px -20% auto;height:700px;background:radial-gradient(600px 340px at 30% 30%,rgba(139,92,246,.35),transparent 70%),radial-gradient(520px 300px at 72% 40%,rgba(34,211,238,.22),transparent 70%);pointer-events:none}
-.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:99px;border:1px solid var(--line2);background:rgba(255,255,255,.04);color:var(--muted);font-size:14px;font-weight:500;position:relative}
-.pill b{color:var(--ok)}
-.hero h1{font-size:clamp(38px,6.4vw,74px);font-weight:800;margin:22px auto 18px;max-width:900px;position:relative}
-.hero p.lead{font-size:clamp(17px,2vw,20px);color:var(--muted);max-width:680px;margin:0 auto 34px;position:relative}
-.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;position:relative}
-.meta{margin-top:16px;color:var(--dim);font-size:14px;position:relative}
-.shot{position:relative;margin:60px auto 0;max-width:1080px;border-radius:18px;padding:10px;background:linear-gradient(180deg,rgba(255,255,255,.1),rgba(255,255,255,.02));border:1px solid var(--line2);box-shadow:0 50px 120px -40px rgba(139,92,246,.55),0 0 0 1px rgba(0,0,0,.4)}
-.shot img{border-radius:11px;width:100%}
-.shot .bar{display:flex;gap:7px;padding:4px 6px 10px}.shot .bar i{width:11px;height:11px;border-radius:50%;background:rgba(255,255,255,.15)}
+.hero{padding:56px 0 40px}
+.hero-grid{display:grid;grid-template-columns:1fr 1.12fr;gap:48px;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:8px;padding:7px 14px 7px 8px;border-radius:99px;background:var(--s2);border:1px solid var(--line2);font-size:13px;font-weight:600;color:var(--muted)}
+.tag b{background:var(--volt);color:#000;border-radius:99px;padding:2px 9px;font-size:12px}
+.hero h1{font-size:clamp(42px,6vw,78px);margin:22px 0 20px}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .line span{display:inline-block;transform:translateY(110%);animation:rise .9s var(--ease) forwards}
+.hero h1 .line:nth-child(2) span{animation-delay:.1s}.hero h1 .line:nth-child(3) span{animation-delay:.2s}
+@keyframes rise{to{transform:none}}
+.lead{font-size:clamp(17px,1.7vw,20px);color:var(--muted);max-width:520px;margin:0 0 32px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:22px;margin-top:28px;color:var(--dim);font-size:14px;flex-wrap:wrap}
+.trust span{display:flex;align-items:center;gap:7px}.trust svg{width:16px;height:16px;color:var(--volt)}
 
-/* stats */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:70px 0 0}
-.stat{padding:22px;border-radius:16px;background:var(--panel);border:1px solid var(--line);text-align:center}
-.stat b{display:block;font:800 36px Sora,sans-serif}
-.stat span{color:var(--muted);font-size:14px}
+.sim{position:relative;border-radius:24px;background:var(--s1);border:1px solid var(--line2);padding:14px;box-shadow:0 40px 120px -40px rgba(200,255,46,.25)}
+.sim-top{display:flex;align-items:center;gap:8px;padding:2px 4px 12px;font-size:13px;color:var(--muted)}
+.sim-top i{width:10px;height:10px;border-radius:50%;background:var(--s3)}
+.sim-top .st{margin-left:auto;display:flex;align-items:center;gap:7px;font-weight:600}
+.sim-top .st::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--hot);box-shadow:0 0 10px var(--hot)}
+.sim.on .sim-top .st::before{background:var(--volt);box-shadow:0 0 10px var(--volt)}
+.screen{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:16/9;background:#000}
+.screen canvas{position:absolute;inset:0;width:100%;height:100%}
+.hud{position:absolute;left:12px;top:12px;padding:10px 12px;border-radius:10px;background:rgba(0,0,0,.62);font:500 12px/1.5 "JetBrains Mono",monospace;min-width:140px;border:1px solid rgba(255,255,255,.08)}
+.hud .fps{font:700 30px/1 "JetBrains Mono",monospace;color:var(--hot);transition:color .4s}
+.sim.on .hud .fps{color:var(--volt)}
+.hud .k{color:#8a8c99}
+.ft{position:absolute;left:12px;right:12px;bottom:12px;height:54px;border-radius:10px;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.08)}
+.ft canvas{position:absolute;inset:0;width:100%;height:100%}
+.ft .lbl{position:absolute;right:8px;top:5px;font:500 10px "JetBrains Mono",monospace;color:#8a8c99}
+.sim-bottom{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+.metric{background:var(--s2);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.metric .l{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.metric .v{font:700 22px "JetBrains Mono",monospace;margin-top:2px}
+.metric .v small{font-size:12px;color:var(--muted);font-weight:500}
+.metric .d{font:600 12px "JetBrains Mono",monospace;color:var(--volt);opacity:0;transition:opacity .4s}
+.sim.on .metric .d{opacity:1}
+.sim-action{display:flex;gap:10px;margin-top:12px;align-items:stretch}
+.sim-action .btn{flex:1;height:54px}
+.pulse-ring{animation:pr 2s infinite}
+@keyframes pr{0%{box-shadow:0 0 0 0 rgba(200,255,46,.55)}70%{box-shadow:0 0 0 14px rgba(200,255,46,0)}100%{box-shadow:0 0 0 0 rgba(200,255,46,0)}}
+.term{flex:1.4;background:#030304;border:1px solid var(--line);border-radius:12px;padding:8px 12px;font:500 12px/1.55 "JetBrains Mono",monospace;color:#7d8090;height:54px;overflow:hidden}
+.term .ok{color:var(--volt)}
+.disclaim{font-size:12px;color:var(--dim);margin-top:10px;text-align:center}
+.boom{position:absolute;inset:0;pointer-events:none;opacity:0}
+.sim.flash .boom{animation:flash .9s ease-out}
+@keyframes flash{0%{opacity:1;box-shadow:inset 0 0 80px rgba(200,255,46,.7),inset 0 0 0 2px #c8ff2e}100%{opacity:0}}
 
-/* sections */
-section{padding:100px 0 0}
-.head{text-align:center;max-width:720px;margin:0 auto 48px}
-.kicker{color:var(--b);font-weight:600;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
-.head h2{font-size:clamp(30px,4.2vw,46px);margin:10px 0 14px}
-.head p{color:var(--muted);font-size:18px;margin:0}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.f{padding:24px;border-radius:18px;background:var(--panel);border:1px solid var(--line);transition:border-color .2s,transform .2s}
-.f:hover{border-color:rgba(139,92,246,.5);transform:translateY(-3px)}
-.f .i{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:rgba(139,92,246,.15);color:#c4b5fd;margin-bottom:16px}
-.f h3{font-size:19px;margin-bottom:8px}
-.f p{color:var(--muted);margin:0;font-size:15px}
-.f ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:6px;font-size:14px;color:var(--muted)}
-.f li{display:flex;gap:8px}.f li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--b);margin-top:9px;flex:none}
+.marquee{margin:70px 0 0;border-block:1px solid var(--line);padding:18px 0;overflow:hidden;white-space:nowrap;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.marquee .track{display:inline-flex;gap:46px;animation:mq 40s linear infinite;font:600 18px Unbounded,sans-serif;color:#41434f}
+.marquee .track span{display:inline-flex;align-items:center;gap:46px}.marquee .track span::after{content:"✦";color:var(--volt);font-size:12px}
+@keyframes mq{to{transform:translateX(-50%)}}
 
-/* split */
-.split{display:grid;grid-template-columns:1fr 1.15fr;gap:48px;align-items:center}
-.split.rev{grid-template-columns:1.15fr 1fr}.split.rev .txt{order:2}
-.split h2{font-size:clamp(28px,3.6vw,42px);margin:10px 0 16px}
-.split p{color:var(--muted);font-size:17px}
-.checks{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:12px}
-.checks li{display:flex;gap:12px;align-items:flex-start}
-.checks svg{color:var(--ok);margin-top:3px}
-.frame{border-radius:16px;overflow:hidden;border:1px solid var(--line2);box-shadow:0 30px 80px -30px rgba(34,211,238,.35)}
+section{padding:120px 0 0}
+.sh{max-width:760px;margin-bottom:54px}
+.sh.c{text-align:center;margin-inline:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font:600 13px "JetBrains Mono",monospace;color:var(--volt);text-transform:uppercase;letter-spacing:.14em}
+.eyebrow::before{content:"";width:22px;height:1px;background:var(--volt)}
+.sh.c .eyebrow::after{content:"";width:22px;height:1px;background:var(--volt)}
+.sh h2{font-size:clamp(32px,4.6vw,56px);margin:16px 0}
+.sh p{color:var(--muted);font-size:18px;margin:0}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}
 
-/* gallery */
-.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:24px}
-.tab{padding:9px 16px;border-radius:99px;border:1px solid var(--line2);color:var(--muted);cursor:pointer;font-weight:500;background:none;font:inherit;font-size:15px}
-.tab[aria-selected=true]{background:rgba(139,92,246,.18);color:#fff;border-color:transparent}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.num{background:var(--s1);padding:30px 26px}
+.num b{display:block;font:700 46px/1 Unbounded,sans-serif;letter-spacing:-.04em}
+.num b em{font-style:normal;color:var(--volt)}
+.num span{display:block;margin-top:10px;color:var(--muted);font-size:15px}
 
-/* offers */
-.offers{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.offer{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
-.offer:hover{transform:translateY(-3px);border-color:#ffe600}
-.offer .img{height:190px;background:#fff;display:grid;place-items:center;position:relative}
-.offer .img img{max-height:165px;max-width:86%;object-fit:contain}
-.offer .off{position:absolute;top:12px;right:12px;background:#16a34a;color:#fff;font-weight:700;font-size:13px;padding:3px 9px;border-radius:99px}
-.offer .flag{position:absolute;top:12px;left:12px;background:#8b5cf6;color:#fff;font-weight:600;font-size:12px;padding:3px 9px;border-radius:99px}
+.cmp{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line2);background:#000;aspect-ratio:21/9;user-select:none;touch-action:none;cursor:ew-resize}
+.cmp canvas{position:absolute;inset:0;width:100%;height:100%}
+.cmp .side{position:absolute;top:16px;padding:6px 12px;border-radius:99px;font:600 13px "JetBrains Mono",monospace;background:rgba(0,0,0,.65);border:1px solid var(--line2)}
+.cmp .side.l{left:16px;color:var(--hot)}.cmp .side.r{right:16px;color:var(--volt)}
+.cmp .handle{position:absolute;top:0;bottom:0;width:2px;background:var(--volt);left:50%;box-shadow:0 0 20px var(--volt)}
+.cmp .handle::after{content:"⟷";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:var(--volt);color:#000;display:grid;place-items:center;font-weight:800;font-size:20px}
+.cmp-legend{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px}
+.cmp-legend div{background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.cmp-legend .l{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.cmp-legend .v{font:700 20px "JetBrains Mono",monospace;margin-top:4px}
+.cmp-legend .v s{color:var(--hot);text-decoration:none;font-size:15px;margin-right:6px;opacity:.8}
+
+.mock{display:grid;grid-template-columns:220px 1fr;border-radius:24px;overflow:hidden;border:1px solid var(--line2);background:var(--s1);min-height:540px;box-shadow:0 50px 140px -50px rgba(0,0,0,.9)}
+.mock-side{background:#08090c;border-right:1px solid var(--line);padding:16px 12px}
+.mock-side .b{display:flex;align-items:center;gap:9px;font:700 15px Unbounded,sans-serif;padding:4px 8px 16px}
+.mock-side .b i{width:24px;height:24px;border-radius:7px;background:var(--volt)}
+.mtab{display:flex;align-items:center;gap:10px;width:100%;padding:10px 12px;border-radius:11px;border:0;background:none;color:var(--muted);font-weight:600;font-size:14px;cursor:pointer;text-align:left;transition:background .2s,color .2s}
+.mtab svg{width:18px;height:18px;flex:none}
+.mtab:hover{color:var(--text);background:rgba(255,255,255,.04)}
+.mtab[aria-selected=true]{background:var(--volt-soft);color:var(--volt)}
+.mock-main{padding:26px;position:relative;min-width:0}
+.pane{display:none;animation:paneIn .5s var(--ease)}
+.pane.on{display:block}
+@keyframes paneIn{from{opacity:0;transform:translateY(10px)}}
+.pane h3{font-size:24px;margin-bottom:6px}
+.pane .sub{color:var(--muted);margin:0 0 20px;font-size:15px}
+.row{display:flex;align-items:center;gap:14px}
+.tw{display:flex;align-items:center;gap:14px;padding:13px 16px;border-radius:14px;background:var(--s2);border:1px solid var(--line);margin-bottom:8px;transition:border-color .3s,background .3s}
+.tw.on{border-color:rgba(200,255,46,.35);background:linear-gradient(90deg,rgba(200,255,46,.06),var(--s2))}
+.tw .t{flex:1;min-width:0}.tw .t b{display:block;font-size:15px}.tw .t span{font-size:13px;color:var(--muted)}
+.pill{font:600 11px "JetBrains Mono",monospace;padding:3px 8px;border-radius:99px;background:rgba(200,255,46,.12);color:var(--volt);white-space:nowrap}
+.sw{width:46px;height:26px;border-radius:99px;background:#2a2c36;position:relative;border:0;cursor:pointer;flex:none;transition:background .25s}
+.sw::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#cfd2dc;transition:transform .3s var(--ease),background .3s}
+.sw[aria-checked=true]{background:var(--volt)}.sw[aria-checked=true]::after{transform:translateX(20px);background:#0a0a0a}
+.score{display:flex;align-items:center;gap:22px;padding:18px;border-radius:16px;background:var(--s2);border:1px solid var(--line);margin-bottom:16px}
+.ring{width:92px;height:92px;position:relative;flex:none}
+.ring svg{transform:rotate(-90deg)}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font:700 28px Unbounded,sans-serif}
+.ring circle.v{transition:stroke-dashoffset .8s var(--ease),stroke .4s}
+.bar{height:10px;border-radius:99px;background:#22242d;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--volt);border-radius:99px;transition:width .9s var(--ease)}
+.clean-list{display:grid;gap:8px;margin:16px 0}
+.cl{display:flex;justify-content:space-between;padding:11px 14px;border-radius:12px;background:var(--s2);border:1px solid var(--line);font-size:14px;animation:paneIn .4s var(--ease)}
+.cl b{font-family:"JetBrains Mono",monospace}
+.big{font:800 54px/1 Unbounded,sans-serif;letter-spacing:-.04em}
+.gauge{display:grid;grid-template-columns:240px 1fr;gap:24px;align-items:center}
+.gauge svg{width:240px;height:150px}
+.netm{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.netm div{background:var(--s2);border:1px solid var(--line);border-radius:12px;padding:12px}
+.netm .l{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.netm .v{font:700 22px "JetBrains Mono",monospace}
+.timeline{display:grid;gap:10px;margin-top:16px}
+.tl{display:flex;gap:14px;align-items:flex-start;padding:12px 14px;border-radius:12px;background:var(--s2);border:1px solid var(--line);opacity:.35;transition:opacity .4s,border-color .4s,transform .4s var(--ease)}
+.tl.on{opacity:1;border-color:rgba(200,255,46,.3);transform:translateX(4px)}
+.tl .dot{width:28px;height:28px;border-radius:9px;background:#22242d;display:grid;place-items:center;flex:none;font:700 12px "JetBrains Mono",monospace;color:var(--muted)}
+.tl.on .dot{background:var(--volt);color:#000}
+.tl b{display:block;font-size:15px}.tl span{font-size:13px;color:var(--muted)}
+
+.react-wrap{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.react{border-radius:var(--r);min-height:320px;display:grid;place-items:center;text-align:center;cursor:pointer;user-select:none;border:1px solid var(--line2);background:var(--s1);transition:background .12s;padding:24px}
+.react.wait{background:#2a0d14;border-color:rgba(255,77,109,.5)}
+.react.go{background:var(--volt);color:#000;border-color:var(--volt)}
+.react .big{font-size:64px}
+.react p{margin:10px 0 0;opacity:.8}
+.lat{background:var(--s1);border:1px solid var(--line2);border-radius:var(--r);padding:26px}
+.lat-row{margin:16px 0}
+.lat-row .row{justify-content:space-between;font-size:14px;margin-bottom:6px}
+.lat-row .bar{height:14px}
+.lat-row.bad .bar i{background:linear-gradient(90deg,#ff4d6d,#ff8a5b)}
+
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.fc{position:relative;padding:26px;border-radius:var(--r);background:var(--s1);border:1px solid var(--line);overflow:hidden;transition:border-color .3s,transform .3s var(--ease)}
+.fc::before{content:"";position:absolute;inset:0;background:radial-gradient(380px 200px at var(--mx,50%) var(--my,0%),rgba(200,255,46,.10),transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none}
+.fc:hover{border-color:rgba(200,255,46,.35);transform:translateY(-4px)}
+.fc:hover::before{opacity:1}
+.fc .ic{width:48px;height:48px;border-radius:14px;background:var(--volt-soft);color:var(--volt);display:grid;place-items:center;margin-bottom:18px}
+.fc .ic svg{width:24px;height:24px}
+.fc h3{font-size:19px;margin-bottom:10px;letter-spacing:-.02em}
+.fc p{color:var(--muted);margin:0;font-size:15px}
+.fc.wide{grid-column:span 2}
+
+.gal{display:grid;grid-template-columns:260px 1fr;gap:20px;align-items:start}
+.gal-tabs{display:grid;gap:6px}
+.gtab{text-align:left;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:var(--s1);cursor:pointer;transition:border-color .2s,background .2s}
+.gtab b{display:block;font-size:15px}.gtab span{font-size:13px;color:var(--muted)}
+.gtab[aria-selected=true]{border-color:rgba(200,255,46,.5);background:var(--volt-soft)}
+.gal-frame{border-radius:18px;padding:10px;background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px solid var(--line2)}
+.gal-frame img{width:100%;height:auto;aspect-ratio:1360/880;object-fit:cover;object-position:top;border-radius:10px;transition:opacity .25s}
+
+.offers{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.offer{background:var(--s1);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .3s var(--ease),border-color .3s}
+.offer:hover{transform:translateY(-4px);border-color:#ffe600}
+.offer .img{aspect-ratio:1/1;background:#fff;display:grid;place-items:center;position:relative}
+.offer .img img{max-height:82%;max-width:82%;object-fit:contain}
+.offer .off{position:absolute;top:12px;right:12px;background:#00a650;color:#fff;font:700 13px Inter;padding:4px 10px;border-radius:99px}
+.offer .flag{position:absolute;top:12px;left:12px;background:#000;color:var(--volt);font:600 12px Inter;padding:4px 10px;border-radius:99px}
 .offer .body{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
-.offer .cat{color:var(--b);font-size:12px;text-transform:uppercase;letter-spacing:.1em;font-weight:600}
-.offer h3{font:600 16px/1.35 Inter,sans-serif;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.offer .price{margin-top:auto;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;padding-top:6px}
-.offer s{color:var(--dim);font-size:14px}.offer .price b{font:800 22px Sora,sans-serif}
-.offer .ml{margin-top:10px;height:40px;border-radius:10px;background:#ffe600;color:#2d3277;font-weight:700;display:flex;align-items:center;justify-content:center;gap:8px;font-size:14px}
+.offer .cat{font:600 11px "JetBrains Mono",monospace;color:var(--volt);text-transform:uppercase;letter-spacing:.1em}
+.offer h3{font:600 15px/1.35 Inter,sans-serif;letter-spacing:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.offer .price{margin-top:auto;padding-top:6px}.offer s{color:var(--dim);font-size:13px;display:block}
+.offer .price b{font:700 22px "JetBrains Mono",monospace}
+.offer .ml{margin-top:10px;height:42px;border-radius:12px;background:#ffe600;color:#2d3277;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:14px}
 .note{color:var(--dim);font-size:13px;text-align:center;margin-top:18px}
 
-/* download */
-.dl{margin-top:100px;border-radius:28px;padding:64px 40px;text-align:center;position:relative;overflow:hidden;background:linear-gradient(135deg,rgba(139,92,246,.22),rgba(34,211,238,.12));border:1px solid var(--line2)}
-.dl h2{font-size:clamp(30px,4.4vw,50px);margin-bottom:14px}
-.dl p{color:var(--muted);font-size:18px;margin:0 auto 30px;max-width:620px}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:44px auto 0;max-width:980px;text-align:left}
-.step{background:rgba(7,8,14,.55);border:1px solid var(--line);border-radius:16px;padding:18px}
-.step b{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--grad);font-size:14px;margin-bottom:10px}
-.step span{color:var(--muted);font-size:14px}
-.step strong{color:var(--text)}
+.dl{position:relative;margin-top:130px;border-radius:32px;padding:80px 40px;text-align:center;overflow:hidden;background:#0a0b0e;border:1px solid var(--line2)}
+.dl::before{content:"";position:absolute;width:700px;height:700px;left:50%;top:-420px;transform:translateX(-50%);background:radial-gradient(circle,rgba(200,255,46,.28),transparent 65%);pointer-events:none}
+.dl h2{font-size:clamp(34px,5vw,64px);margin-bottom:16px;position:relative}
+.dl p{color:var(--muted);font-size:18px;max-width:600px;margin:0 auto 34px;position:relative}
+.dl .meta{color:var(--dim);font-size:14px;margin-top:16px;position:relative}
+.warnbox{position:relative;max-width:760px;margin:30px auto 0;text-align:left;display:flex;gap:14px;padding:16px 18px;border-radius:16px;background:rgba(255,201,60,.07);border:1px solid rgba(255,201,60,.3);font-size:14px;color:#e8dcb5}
+.warnbox b{color:#ffd76a}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px;text-align:left;position:relative}
+.step{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:18px}
+.step b{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:var(--volt);color:#000;font:700 14px "JetBrains Mono",monospace;margin-bottom:12px}
+.step p{margin:0;color:var(--muted);font-size:14px}.step strong{color:var(--text)}
 
-/* faq */
-.faq{max-width:820px;margin:0 auto;display:grid;gap:10px}
-details{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 22px}
-summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
-summary::after{content:"+";color:var(--b);font-size:22px;line-height:1}
-details[open] summary::after{content:"–"}
+.faq{max-width:840px;margin:0 auto;display:grid;gap:10px}
+details{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:20px 24px;transition:border-color .3s}
+details[open]{border-color:rgba(200,255,46,.3)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;font-weight:600;font-size:17px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:500 24px/1 Inter;color:var(--volt);transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
 details p{color:var(--muted);margin:12px 0 0}
 
-footer{margin-top:110px;border-top:1px solid var(--line);padding:40px 0 60px;color:var(--dim);font-size:14px}
-footer .wrap{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap}
+footer{margin-top:120px;border-top:1px solid var(--line);padding:44px 0 60px;color:var(--dim);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 
-@media(max-width:960px){.features,.offers{grid-template-columns:repeat(2,1fr)}.stats,.steps{grid-template-columns:repeat(2,1fr)}.split,.split.rev{grid-template-columns:1fr}.split.rev .txt{order:0}.links{display:none}}
-@media(max-width:600px){.features,.offers,.stats,.steps{grid-template-columns:1fr}.hero{padding-top:60px}.dl{padding:44px 20px}nav .btn{display:none}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:1020px){.hero-grid,.react-wrap,.gal{grid-template-columns:1fr}.feat{grid-template-columns:1fr 1fr}.nums,.cmp-legend,.steps{grid-template-columns:1fr 1fr}.offers{grid-template-columns:1fr 1fr}.navlinks{display:none}.mock{grid-template-columns:1fr}.mock-side{display:flex;overflow-x:auto;gap:6px;border-right:0;border-bottom:1px solid var(--line)}.mock-side .b{display:none}.mtab{white-space:nowrap;width:auto}.gal-tabs{grid-template-columns:repeat(3,1fr)}.cmp{aspect-ratio:16/9}}
+@media(max-width:640px){.feat,.nums,.offers,.steps,.cmp-legend{grid-template-columns:1fr}.fc.wide{grid-column:auto}.sim-action{flex-direction:column}.term{height:64px}.gauge{grid-template-columns:1fr}.gal-tabs{grid-template-columns:1fr 1fr}.dl{padding:56px 20px}nav .btn{display:none}.netm{grid-template-columns:1fr}.metric .v{font-size:18px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.hero h1 .line span{transform:none}}
 </style>
 </head>
 <body>
+<div class="bg-grid" aria-hidden="true"></div>
+
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<symbol id="i-bolt" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></symbol>
-<symbol id="i-mouse" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="6" y="2" width="12" height="20" rx="6"/><path d="M12 6v4"/></g></symbol>
-<symbol id="i-broom" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 3l-7 7"/><path d="M9 10l5 5-3 6c-3 0-7-2-8-5l6-6z"/></g></symbol>
-<symbol id="i-wifi" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5 12a10 10 0 0 1 14 0"/><path d="M8.5 15.5a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1"/></g></symbol>
-<symbol id="i-game" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v3M5.5 12.5h3"/><circle cx="16" cy="11.5" r="1"/><circle cx="18" cy="13.5" r="1"/></g></symbol>
-<symbol id="i-heart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 1 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/><path d="M3 12h4l2-3 3 6 2-3h7"/></g></symbol>
-<symbol id="i-cpu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></g></symbol>
-<symbol id="i-dl" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></g></symbol>
-<symbol id="i-trash" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4h8v2M6 6l1 15h10l1-15"/></g></symbol>
-<symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
-<symbol id="i-wrench" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4 2.5-2.5z"/></symbol>
-<symbol id="i-monitor" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></g></symbol>
-<symbol id="i-power" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v9"/><path d="M6.3 6.3a8 8 0 1 0 11.4 0"/></g></symbol>
-<symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M20 6L9 17l-5-5"/></symbol>
-<symbol id="i-windows" viewBox="0 0 24 24"><path fill="currentColor" d="M3 5.5l7.5-1v7H3v-6zm8.5-1.2L21 3v8.5h-9.5V4.3zM3 12.5h7.5v7L3 18.5v-6zm8.5 0H21V21l-9.5-1.3v-7.2z"/></symbol>
-<symbol id="i-tag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8z"/><circle cx="7" cy="7" r="1.5"/></g></symbol>
+<symbol id="pulse" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M2 12h4l3-7 4 14 3-7h6"/></symbol>
+<symbol id="win" viewBox="0 0 24 24"><path fill="currentColor" d="M3 5.5l7.5-1v7H3v-6zm8.5-1.2L21 3v8.5h-9.5V4.3zM3 12.5h7.5v7L3 18.5v-6zm8.5 0H21V21l-9.5-1.3v-7.2z"/></symbol>
+<symbol id="ck" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M20 6L9 17l-5-5"/></symbol>
+<symbol id="bolt" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></symbol>
+<symbol id="game" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v3M5.5 12.5h3"/><circle cx="16" cy="11.5" r="1"/><circle cx="18" cy="13.5" r="1"/></g></symbol>
+<symbol id="mouse" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="6" y="2" width="12" height="20" rx="6"/><path d="M12 6v4"/></g></symbol>
+<symbol id="broom" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 3l-7 7"/><path d="M9 10l5 5-3 6c-3 0-7-2-8-5l6-6z"/></g></symbol>
+<symbol id="wifi" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5 12a10 10 0 0 1 14 0"/><path d="M8.5 15.5a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1"/></g></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+<symbol id="dl" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></g></symbol>
+<symbol id="cpu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></g></symbol>
+<symbol id="trash" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 6h18M8 6V4h8v2M6 6l1 15h10l1-15"/></symbol>
+<symbol id="heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 12h4l2-3 3 6 2-3h7"/></symbol>
+<symbol id="eye" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></g></symbol>
+<symbol id="alert" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></g></symbol>
 </defs></svg>
 
-<nav aria-label="Principal"><div class="wrap">
-  <a class="brand" href="#"><img src="img/icon.png" alt="">Pulsar</a>
-  <div class="links"><a href="#funcoes">Funções</a><a href="#inputlag">Input lag</a><a href="#seguranca">Segurança</a><a href="#ofertas" id="nav-ofertas" hidden>Ofertas</a><a href="#faq">Dúvidas</a></div>
-  <a class="btn primary sm" href="#baixar"><svg class="ic"><use href="#i-dl"/></svg>Baixar grátis</a>
+<nav id="nav"><div class="wrap">
+  <a class="brand" href="#"><i><svg><use href="#pulse"/></svg></i>Pulsar</a>
+  <div class="navlinks"><a href="#demo">Antes × depois</a><a href="#app">Teste o app</a><a href="#inputlag">Input lag</a><a href="#recursos">Recursos</a><a href="#ofertas" id="nav-ofertas" hidden>Ofertas</a><a href="#faq">Dúvidas</a></div>
+  <a class="btn volt sm" href="#baixar"><svg><use href="#dl"/></svg>Baixar grátis</a>
 </div></nav>
 
-<header class="hero"><div class="wrap">
-  <span class="pill"><b>●</b> Versão <span class="ver">1.1.0</span> · grátis e sem conta</span>
-  <h1>Seu Windows no <span class="grad">máximo</span>.<br>Sem pesar nada.</h1>
-  <p class="lead">Mais FPS, menos input lag e um PC limpo em poucos cliques. O Modo Jogo otimiza sozinho quando você abre um jogo, e cada ajuste pode ser desfeito na hora.</p>
-  <div class="cta">
-    <a class="btn primary xl dl-link" href="https://github.com/rafaelmanfro2121/pulsar/releases/latest/download/Pulsar-Setup.exe"><svg class="ic"><use href="#i-windows"/></svg>Baixar para Windows</a>
-    <a class="btn xl" href="#funcoes">Ver todas as funções</a>
+<header class="hero"><div class="wrap hero-grid">
+  <div>
+    <span class="tag"><b>NOVO</b>Modo Jogo automático · v<span class="ver">1.1.0</span></span>
+    <h1><span class="line"><span>Mais FPS.</span></span><span class="line"><span>Menos delay.</span></span><span class="line"><span class="volt">Zero peso.</span></span></h1>
+    <p class="lead">O Pulsar ajusta o Windows para jogar: dá prioridade ao jogo, corta o input lag e limpa o que pesa. Fechou a janela, ele vira um ícone que usa 0,2% da CPU.</p>
+    <div class="cta">
+      <a class="btn volt xl" href="#baixar"><svg><use href="#win"/></svg>Baixar para Windows</a>
+      <a class="btn xl" href="#demo">Ver na prática</a>
+    </div>
+    <div class="trust"><span><svg><use href="#ck"/></svg>100% grátis</span><span><svg><use href="#ck"/></svg>Sem conta</span><span><svg><use href="#ck"/></svg>Tudo reversível</span><span><svg><use href="#ck"/></svg>Seguro p/ anti-cheat</span></div>
   </div>
-  <div class="meta">Windows 10 e 11 · 64 bits · instalador de ~116 MB</div>
-  <div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="img/painel.png" alt="Painel do Pulsar com pontuação do PC e medidores ao vivo" width="1360" height="880"></div>
-  <div class="stats">
-    <div class="stat"><b class="grad">5 s</b><span>para detectar seu jogo</span></div>
-    <div class="stat"><b class="grad">0,2%</b><span>de CPU na bandeja</span></div>
-    <div class="stat"><b class="grad">87</b><span>ajustes com desfazer</span></div>
-    <div class="stat"><b class="grad">62</b><span>apps oficiais para instalar</span></div>
+
+  <div class="sim reveal" id="sim">
+    <div class="sim-top"><i></i><i></i><i></i><span class="mono">partida_ranqueada.exe</span><span class="st" id="sim-st">Windows padrão</span></div>
+    <div class="screen"><canvas id="scene" aria-label="Cena de jogo animada"></canvas>
+      <div class="hud"><div class="k">FPS</div><div class="fps" id="h-fps">76</div><div><span class="k">1% low </span><span id="h-low">31</span></div><div><span class="k">frame </span><span id="h-ft">13.2</span><span class="k"> ms</span></div></div>
+      <div class="ft"><canvas id="ftg"></canvas><span class="lbl">FRAMETIME</span></div>
+      <div class="boom"></div>
+    </div>
+    <div class="sim-bottom">
+      <div class="metric"><div class="l">Input lag</div><div class="v"><span id="m-lag">41</span><small> ms</small></div><div class="d" id="d-lag">−0 ms</div></div>
+      <div class="metric"><div class="l">Travadas/min</div><div class="v"><span id="m-st">14</span></div><div class="d" id="d-st">−0</div></div>
+      <div class="metric"><div class="l">RAM livre</div><div class="v"><span id="m-ram">3.1</span><small> GB</small></div><div class="d" id="d-ram">+0 GB</div></div>
+    </div>
+    <div class="sim-action">
+      <button class="btn volt pulse-ring" id="boost"><svg><use href="#bolt"/></svg><span>Ativar Pulsar</span></button>
+      <div class="term mono" id="term" aria-live="polite"><div>&gt; clique em "Ativar Pulsar" ⚡</div></div>
+    </div>
+    <div class="disclaim">Simulação ilustrativa. O ganho real varia de PC para PC.</div>
   </div>
-</div></header>
+</div>
+<div class="marquee" aria-hidden="true"><div class="track"><span>Counter-Strike 2</span><span>Valorant</span><span>Fortnite</span><span>League of Legends</span><span>Warzone</span><span>Apex Legends</span><span>Rainbow Six Siege</span><span>Minecraft</span><span>GTA V</span><span>Rocket League</span><span>Overwatch 2</span><span>EA FC</span><span>Counter-Strike 2</span><span>Valorant</span><span>Fortnite</span><span>League of Legends</span><span>Warzone</span><span>Apex Legends</span><span>Rainbow Six Siege</span><span>Minecraft</span><span>GTA V</span><span>Rocket League</span><span>Overwatch 2</span><span>EA FC</span></div></div>
+</header>
 
 <main>
-<section id="funcoes"><div class="wrap">
-  <div class="head"><div class="kicker">Tudo num lugar só</div><h2>Todas as ferramentas que o seu PC precisa</h2><p>Do ajuste fino para jogos à limpeza pesada, com explicação clara em português em cada botão.</p></div>
-  <div class="features">
-    <div class="f"><div class="i"><svg class="ic"><use href="#i-bolt"/></svg></div><h3>Perfis e 87 ajustes</h3><p>Aplique um perfil inteiro com um clique ou escolha ajuste por ajuste.</p><ul><li>Perfis Equilíbrio, Competitivo, Menos input lag, Privacidade e PC modesto</li><li>Crie, exporte e importe os seus perfis</li><li>Mostra o valor exato que muda no registro</li></ul></div>
-    <div class="f"><div class="i"><svg class="ic"><use href="#i-mouse"/></svg></div><h3>Menos input lag</h3><p>Mouse 1:1 e teclado instantâneo para a mira responder na hora.</p><ul><li>Fila de entrada do driver menor</li><li>Prioridade para a janela em foco</li><li>USB sem economia de energia</li><li>Teste de latência e de reação</li></ul></div>
-    <div class="f"><div class="i"><svg class="ic"><use href="#i-game"/></svg></div><h3>Modo Jogo automático</h3><p>Abriu o jogo, o Pulsar otimiza sozinho; fechou, tudo volta ao normal. Funciona com a janela fechada.</p><ul><li>Acha seus jogos da Steam e da Epic</li><li>Prioridade alta, RAM liberada e plano de alto desempenho só na partida</li><li>Overlay com CPU, GPU, VRAM e temperatura</li><li>Registro de cada partida e "Preparar e jogar"</li></ul></div>
-    <div class="f"><div class="i"><svg class="ic"><use href="#i-broom"/></svg></div><h3>Limpeza inteligente</h3><p>20 categorias que só apagam o que o Windows recria sozinho.</p><ul><li>Temporários, Windows Update e logs</li><li>Cache de navegadores, Discord e Steam</li><li>Cache de shaders da NVIDIA e da AMD</li></ul></div>
-    <div class="f"><div class="i"><svg class="ic"><use href="#i-wifi"/></svg></div><h3>Rede e ping</h3><p>Descubra se o problema é o PC, o Wi-Fi ou o provedor.</p><ul><li>Velocidade com ping sob carga (nota A+ a F)</li><li>Perda de pacotes e rota até o servidor</li><li>Troca de DNS e teste do DNS mais rápido</li></ul></div>
-    <div class="f"><div class="i"><svg class="ic"><use href="#i-dl"/></svg></div><h3>Instalar apps oficiais</h3><p>62 apps direto da fonte oficial pelo winget, sem instaladores com propaganda.</p><ul><li>Steam, Discord, Chrome, OBS, 7-Zip…</li><li>Instale vários de uma vez</li><li>Atualize todos os apps com um clique</li></ul></div>
-    <div class="f"><div class="i"><svg class="ic"><use href="#i-trash"/></svg></div><h3>Remover apps e IA</h3><p>Tire o que veio de fábrica e você não usa.</p><ul><li>Apps pré-instalados e o OneDrive</li><li>Copilot, Recall e a IA do Paint e do Bloco de Notas</li><li>Propaganda do Iniciar e da tela de bloqueio</li></ul></div>
-    <div class="f"><div class="i"><svg class="ic"><use href="#i-cpu"/></svg></div><h3>Meu PC</h3><p>A ficha completa do seu computador, explicada.</p><ul><li>Pentes de RAM, dual channel e XMP/EXPO</li><li>Checklist da BIOS, TPM e Secure Boot</li><li>Comparador de placas de vídeo</li></ul></div>
-    <div class="f"><div class="i"><svg class="ic"><use href="#i-heart"/></svg></div><h3>Saúde do PC</h3><p>Um check-up dos últimos 30 dias.</p><ul><li>Saúde dos SSDs e HDs</li><li>Telas azuis e desligamentos inesperados</li><li>Programas que travam e drivers com erro</li></ul></div>
-    <div class="f"><div class="i"><svg class="ic"><use href="#i-wrench"/></svg></div><h3>Manutenção em um clique</h3><p>Os consertos que você pesquisaria no Google, prontos.</p><ul><li>Reparo completo do Windows (DISM + SFC)</li><li>Reiniciar o áudio, o Explorer e o driver de vídeo</li><li>Liberar RAM e redefinir o Windows Update</li></ul></div>
-    <div class="f"><div class="i"><svg class="ic"><use href="#i-power"/></svg></div><h3>Energia e inicialização</h3><p>Seu PC liga mais rápido e roda no máximo.</p><ul><li>Plano Desempenho Máximo</li><li>Escolha o que abre junto com o Windows</li><li>Hibernação e relatório de bateria</li></ul></div>
-    <div class="f"><div class="i"><svg class="ic"><use href="#i-monitor"/></svg></div><h3>Testes de monitor e mouse</h3><p>Confira o seu equipamento sem instalar mais nada.</p><ul><li>Pixels mortos, ghosting e degradê</li><li>Taxa de atualização real (Hz)</li><li>Taxa de polling e estabilidade do mouse</li></ul></div>
+<section style="padding-top:90px"><div class="wrap">
+  <div class="nums reveal">
+    <div class="num"><b><em data-count="87">0</em></b><span>ajustes com desfazer em um clique</span></div>
+    <div class="num"><b><em data-count="5">0</em>s</b><span>para o Modo Jogo detectar sua partida</span></div>
+    <div class="num"><b><em data-count="62">0</em></b><span>apps oficiais para instalar sem propaganda</span></div>
+    <div class="num"><b><em data-count="0" data-dec="0.2">0</em>%</b><span>de CPU parado na bandeja</span></div>
   </div>
 </div></section>
 
-<section id="inputlag"><div class="wrap split">
-  <div class="txt"><div class="kicker">Para quem joga sério</div><h2>Clicou, <span class="grad">aconteceu</span>.</h2>
-    <p>O perfil <strong>Menos input lag</strong> junta 14 ajustes que diminuem o caminho entre a sua mão e a tela. Depois, meça você mesmo na aba Testes e compare o antes e o depois.</p>
-    <ul class="checks">
-      <li><svg class="ic"><use href="#i-check"/></svg><span><strong>Mouse sem aceleração</strong>: a mira acompanha a mão 1:1.</span></li>
-      <li><svg class="ic"><use href="#i-check"/></svg><span><strong>Fila de entrada curta</strong>: cada clique chega ao jogo mais rápido.</span></li>
-      <li><svg class="ic"><use href="#i-check"/></svg><span><strong>Timer de alta precisão</strong> e prioridade para a janela em foco.</span></li>
-      <li><svg class="ic"><use href="#i-check"/></svg><span><strong>USB sempre acordado</strong>: sem engasgos no mouse e no headset.</span></li>
-      <li><svg class="ic"><use href="#i-check"/></svg><span>Todos os ajustes são seguros para anti-cheat (Vanguard, FACEIT, EAC).</span></li>
-    </ul></div>
-  <div class="frame"><img src="img/testes.png" alt="Tela de testes do Pulsar com latência de entrada e polling do mouse" loading="lazy" width="1360" height="880"></div>
+<section id="demo"><div class="wrap">
+  <div class="sh c reveal"><span class="eyebrow">Antes × depois</span><h2>Arraste e sinta a <span class="volt">diferença</span></h2><p>À esquerda, o Windows de fábrica disputando o processador com dezenas de tarefas. À direita, o mesmo PC com o Pulsar: quadros entregues no ritmo certo.</p></div>
+  <div class="cmp reveal" id="cmp"><canvas id="cmpc"></canvas><span class="side l">Windows padrão</span><span class="side r">Com Pulsar</span><div class="handle" id="cmph"></div></div>
+  <div class="cmp-legend reveal">
+    <div><div class="l">FPS médio</div><div class="v"><s>76</s>198</div></div>
+    <div><div class="l">1% low</div><div class="v"><s>31</s>142</div></div>
+    <div><div class="l">Input lag</div><div class="v"><s>41 ms</s>11 ms</div></div>
+    <div><div class="l">Travadas por minuto</div><div class="v"><s>14</s>0</div></div>
+  </div>
+  <p class="note">Exemplo ilustrativo de um PC com muitos programas em segundo plano. Em PCs já otimizados o ganho é menor.</p>
+</div></section>
+
+<section id="app"><div class="wrap">
+  <div class="sh reveal"><span class="eyebrow">Teste aqui</span><h2>Mexa no app <span class="volt">antes de baixar</span></h2><p>Uma réplica interativa do Pulsar. Clique nas abas, ligue os ajustes, rode a limpeza e o teste de velocidade.</p></div>
+  <div class="mock reveal">
+    <div class="mock-side" role="tablist">
+      <div class="b"><i></i>Pulsar</div>
+      <button class="mtab" role="tab" aria-selected="true" data-p="p-ajustes"><svg><use href="#bolt"/></svg>Perfis e ajustes</button>
+      <button class="mtab" role="tab" aria-selected="false" data-p="p-jogo"><svg><use href="#game"/></svg>Modo Jogo</button>
+      <button class="mtab" role="tab" aria-selected="false" data-p="p-limpeza"><svg><use href="#broom"/></svg>Limpeza</button>
+      <button class="mtab" role="tab" aria-selected="false" data-p="p-rede"><svg><use href="#wifi"/></svg>Rede e ping</button>
+    </div>
+    <div class="mock-main">
+      <div class="pane on" id="p-ajustes">
+        <h3>Perfis e ajustes</h3><p class="sub">Ligue os ajustes e veja a pontuação do PC subir.</p>
+        <div class="score"><div class="ring"><svg width="92" height="92"><circle cx="46" cy="46" r="38" stroke="#22242d" stroke-width="9" fill="none"/><circle class="v" id="ring" cx="46" cy="46" r="38" stroke="#ff4d6d" stroke-width="9" fill="none" stroke-linecap="round" stroke-dasharray="238.8" stroke-dashoffset="143"/></svg><b id="ring-v">40</b></div>
+          <div style="flex:1"><b style="font-size:17px" id="ring-t">Precisa de atenção</b><div style="color:var(--muted);font-size:14px">Pontuação de otimização</div><button class="btn sm volt" id="all-on" style="margin-top:10px">Aplicar perfil Competitivo</button></div></div>
+        <div id="tws"></div>
+      </div>
+      <div class="pane" id="p-jogo">
+        <h3>Modo Jogo automático</h3><p class="sub">Abra o jogo e o Pulsar cuida do resto, mesmo com a janela fechada.</p>
+        <button class="btn volt sm" id="play"><svg><use href="#game"/></svg>Simular: abrir Counter-Strike 2</button>
+        <div class="timeline" id="tl">
+          <div class="tl"><span class="dot">1</span><div><b>Jogo detectado</b><span>cs2.exe abriu: Modo Jogo ligado</span></div></div>
+          <div class="tl"><span class="dot">2</span><div><b>Prioridade alta para o jogo</b><span>O Windows atende o jogo antes dos outros programas</span></div></div>
+          <div class="tl"><span class="dot">3</span><div><b>2,4 GB de RAM liberados</b><span>Memória presa em programas de fundo foi esvaziada</span></div></div>
+          <div class="tl"><span class="dot">4</span><div><b>Plano de alto desempenho</b><span>Só durante a partida; volta ao normal quando fechar</span></div></div>
+          <div class="tl"><span class="dot">5</span><div><b>Bom jogo! 🎯</b><span>Ao fechar o jogo tudo é desfeito e a partida fica registrada</span></div></div>
+        </div>
+      </div>
+      <div class="pane" id="p-limpeza">
+        <h3>Limpeza</h3><p class="sub">Só apaga o que o Windows recria sozinho. Senhas e downloads ficam.</p>
+        <div class="row" style="justify-content:space-between;flex-wrap:wrap"><div><div style="color:var(--muted);font-size:14px">Encontrado</div><div class="big mono" id="gb">0.0 GB</div></div><button class="btn volt sm" id="scan"><svg><use href="#broom"/></svg>Analisar e limpar</button></div>
+        <div class="bar" style="margin-top:16px"><i id="scanbar" style="transition:width .35s linear"></i></div>
+        <div class="clean-list" id="cl"></div>
+      </div>
+      <div class="pane" id="p-rede">
+        <h3>Rede e ping</h3><p class="sub">Velocidade, ping sob carga e nota de bufferbloat.</p>
+        <div class="gauge">
+          <svg viewBox="0 0 240 150"><path d="M20 130 A100 100 0 0 1 220 130" stroke="#22242d" stroke-width="16" fill="none" stroke-linecap="round"/><path id="garc" d="M20 130 A100 100 0 0 1 220 130" stroke="#c8ff2e" stroke-width="16" fill="none" stroke-linecap="round" stroke-dasharray="314" stroke-dashoffset="314"/><text x="120" y="112" text-anchor="middle" fill="#f4f5f7" font-family="JetBrains Mono" font-weight="700" font-size="34" id="gv">0</text><text x="120" y="136" text-anchor="middle" fill="#9a9cab" font-family="Inter" font-size="13">Mbps</text></svg>
+          <div><div class="netm"><div><div class="l">Ping</div><div class="v" id="np">–</div></div><div><div class="l">Sob carga</div><div class="v" id="nl">–</div></div><div><div class="l">Nota</div><div class="v volt" id="ng">–</div></div></div>
+            <button class="btn volt sm" id="speed" style="margin-top:14px"><svg><use href="#wifi"/></svg>Testar velocidade</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="inputlag"><div class="wrap">
+  <div class="sh reveal"><span class="eyebrow">Input lag</span><h2>Quanto tempo o seu clique <span class="volt">demora</span>?</h2><p>Teste o seu reflexo agora. Depois veja quanto do atraso vem do Windows, que é a parte que o Pulsar corta.</p></div>
+  <div class="react-wrap">
+    <div class="react reveal" id="react" role="button" tabindex="0"><div><div class="big mono" id="rv">Clique</div><p id="rt">Quando ficar <b>verde</b>, clique o mais rápido que puder.</p></div></div>
+    <div class="lat reveal d1">
+      <b style="font-size:18px">Onde está o atraso entre a mão e a tela</b>
+      <div class="lat-row bad"><div class="row"><span>Windows padrão</span><b class="mono">41 ms</b></div><div class="bar"><i data-w="100"></i></div></div>
+      <div class="lat-row"><div class="row"><span>Com o perfil Menos input lag</span><b class="mono volt">11 ms</b></div><div class="bar"><i data-w="27"></i></div></div>
+      <ul style="list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px;color:var(--muted);font-size:15px">
+        <li class="row"><svg style="width:18px;height:18px;color:var(--volt)"><use href="#ck"/></svg>Mouse 1:1, sem aceleração</li>
+        <li class="row"><svg style="width:18px;height:18px;color:var(--volt)"><use href="#ck"/></svg>Fila de entrada do driver menor</li>
+        <li class="row"><svg style="width:18px;height:18px;color:var(--volt)"><use href="#ck"/></svg>Timer de alta precisão e prioridade para o jogo</li>
+        <li class="row"><svg style="width:18px;height:18px;color:var(--volt)"><use href="#ck"/></svg>USB sem economia de energia</li>
+      </ul>
+      <p style="font-size:12px;color:var(--dim);margin:16px 0 0">Valores de exemplo do atraso do sistema (sem contar o seu reflexo). O app mede o seu PC de verdade na aba Testes.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="recursos"><div class="wrap">
+  <div class="sh c reveal"><span class="eyebrow">Tudo incluso</span><h2>Um app. <span class="volt">Tudo</span> que o PC gamer precisa.</h2></div>
+  <div class="feat">
+    <div class="fc wide reveal"><div class="ic"><svg><use href="#game"/></svg></div><h3>Modo Jogo automático</h3><p>Detecta seus jogos da Steam e da Epic. Na partida: prioridade alta, RAM liberada, plano de alto desempenho e overlay. Fechou o jogo, tudo volta ao normal e a partida fica registrada.</p></div>
+    <div class="fc reveal d1"><div class="ic"><svg><use href="#mouse"/></svg></div><h3>Menos input lag</h3><p>14 ajustes de mouse, teclado e USB, mais testes de latência, reação e polling.</p></div>
+    <div class="fc reveal"><div class="ic"><svg><use href="#bolt"/></svg></div><h3>87 ajustes e 5 perfis</h3><p>Competitivo, Menos input lag, Equilíbrio, Privacidade e PC modesto. Crie e compartilhe os seus.</p></div>
+    <div class="fc reveal d1"><div class="ic"><svg><use href="#eye"/></svg></div><h3>Overlay de desempenho</h3><p>CPU, GPU, VRAM, RAM e temperatura por cima do jogo, com tecla de atalho. Nada é injetado.</p></div>
+    <div class="fc reveal d2"><div class="ic"><svg><use href="#broom"/></svg></div><h3>Limpeza inteligente</h3><p>20 categorias: temporários, Windows Update, navegadores, Discord, Steam e cache de shaders.</p></div>
+    <div class="fc reveal"><div class="ic"><svg><use href="#wifi"/></svg></div><h3>Rede e ping</h3><p>Velocidade com nota de bufferbloat, perda de pacotes, rota até o servidor e o DNS mais rápido.</p></div>
+    <div class="fc reveal d1"><div class="ic"><svg><use href="#trash"/></svg></div><h3>Remover apps e IA</h3><p>Tire apps de fábrica, o OneDrive, o Copilot, o Recall e a propaganda do Windows.</p></div>
+    <div class="fc reveal d2"><div class="ic"><svg><use href="#dl"/></svg></div><h3>62 apps oficiais</h3><p>Steam, Discord, OBS, Chrome e muito mais, direto da fonte, sem instalador com propaganda.</p></div>
+    <div class="fc reveal"><div class="ic"><svg><use href="#cpu"/></svg></div><h3>Meu PC</h3><p>Pentes de RAM, dual channel, XMP, checklist da BIOS e comparador de placas de vídeo.</p></div>
+    <div class="fc reveal d1"><div class="ic"><svg><use href="#heart"/></svg></div><h3>Saúde e manutenção</h3><p>Check-up de discos e erros, reparo do Windows, liberar RAM e reiniciar o driver de vídeo.</p></div>
+    <div class="fc reveal d2"><div class="ic"><svg><use href="#shield"/></svg></div><h3>Seguro de verdade</h3><p>Ponto de restauração automático, desfazer em um clique e conferência depois de reiniciar.</p></div>
+  </div>
 </div></section>
 
 <section><div class="wrap">
-  <div class="head"><div class="kicker">Por dentro</div><h2>Bonito, claro e direto</h2><p>Navegue pelas telas do Pulsar.</p></div>
-  <div class="tabs" role="tablist">
-    <button class="tab" role="tab" aria-selected="true" data-img="jogos">Modo Jogo</button><button class="tab" role="tab" aria-selected="false" data-img="ajustes">Perfis e ajustes</button>
-    <button class="tab" role="tab" aria-selected="false" data-img="limpeza">Limpeza</button>
-    <button class="tab" role="tab" aria-selected="false" data-img="rede">Rede e ping</button>
-    <button class="tab" role="tab" aria-selected="false" data-img="saude">Saúde do PC</button>
-    <button class="tab" role="tab" aria-selected="false" data-img="apps">Instalar apps</button>
+  <div class="sh reveal"><span class="eyebrow">Telas reais</span><h2>Do jeito que fica no seu PC</h2></div>
+  <div class="gal reveal">
+    <div class="gal-tabs" role="tablist">
+      <button class="gtab" role="tab" aria-selected="true" data-img="painel"><b>Painel</b><span>Pontuação e medidores ao vivo</span></button>
+      <button class="gtab" role="tab" aria-selected="false" data-img="jogos"><b>Jogos</b><span>Modo Jogo e overlay</span></button>
+      <button class="gtab" role="tab" aria-selected="false" data-img="ajustes"><b>Ajustes</b><span>Perfis e 87 ajustes</span></button>
+      <button class="gtab" role="tab" aria-selected="false" data-img="testes"><b>Testes</b><span>Monitor, mouse e input lag</span></button>
+      <button class="gtab" role="tab" aria-selected="false" data-img="limpeza"><b>Limpeza</b><span>20 categorias</span></button>
+      <button class="gtab" role="tab" aria-selected="false" data-img="rede"><b>Rede</b><span>Velocidade, ping e DNS</span></button>
+    </div>
+    <div class="gal-frame"><img id="gal" src="img/painel.png" alt="Tela do Pulsar" width="1360" height="880"></div>
   </div>
-  <div class="shot" style="margin-top:0"><div class="bar"><i></i><i></i><i></i></div><img id="gal" src="img/jogos.png" alt="Tela do Pulsar" loading="lazy" width="1360" height="880"></div>
-</div></section>
-
-<section id="seguranca"><div class="wrap split rev">
-  <div class="txt"><div class="kicker">Seguro de verdade</div><h2>Nada muda sem você <span class="grad">saber</span></h2>
-    <p>Otimizador bom é aquele que você pode desfazer. O Pulsar guarda o valor original de cada ajuste e confere se tudo continua ativo depois de reiniciar.</p>
-    <ul class="checks">
-      <li><svg class="ic"><use href="#i-check"/></svg><span><strong>Desfazer com um clique</strong>: cada ajuste volta exatamente ao valor anterior.</span></li>
-      <li><svg class="ic"><use href="#i-check"/></svg><span><strong>Ponto de restauração automático</strong> antes de aplicar.</span></li>
-      <li><svg class="ic"><use href="#i-check"/></svg><span><strong>Conferência após reiniciar</strong>: avisa se o Windows desfez algo e reaplica.</span></li>
-      <li><svg class="ic"><use href="#i-check"/></svg><span><strong>Sem conta e sem coleta de dados</strong>. Funciona offline.</span></li>
-      <li><svg class="ic"><use href="#i-check"/></svg><span><strong>Leve</strong>: ao fechar, vira só um ícone perto do relógio (cerca de 0,2% de CPU).</span></li>
-    </ul></div>
-  <div class="frame"><img src="img/limpeza.png" alt="Tela de limpeza do Pulsar" loading="lazy" width="1360" height="880"></div>
 </div></section>
 
 <section id="ofertas" hidden><div class="wrap">
-  <div class="head"><div class="kicker">Ofertas</div><h2>Upgrades com preço bom</h2><p>Peças e periféricos selecionados no Mercado Livre.</p></div>
+  <div class="sh"><span class="eyebrow">Ofertas</span><h2>Upgrades com <span class="volt">preço bom</span></h2><p>Periféricos e peças selecionados no Mercado Livre.</p></div>
   <div class="offers" id="offers"></div>
   <p class="note">Links de afiliado do Mercado Livre: comprando por eles o Pulsar recebe uma pequena comissão, sem custo extra para você. Preços e estoque podem mudar.</p>
 </div></section>
 
-<div class="wrap" id="baixar"><div class="dl">
-  <h2>Pronto para deixar o PC <span class="grad">voando</span>?</h2>
-  <p>Baixe, instale e aplique o perfil Equilíbrio. Em menos de dois minutos o seu Windows já está mais leve.</p>
-  <a class="btn primary xl dl-link" href="https://github.com/rafaelmanfro2121/pulsar/releases/latest/download/Pulsar-Setup.exe"><svg class="ic"><use href="#i-windows"/></svg>Baixar o Pulsar grátis</a>
-  <div class="meta" style="margin-top:14px">Versão <span class="ver">1.1.0</span> · Windows 10/11 64 bits</div>
+<div class="wrap" id="baixar"><div class="dl reveal">
+  <h2>Seu PC no <span class="volt">modo competitivo</span>.</h2>
+  <p>Baixe, aplique um perfil e reinicie. Em dois minutos o Windows está pronto para a próxima partida.</p>
+  <a class="btn volt xl" href="https://github.com/rafaelmanfro2121/pulsar/releases/latest/download/Pulsar-Setup.exe"><svg><use href="#win"/></svg>Baixar o Pulsar grátis</a>
+  <div class="meta">Versão <span class="ver">1.1.0</span> · Windows 10 e 11 (64 bits) · ~116 MB</div>
+  <div class="warnbox"><svg style="width:22px;height:22px;flex:none;color:#ffd76a"><use href="#alert"/></svg><div><b>O navegador pode avisar que o arquivo é "incomum" ou "pode ser perigoso".</b> Isso acontece com todo programa novo que ainda não tem certificado digital pago. Clique nos três pontinhos do download e em <b>Manter</b> (Edge: "Manter" &gt; "Manter mesmo assim"). O instalador vem direto do GitHub e não altera nada sem você pedir.</div></div>
   <div class="steps">
-    <div class="step"><b>1</b><span><strong>Baixe</strong> o arquivo Pulsar-Setup.exe pelo botão acima.</span></div>
-    <div class="step"><b>2</b><span><strong>Abra</strong> o arquivo. Se aparecer "O Windows protegeu o computador", clique em <strong>Mais informações</strong> e depois em <strong>Executar assim mesmo</strong>.</span></div>
-    <div class="step"><b>3</b><span><strong>Aceite</strong> o pedido de administrador: ele é necessário para ajustar o Windows.</span></div>
-    <div class="step"><b>4</b><span><strong>Aplique</strong> um perfil e reinicie o PC. O Pulsar confere tudo sozinho.</span></div>
+    <div class="step"><b>1</b><p><strong>Baixe</strong> e, se o navegador perguntar, clique em <strong>Manter</strong>.</p></div>
+    <div class="step"><b>2</b><p>No aviso azul do Windows, clique em <strong>Mais informações</strong> e depois em <strong>Executar assim mesmo</strong>.</p></div>
+    <div class="step"><b>3</b><p><strong>Aceite</strong> o pedido de administrador: ele é necessário para ajustar o Windows.</p></div>
+    <div class="step"><b>4</b><p><strong>Aplique</strong> um perfil e reinicie. O Pulsar confere tudo sozinho.</p></div>
   </div>
 </div></div>
 
 <section id="faq"><div class="wrap">
-  <div class="head"><div class="kicker">Dúvidas</div><h2>Perguntas frequentes</h2></div>
-  <div class="faq">
-    <details><summary>O Pulsar é grátis?</summary><p>Sim. Não tem assinatura nem conta, e não tem função bloqueada.</p></details>
-    <details><summary>Por que o Windows mostra um aviso ao abrir o instalador?</summary><p>O instalador não tem um certificado digital pago (assinatura de código), então o SmartScreen mostra o aviso para qualquer programa novo. Clique em "Mais informações" e depois em "Executar assim mesmo".</p></details>
-    <details><summary>Posso desfazer os ajustes?</summary><p>Sim. Desligue o ajuste na lista ou use "Reverter tudo" em Histórico e restauração. O Pulsar também cria um ponto de restauração do Windows antes de aplicar.</p></details>
-    <details><summary>Dá ban em jogo com anti-cheat?</summary><p>Não. O Pulsar não mexe em nenhum jogo nem injeta nada: ele só ajusta configurações do próprio Windows. Os ajustes de jogos e de input lag têm o selo "Ok p/ anti-cheat".</p></details>
-    <details><summary>Ele fica pesando no PC?</summary><p>Não. Ao fechar a janela, o Pulsar vira só um ícone perto do relógio, usando cerca de 0,2% do processador e uns 110 MB de memória. O monitor ao vivo só roda com o painel ou o overlay abertos.</p></details>
-    <details><summary>O Pulsar coleta meus dados?</summary><p>Não. Tudo roda no seu PC. A internet só é usada no teste de velocidade, ao instalar apps pelo winget e para carregar a lista de ofertas.</p></details>
+  <div class="sh c reveal"><span class="eyebrow">Dúvidas</span><h2>Perguntas frequentes</h2></div>
+  <div class="faq reveal">
+    <details><summary>O Pulsar é grátis mesmo?</summary><p>Sim. Sem assinatura, sem conta e sem função bloqueada.</p></details>
+    <details><summary>Por que o navegador diz que o arquivo pode ser perigoso?</summary><p>Chrome e Edge avisam sobre qualquer programa novo que ainda tem poucos downloads e não tem certificado digital pago (assinatura de código). Não é detecção de vírus. Clique em "Manter" no download e, no aviso azul do Windows, em "Mais informações" e depois "Executar assim mesmo".</p></details>
+    <details><summary>Vou ganhar quanto de FPS?</summary><p>Depende do PC. Quem tem muita coisa rodando em segundo plano costuma sentir mais diferença, principalmente no 1% low (as travadas). Em PCs já enxutos o ganho maior é no input lag e na estabilidade. Meça antes e depois com o overlay e o registro de partidas.</p></details>
+    <details><summary>Dá ban em jogo com anti-cheat?</summary><p>Não. O Pulsar não toca nos arquivos nem na memória dos jogos: ele só ajusta configurações do Windows. Os ajustes de jogos têm o selo "Ok p/ anti-cheat".</p></details>
+    <details><summary>Posso desfazer tudo?</summary><p>Sim. Cada ajuste tem o seu interruptor, existe o botão "Reverter tudo", e o Pulsar cria um ponto de restauração do Windows antes de aplicar.</p></details>
+    <details><summary>Ele fica pesando no PC?</summary><p>Não. Ao fechar, vira só um ícone perto do relógio usando cerca de 0,2% da CPU. O monitor ao vivo só roda com o painel ou o overlay abertos.</p></details>
   </div>
 </div></section>
 </main>
 
-<footer><div class="wrap"><div><b style="color:var(--text)">Pulsar</b> · Otimizador de Windows gratuito</div><div>Links de ofertas são de afiliado do Mercado Livre. Windows é marca da Microsoft; o Pulsar não tem vínculo com ela.</div></div></footer>
+<footer><div class="wrap"><div><b style="color:var(--text)">Pulsar</b> · Otimizador de Windows gratuito para gamers</div><div>Ofertas com links de afiliado do Mercado Livre. Nomes de jogos e Windows são marcas dos seus donos; o Pulsar não tem vínculo com eles.</div></div></footer>
 
 <script>
-// galeria
-document.querySelectorAll('.tab').forEach((t) => t.addEventListener('click', () => {
-  document.querySelectorAll('.tab').forEach((x) => x.setAttribute('aria-selected', x === t));
-  document.getElementById('gal').src = 'img/' + t.dataset.img + '.png';
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const lerp = (a, b, t) => a + (b - a) * t;
+const ease = (t) => 1 - Math.pow(1 - t, 3);
+function tween(ms, fn, done) { const t0 = performance.now(); const step = (t) => { const k = Math.min(1, (t - t0) / ms); fn(ease(k)); if (k < 1) requestAnimationFrame(step); else if (done) done(); }; requestAnimationFrame(step); }
+function fitCanvas(c) { const r = c.getBoundingClientRect(); const d = Math.min(2, devicePixelRatio || 1); c.width = Math.max(1, Math.round(r.width * d)); c.height = Math.max(1, Math.round(r.height * d)); return d; }
+
+addEventListener('scroll', () => $('#nav').classList.toggle('solid', scrollY > 20), { passive: true });
+
+const io = new IntersectionObserver((es) => es.forEach((e) => {
+  if (!e.isIntersecting) return;
+  e.target.classList.add('in'); io.unobserve(e.target);
+  $$('[data-count]', e.target).forEach((n) => {
+    const to = parseFloat(n.dataset.dec || n.dataset.count);
+    tween(1400, (k) => (n.textContent = n.dataset.dec ? (to * k).toFixed(1).replace('.', ',') : Math.round(to * k)));
+  });
+  $$('.bar i[data-w]', e.target).forEach((b) => setTimeout(() => (b.style.width = b.dataset.w + '%'), 250));
+}), { threshold: .15 });
+$$('.reveal').forEach((el) => io.observe(el));
+
+$$('.fc').forEach((c) => c.addEventListener('pointermove', (e) => { const r = c.getBoundingClientRect(); c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px'); }));
+
+/* ===== simulador do topo ===== */
+(() => {
+  const sim = $('#sim'); const cv = $('#scene'); const ctx = cv.getContext('2d'); const fg = $('#ftg'); const fctx = fg.getContext('2d');
+  let dpr = fitCanvas(cv); fitCanvas(fg);
+  addEventListener('resize', () => { dpr = fitCanvas(cv); fitCanvas(fg); });
+  const st = { fps: 76, low: 31, lag: 41, stut: 14, ram: 3.1, on: false };
+  let z = 0; let last = performance.now(); let lastDraw = 0; let hitch = 0; const ft = []; let visible = true;
+  new IntersectionObserver((e) => (visible = e[0].isIntersecting)).observe(cv);
+  function draw(dt) {
+    const w = cv.width; const h = cv.height; const hz = h * .52;
+    z += dt * .5;
+    const g = ctx.createLinearGradient(0, 0, 0, hz); g.addColorStop(0, '#07060d'); g.addColorStop(1, st.on ? '#0d1a0a' : '#1b0f2e');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, w, hz);
+    const sg = ctx.createLinearGradient(0, hz - h * .32, 0, hz); sg.addColorStop(0, st.on ? '#c8ff2e' : '#ff9f43'); sg.addColorStop(1, st.on ? '#2ee6a6' : '#ff4d6d');
+    ctx.save(); ctx.beginPath(); ctx.arc(w / 2, hz, h * .26, Math.PI, 0); ctx.fillStyle = sg; ctx.shadowColor = st.on ? '#c8ff2e' : '#ff4d6d'; ctx.shadowBlur = 40 * dpr; ctx.fill(); ctx.restore();
+    ctx.fillStyle = st.on ? '#0b1309' : '#120b1f';
+    for (let i = 0; i < 6; i++) { const yy = hz - h * .2 + i * h * .035; ctx.fillRect(0, yy, w, (i + 1) * dpr * 1.6); }
+    ctx.fillStyle = '#0b0914'; ctx.beginPath(); ctx.moveTo(0, hz);
+    for (let x = 0; x <= w; x += w / 32) ctx.lineTo(x, hz - (Math.sin(x * 9 / w + 1) * .5 + .5) * h * .13 - (Math.sin(x * 23 / w) * .5 + .5) * h * .05);
+    ctx.lineTo(w, hz); ctx.fill();
+    ctx.fillStyle = '#05040a'; ctx.fillRect(0, hz, w, h - hz);
+    const col = st.on ? 'rgba(200,255,46,' : 'rgba(255,77,109,';
+    ctx.lineWidth = 1.2 * dpr;
+    for (let i = 0; i < 26; i++) { const p = ((i + (z % 1)) / 26); const y = hz + Math.pow(p, 2.2) * (h - hz); ctx.strokeStyle = col + (p * .8).toFixed(3) + ')'; ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(w, y); ctx.stroke(); }
+    for (let i = -14; i <= 14; i++) { ctx.strokeStyle = col + '.4)'; ctx.beginPath(); ctx.moveTo(w / 2 + i * w * .012, hz); ctx.lineTo(w / 2 + i * w * .16, h); ctx.stroke(); }
+    const sx = w / 2 + Math.sin(z * .8) * w * .08; const sy = h * .78;
+    ctx.fillStyle = st.on ? '#c8ff2e' : '#ff4d6d'; ctx.shadowColor = ctx.fillStyle; ctx.shadowBlur = 20 * dpr;
+    ctx.beginPath(); ctx.moveTo(sx, sy - h * .05); ctx.lineTo(sx + w * .035, sy + h * .02); ctx.lineTo(sx, sy); ctx.lineTo(sx - w * .035, sy + h * .02); ctx.closePath(); ctx.fill(); ctx.shadowBlur = 0;
+  }
+  function drawFt() {
+    const w = fg.width; const h = fg.height; fctx.clearRect(0, 0, w, h);
+    const max = 60; const n = 120; const step = w / (n - 1); const pts = ft.slice(-n); const off = (n - pts.length) * step;
+    fctx.lineWidth = 1.8 * (devicePixelRatio || 1); fctx.strokeStyle = st.on ? '#c8ff2e' : '#ff4d6d'; fctx.beginPath();
+    pts.forEach((v, i) => { const y = h - Math.min(v, max) / max * h * .9 - 2; i ? fctx.lineTo(off + i * step, y) : fctx.moveTo(off, y); }); fctx.stroke();
+  }
+  function loop(t) {
+    requestAnimationFrame(loop);
+    if (!visible) return;
+    const target = 1000 / st.fps;
+    if (t - lastDraw < target - 1 || t < hitch) return;
+    const dt = Math.min(.1, (t - last) / 1000); last = t; lastDraw = t;
+    let frame = target + (Math.random() - .5) * (st.on ? .6 : 4);
+    if (!st.on && Math.random() < .045) { const spike = 45 + Math.random() * 40; hitch = t + spike; frame = spike; }
+    ft.push(frame); if (ft.length > 200) ft.shift();
+    draw(dt); drawFt();
+  }
+  requestAnimationFrame(loop);
+  setInterval(() => {
+    $('#h-fps').textContent = Math.round(st.fps + (Math.random() - .5) * (st.on ? 2 : 7));
+    $('#h-low').textContent = Math.round(st.low);
+    $('#h-ft').textContent = (1000 / st.fps).toFixed(1);
+  }, 250);
+  const steps = ['Modo Jogo: partida_ranqueada.exe detectado', 'Prioridade alta para o jogo', '2,4 GB de RAM liberados', 'Fila de entrada do mouse reduzida', 'Timer de alta precisão ativo', 'Plano de alto desempenho', 'Game DVR e tarefas de fundo pausados'];
+  const btn = $('#boost'); const term = $('#term');
+  const line = (txt, ok) => { const d = document.createElement('div'); d.innerHTML = (ok ? '<span class="ok">✓</span> ' : '&gt; ') + txt; term.appendChild(d); while (term.children.length > 2) term.firstChild.remove(); };
+  const OFF = { fps: 76, low: 31, lag: 41, stut: 14, ram: 3.1 }; const ON = { fps: 198, low: 142, lag: 11, stut: 0, ram: 5.5 };
+  const setM = (k, a, b) => {
+    for (const key in a) st[key] = lerp(a[key], b[key], k);
+    $('#m-lag').textContent = Math.round(st.lag); $('#m-st').textContent = Math.round(st.stut); $('#m-ram').textContent = st.ram.toFixed(1);
+    $('#d-lag').textContent = `−${Math.round(41 - st.lag)} ms`; $('#d-st').textContent = `−${Math.round(14 - st.stut)}`; $('#d-ram').textContent = `+${(st.ram - 3.1).toFixed(1)} GB`;
+  };
+  let busy = false;
+  btn.addEventListener('click', async () => {
+    if (busy) return; busy = true; btn.classList.remove('pulse-ring');
+    if (st.on) {
+      line('Ajustes desfeitos: Windows padrão'); sim.classList.remove('on'); st.on = false; $('#sim-st').textContent = 'Windows padrão';
+      tween(900, (k) => setM(k, ON, OFF), () => { busy = false; btn.querySelector('span').textContent = 'Ativar Pulsar'; });
+      return;
+    }
+    btn.querySelector('span').textContent = 'Otimizando…';
+    for (const s of steps) { line(s); await new Promise((r) => setTimeout(r, RM ? 40 : 380)); term.lastChild.innerHTML = '<span class="ok">✓</span> ' + s; }
+    sim.classList.add('on', 'flash'); setTimeout(() => sim.classList.remove('flash'), 900);
+    st.on = true; $('#sim-st').textContent = 'Pulsar ativo';
+    line('Pronto. Bom jogo! 🎯', true);
+    tween(1700, (k) => setM(k, OFF, ON), () => { busy = false; btn.querySelector('span').textContent = 'Voltar ao padrão'; });
+  });
+})();
+
+/* ===== antes x depois ===== */
+(() => {
+  const box = $('#cmp'); const c = $('#cmpc'); const ctx = c.getContext('2d'); const hd = $('#cmph');
+  let split = .5; let dpr = fitCanvas(c); let vis = false; let auto = true;
+  addEventListener('resize', () => (dpr = fitCanvas(c)));
+  new IntersectionObserver((e) => { vis = e[0].isIntersecting; if (vis) dpr = fitCanvas(c); }).observe(box);
+  const bad = []; const good = [];
+  for (let i = 0; i < 400; i++) { let b = 13 + (Math.random() - .5) * 5; if (Math.random() < .05) b = 30 + Math.random() * 45; bad.push(b); good.push(5.1 + (Math.random() - .5) * .5); }
+  let off = 0;
+  const plot = (data, color, bg, x0, x1, label) => {
+    const w = c.width; const h = c.height;
+    ctx.save(); ctx.beginPath(); ctx.rect(x0, 0, x1 - x0, h); ctx.clip();
+    ctx.fillStyle = bg; ctx.fillRect(x0, 0, x1 - x0, h);
+    ctx.strokeStyle = 'rgba(255,255,255,.05)'; ctx.lineWidth = 1;
+    for (let y = 0; y < h; y += h / 6) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(w, y); ctx.stroke(); }
+    const n = 160; const step = w / n; const base = h * .86;
+    ctx.beginPath();
+    for (let i = 0; i <= n; i++) { const v = data[(Math.floor(off) + i) % 400]; const y = base - (v / 80) * h * .62; i ? ctx.lineTo(i * step, y) : ctx.moveTo(0, y); }
+    ctx.strokeStyle = color; ctx.lineWidth = 2.4 * dpr; ctx.shadowColor = color; ctx.shadowBlur = 14 * dpr; ctx.stroke(); ctx.shadowBlur = 0;
+    ctx.lineTo(w, h); ctx.lineTo(0, h); ctx.closePath(); const gr = ctx.createLinearGradient(0, base - h * .5, 0, h); gr.addColorStop(0, color + '33'); gr.addColorStop(1, color + '00'); ctx.fillStyle = gr; ctx.fill();
+    ctx.fillStyle = color; ctx.font = `700 ${Math.round(Math.min(56, w / dpr / 14) * dpr)}px "JetBrains Mono", monospace`; ctx.textAlign = 'center';
+    ctx.fillText(label, (x0 + x1) / 2, h * .34);
+    ctx.restore();
+  };
+  (function render(t) {
+    requestAnimationFrame(render); if (!vis) return;
+    if (auto && !RM) split = .5 + Math.sin(t / 1400) * .2;
+    off = (off + .6) % 400;
+    const w = c.width; ctx.clearRect(0, 0, w, c.height);
+    const sx = w * split;
+    plot(bad, '#ff4d6d', '#0d0507', 0, sx, '76 FPS');
+    plot(good, '#c8ff2e', '#070a03', sx, w, '198 FPS');
+    hd.style.left = (split * 100) + '%';
+  })(0);
+  const move = (e) => { const r = box.getBoundingClientRect(); split = Math.min(.92, Math.max(.08, (e.clientX - r.left) / r.width)); };
+  box.addEventListener('pointerdown', (e) => { auto = false; box.setPointerCapture(e.pointerId); move(e); });
+  box.addEventListener('pointermove', (e) => { if (e.buttons) move(e); });
+})();
+
+/* ===== réplica do app ===== */
+(() => {
+  $$('.mtab').forEach((t) => t.addEventListener('click', () => {
+    $$('.mtab').forEach((x) => x.setAttribute('aria-selected', x === t));
+    $$('.pane').forEach((p) => p.classList.toggle('on', p.id === t.dataset.p));
+  }));
+  const TW = [
+    ['Mouse sem aceleração', 'Mira 1:1 com o movimento da mão', 'input lag', 9],
+    ['Prioridade para jogos', 'Mais CPU e GPU para o jogo', 'fps', 10],
+    ['Desligar gravação em segundo plano', 'A Game Bar para de gravar o tempo todo', 'fps', 8],
+    ['Fila de entrada menor', 'Cliques chegam antes ao jogo', 'input lag', 8],
+    ['Timer de alta precisão', 'Frame pacing mais constante', '1% low', 9],
+    ['Sem propaganda no Windows', 'Iniciar e tela de bloqueio limpos', 'leveza', 6],
+  ];
+  let score = 40; const ring = $('#ring');
+  const setScore = (v) => {
+    const from = score; score = v;
+    tween(700, (k) => ($('#ring-v').textContent = Math.round(lerp(from, v, k))));
+    ring.style.strokeDashoffset = 238.8 * (1 - v / 100);
+    ring.style.stroke = v >= 85 ? '#c8ff2e' : v >= 60 ? '#ffc93c' : '#ff4d6d';
+    $('#ring-t').textContent = v >= 85 ? 'Sistema otimizado' : v >= 60 ? 'Quase lá' : 'Precisa de atenção';
+  };
+  $('#tws').innerHTML = TW.map(([t, d, p]) => `<div class="tw"><div class="t"><b>${t}</b><span>${d}</span></div><span class="pill">${p}</span><button class="sw" role="switch" aria-checked="false" aria-label="${t}"></button></div>`).join('');
+  const recompute = () => { const els = $$('.tw'); setScore(40 + els.reduce((a, el, i) => a + (el.classList.contains('on') ? TW[i][3] : 0), 0) + (els.every((x) => x.classList.contains('on')) ? 10 : 0)); };
+  $$('.tw .sw').forEach((s) => s.addEventListener('click', () => { const on = s.getAttribute('aria-checked') !== 'true'; s.setAttribute('aria-checked', on); s.closest('.tw').classList.toggle('on', on); recompute(); }));
+  $('#all-on').addEventListener('click', () => $$('.tw').forEach((el, i) => setTimeout(() => { el.classList.add('on'); el.querySelector('.sw').setAttribute('aria-checked', true); recompute(); }, i * 170)));
+  $('#play').addEventListener('click', () => { const items = $$('#tl .tl'); items.forEach((x) => x.classList.remove('on')); items.forEach((x, i) => setTimeout(() => x.classList.add('on'), 350 + i * 650)); });
+  const CL = [['Cache do Chrome', 1.9], ['Cache de shaders (NVIDIA)', 1.3], ['Cache web da Steam', 0.7], ['Logs antigos do Windows', 0.5], ['Arquivos temporários', 0.3]];
+  $('#scan').addEventListener('click', () => {
+    const b = $('#scanbar'); const list = $('#cl'); list.innerHTML = ''; b.style.width = '0'; let total = 0;
+    CL.forEach(([n, g], i) => setTimeout(() => {
+      total += g; b.style.width = ((i + 1) / CL.length * 100) + '%'; $('#gb').textContent = total.toFixed(1) + ' GB';
+      list.insertAdjacentHTML('beforeend', `<div class="cl"><span>${n}</span><b>${g.toFixed(1)} GB</b></div>`);
+      if (i === CL.length - 1) setTimeout(() => { $$('#cl .cl b').forEach((x) => (x.innerHTML = '<span class="volt">limpo ✓</span>')); $('#gb').innerHTML = `<span class="volt">−${total.toFixed(1)} GB</span>`; }, 900);
+    }, 300 + i * 380));
+  });
+  $('#speed').addEventListener('click', () => {
+    const arc = $('#garc'); const v = $('#gv'); ['#np', '#nl', '#ng'].forEach((s) => ($(s).textContent = '…'));
+    setTimeout(() => ($('#np').textContent = '6 ms'), 500);
+    tween(2600, (k) => { const m = Math.round(527 * k + (k < 1 ? Math.random() * 25 : 0)); v.textContent = m; arc.style.strokeDashoffset = 314 * (1 - Math.min(1, m / 600)); }, () => { $('#nl').textContent = '9 ms'; $('#ng').textContent = 'A+'; });
+  });
+})();
+
+/* ===== teste de reação ===== */
+(() => {
+  const el = $('#react'); let state = 'idle'; let t0 = 0; let tm = null; const res = [];
+  const set = (cls, big, txt) => { el.className = 'react in ' + cls; $('#rv').innerHTML = big; $('#rt').innerHTML = txt; };
+  const go = (e) => {
+    if (state === 'idle' || state === 'done') { state = 'wait'; set('wait', '...', 'Espere ficar verde'); tm = setTimeout(() => { state = 'go'; t0 = performance.now(); set('go', 'AGORA!', 'Clique!'); }, 1300 + Math.random() * 2400); }
+    else if (state === 'wait') { clearTimeout(tm); state = 'done'; set('', 'Cedo!', 'Calma :) Clique para tentar de novo'); }
+    else if (state === 'go') { const ms = Math.round(performance.now() - t0); res.push(ms); state = 'done'; const avg = Math.round(res.reduce((a, b) => a + b, 0) / res.length); set('', `${ms}<span style="font-size:22px"> ms</span>`, `Média de ${res.length}: <b>${avg} ms</b>. No Windows padrão, até ~30 ms disso é atraso do sistema. Clique para repetir.`); }
+  };
+  el.addEventListener('pointerdown', go);
+  el.addEventListener('keydown', (e) => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); go(e); } });
+})();
+
+$$('.gtab').forEach((t) => t.addEventListener('click', () => {
+  $$('.gtab').forEach((x) => x.setAttribute('aria-selected', x === t));
+  const img = $('#gal'); img.style.opacity = 0; setTimeout(() => { img.onload = () => (img.style.opacity = 1); img.src = 'img/' + t.dataset.img + '.png'; }, 180);
 }));
-// ofertas (lidas do mesmo arquivo usado dentro do app)
+
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const brl = (n) => Number(n).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
 const okLink = (u) => { try { const x = new URL(u); return x.protocol === 'https:' && /(^|\.)(mercadolivre\.com\.br|mercadolibre\.com|meli\.la)$/i.test(x.hostname); } catch { return false; } };
 fetch('ofertas.json?t=' + Date.now()).then((r) => r.json()).then((d) => {
   const list = (d.ofertas || []).filter((o) => okLink(o.link)).sort((a, b) => (b.destaque ? 1 : 0) - (a.destaque ? 1 : 0)).slice(0, 8);
   if (!list.length) return;
-  document.getElementById('offers').innerHTML = list.map((o) => {
+  $('#offers').innerHTML = list.map((o) => {
     const off = o.precoAntigo > o.preco ? Math.round((1 - o.preco / o.precoAntigo) * 100) : 0;
-    return `<a class="offer" href="${esc(o.link)}" target="_blank" rel="sponsored noopener">
-      <div class="img">${o.imagem ? `<img src="${esc(o.imagem)}" alt="" loading="lazy">` : ''}${o.destaque ? '<span class="flag">Destaque</span>' : ''}${off ? `<span class="off">-${off}%</span>` : ''}</div>
-      <div class="body"><div class="cat">${esc(o.categoria)}</div><h3>${esc(o.titulo)}</h3>
-      <div class="price">${o.precoAntigo ? `<s>${brl(o.precoAntigo)}</s>` : ''}${o.preco ? `<b>${brl(o.preco)}</b>` : ''}</div>
-      <div class="ml">Ver no Mercado Livre</div></div></a>`;
+    return `<a class="offer" href="${esc(o.link)}" target="_blank" rel="sponsored noopener"><div class="img">${o.imagem ? `<img src="${esc(o.imagem)}" alt="" loading="lazy">` : ''}${o.destaque ? '<span class="flag">Destaque</span>' : ''}${off ? `<span class="off">-${off}%</span>` : ''}</div>
+      <div class="body"><div class="cat">${esc(o.categoria)}</div><h3>${esc(o.titulo)}</h3><div class="price">${o.precoAntigo ? `<s>${brl(o.precoAntigo)}</s>` : ''}${o.preco ? `<b>${brl(o.preco)}</b>` : ''}</div><div class="ml">Ver no Mercado Livre</div></div></a>`;
   }).join('');
-  document.getElementById('ofertas').hidden = false;
-  document.getElementById('nav-ofertas').hidden = false;
+  $('#ofertas').hidden = false; $('#nav-ofertas').hidden = false;
 }).catch(() => {});
-// versão mais recente
-fetch('versao.json?t=' + Date.now()).then((r) => r.json()).then((v) => document.querySelectorAll('.ver').forEach((e) => (e.textContent = v.versao))).catch(() => {});
+fetch('versao.json?t=' + Date.now()).then((r) => r.json()).then((v) => $$('.ver').forEach((e) => (e.textContent = v.versao))).catch(() => {});
 </script>
 </body>
 </html>
