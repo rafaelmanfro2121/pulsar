@@ -166,7 +166,7 @@ section{padding:120px 0 0}
 .cl b{font-family:"JetBrains Mono",monospace}
 .big{font:800 54px/1 Unbounded,sans-serif;letter-spacing:-.04em}
 .gauge{display:grid;grid-template-columns:240px 1fr;gap:24px;align-items:center}
-.gauge svg{width:240px;height:150px}
+.gauge>svg{width:240px;height:150px;max-width:100%}
 .netm{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .netm div{background:var(--s2);border:1px solid var(--line);border-radius:12px;padding:12px}
 .netm .l{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
@@ -265,7 +265,8 @@ section{padding:120px 0 0}
 .offer .ml{margin-top:10px;height:44px;border-radius:12px;background:#ffe600;color:#1d1f4d;font-weight:800;display:flex;align-items:center;justify-content:center;gap:8px;font-size:14px;transition:filter .2s}
 .offer:hover .ml{filter:brightness(1.05)}
 @media(max-width:1020px){.spot{grid-template-columns:1fr}.spot .pic{min-height:260px}}
-@media(max-width:640px){.spot .info{padding:24px}.spot .pr b{font-size:34px}}
+@media(max-width:640px){.spot .info{padding:24px}.spot .pr b{font-size:34px}
+.mock{grid-template-columns:minmax(0,1fr);min-height:0;border-radius:20px}.mock-main{padding:18px 16px}.mock-side{padding:10px}.mtab{padding:9px 12px;font-size:13px}.pane h3{font-size:20px}.pane .sub{font-size:14px;margin-bottom:14px}.score{flex-wrap:wrap;gap:14px;padding:14px}.score>div:last-child{flex:1 1 160px;min-width:0}.score .btn{width:100%}.ring{width:76px;height:76px}.ring svg{width:76px;height:76px}.ring b{font-size:22px}.tw{padding:12px;gap:10px}.tw .pill{display:none}.tw .t b{font-size:14px}.tw .t span{font-size:12px;line-height:1.35;display:block}.big{font-size:38px}.gauge>svg{width:100%;height:auto;max-width:260px;margin:0 auto;display:block}.netm{grid-template-columns:repeat(3,minmax(0,1fr))}.netm .v{font-size:18px}#speed,#scan,#play{width:100%}.tl{padding:10px 12px}.tl b{font-size:14px}}
 .note{color:var(--dim);font-size:13px;text-align:center;margin-top:18px}
 
 .dl{position:relative;margin-top:130px;border-radius:32px;padding:80px 40px;text-align:center;overflow:hidden;background:#0a0b0e;border:1px solid var(--line2)}
@@ -356,7 +357,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
     <div class="disclaim">Simulação ilustrativa. O ganho real varia de PC para PC.</div>
   </div>
 </div>
-<div class="marquee" aria-hidden="true"><div class="track"><span>Counter-Strike 2</span><span>Valorant</span><span>Fortnite</span><span>League of Legends</span><span>Warzone</span><span>Apex Legends</span><span>Rainbow Six Siege</span><span>Minecraft</span><span>GTA V</span><span>Rocket League</span><span>Overwatch 2</span><span>EA FC</span><span>Counter-Strike 2</span><span>Valorant</span><span>Fortnite</span><span>League of Legends</span><span>Warzone</span><span>Apex Legends</span><span>Rainbow Six Siege</span><span>Minecraft</span><span>GTA V</span><span>Rocket League</span><span>Overwatch 2</span><span>EA FC</span></div></div>
+<div class="marquee" aria-hidden="true"><div class="track"><span>Counter-Strike 2</span><span>Valorant</span><span>Fortnite</span><span>League of Legends</span><span>Call of Duty: Warzone</span><span>Apex Legends</span><span>Rainbow Six Siege</span><span>Rocket League</span><span>Overwatch 2</span><span>Dota 2</span><span>PUBG: Battlegrounds</span><span>Marvel Rivals</span><span>Counter-Strike 2</span><span>Valorant</span><span>Fortnite</span><span>League of Legends</span><span>Call of Duty: Warzone</span><span>Apex Legends</span><span>Rainbow Six Siege</span><span>Rocket League</span><span>Overwatch 2</span><span>Dota 2</span><span>PUBG: Battlegrounds</span><span>Marvel Rivals</span></div></div>
 </header>
 
 <main>
@@ -741,7 +742,7 @@ fetch('ofertas.json?t=' + Date.now()).then((r) => r.json()).then((d) => {
   const tick = all.filter((o) => o._off).map((o) => `<a href="${esc(o.link)}" target="_blank" rel="sponsored noopener">🔥 ${esc(o.titulo.split(/[,|-]/)[0].slice(0, 46))} <b>-${o._off}%</b></a>`).join('');
   $('#ticker').innerHTML = tick + tick;
   // destaque principal: maior desconto entre os marcados como destaque
-  const top = [...all].sort((a, b) => (b.destaque ? 1 : 0) - (a.destaque ? 1 : 0) || b._off - a._off)[0];
+  const top = all.find((o) => o.principal) || [...all].sort((a, b) => (b.destaque ? 1 : 0) - (a.destaque ? 1 : 0) || b._off - a._off)[0];
   $('#spot').innerHTML = `<a class="spot" href="${esc(top.link)}" target="_blank" rel="sponsored noopener">
     <div class="pic">${top._img ? `<img src="${esc(top._img)}" alt="${esc(top.titulo)}">` : ''}${top._off ? `<div class="burst"><div>-${top._off}%<small>OFF</small></div></div>` : ''}</div>
     <div class="info"><div class="lbl">⚡ Oferta em destaque · ${esc(top.categoria || '')}</div><h3>${esc(top.titulo)}</h3>${top.descricao ? `<p>${esc(top.descricao)}</p>` : ''}

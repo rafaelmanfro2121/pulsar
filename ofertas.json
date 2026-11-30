@@ -39,7 +39,8 @@
       "descricao": "144 Hz e 1 ms com tela curva: o upgrade que mais se sente em jogo competitivo.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_998626-MLB118776454106_102026-F-monitor-gamer-curvo-24-3000r-144hz-1ms-fhd-altofalante-hdmi.webp",
       "link": "https://meli.la/2QgEyjm",
-      "destaque": true
+      "destaque": true,
+      "principal": true
     },
     {
       "titulo": "Mouse Gamer Hrebos Sem Fio 8000 DPI com Base Recarregável",
