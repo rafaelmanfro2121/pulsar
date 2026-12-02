@@ -1,0 +1,30 @@
+name: Atualizar preços do Mercado Livre
+on:
+  schedule:
+    - cron: '0 9 */3 * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: precos
+  cancel-in-progress: false
+jobs:
+  precos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Ler os preços de cada link
+        run: node scripts/atualizar-precos.mjs
+      - name: Salvar se algo mudou
+        run: |
+          if git diff --quiet; then echo "Nenhum preço mudou."; exit 0; fi
+          git config user.name "pulsar-precos"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ofertas.json
+          if [ -f removidos.json ]; then git add removidos.json; fi
+          git commit -m "Preços atualizados automaticamente"
+          git push
