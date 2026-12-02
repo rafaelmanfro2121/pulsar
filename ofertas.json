@@ -129,14 +129,6 @@
       "link": "https://meli.la/26QAHjW"
     },
     {
-      "titulo": "Processador Intel Core i7-14700K 3.4GHz (5.6GHz Turbo) 20 Núcleos 28 Threads LGA 1700",
-      "categoria": "Processadores",
-      "preco": 3540,
-      "descricao": "20 núcleos e overclock liberado; aceita memórias DDR4 e DDR5.",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_651436-MLA99950950291_112025-F.webp",
-      "link": "https://meli.la/2461EbN"
-    },
-    {
       "titulo": "Placa-mãe ASUS B650M-AYW Wi-Fi AMD AM5 DDR5 mATX",
       "categoria": "Placas-mãe",
       "preco": 809,
@@ -151,12 +143,6 @@
       "descricao": "12 GB de VRAM e 192 bits: ótima entrada para jogar em 1080p e 1440p.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_865963-MLB122884367527_122026-F-placa-de-video-onix-odyssey-intel-arc-b580--12gb-gddr6.webp",
       "link": "https://meli.la/2YGQnmx"
-    },
-    {
-      "titulo": "Placa de Vídeo ASUS RTX 5060 Dual 8GB GDDR7 128 bits",
-      "categoria": "Placas de vídeo",
-      "descricao": "DLSS 4 com geração de quadros para jogar em 1080p com folga.",
-      "link": "https://meli.la/2aUCNr3"
     },
     {
       "titulo": "Placa de Vídeo ASUS Radeon RX 9060 XT Dual 16GB GDDR6",
@@ -254,10 +240,7 @@
       "link": "https://meli.la/26QAHjW",
       "preco": 3020
     },
-    "Core i7-14700K": {
-      "link": "https://meli.la/2461EbN",
-      "preco": 3540
-    },
+    "Core i7-14700K": "",
     "Placa-mãe AM5 B650": {
       "link": "https://meli.la/2ASy2yp",
       "preco": 809
@@ -266,7 +249,7 @@
       "link": "https://meli.la/2YGQnmx",
       "preco": 3411.75
     },
-    "RTX 5060": "https://meli.la/2aUCNr3",
+    "RTX 5060": "",
     "RX 9060 XT 16GB": {
       "link": "https://meli.la/1NkZtXs",
       "preco": 5292.41
