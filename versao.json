@@ -1,7 +1,7 @@
 {
   "versao": "1.8.3",
   "url": "https://github.com/rafaelmanfro2121/pulsar/releases/download/v1.8.3/Pulsar-Setup.exe",
-  "tamanho": 122227975,
-  "sha256": "5090825254c5a92e56315634d68434510d72f8dd0f9ab9cc3a34bb35bc2ea516",
+  "tamanho": 122228072,
+  "sha256": "5a1464ddeac353a40a88ceb420ba954472605a0ec598bf9ca2b1639846191525",
   "notas": "**Gargalo mostra só a peça certa, links de afiliado garantidos e atualização automática**\n\n- Depois de medir, a tela Gargalo e upgrade mostra só a peça que segurou o desempenho: onde está o gargalo, por quê e o que fazer.\n- Os botões de compra abrem sempre os links do Pulsar no Mercado Livre (nunca uma busca genérica).\n- O Pulsar procura atualização ao abrir, a cada 30 minutos e ao voltar da suspensão; o botão \"Atualizar\" aparece no topo.\n- Atualização automática: com o Pulsar na bandeja e nenhum jogo aberto, a versão nova é instalada sozinha."
 }
