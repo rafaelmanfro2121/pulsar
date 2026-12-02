@@ -4,7 +4,7 @@
     {
       "titulo": "Cabo DisplayPort 1.4 8K/4K HDR 3 m Reforçado, 240Hz, G-Sync e FreeSync - Yuso",
       "categoria": "Cabos",
-      "preco": 25.69,
+      "preco": 34.99,
       "precoAntigo": 79.99,
       "descricao": "Libera os 144/240 Hz do monitor gamer: DisplayPort 1.4 com conector banhado a ouro.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_987719-MLA117086882247_092026-F.webp",
@@ -14,7 +14,7 @@
     {
       "titulo": "Kit Teclado Gamer Mobilador RGB 80% + Suporte de Mouse, Hub e Cabo",
       "categoria": "Periféricos",
-      "preco": 91,
+      "preco": 91.34,
       "precoAntigo": 167.54,
       "descricao": "Setup completo e organizado: teclado RGB compacto 80% com acessórios inclusos.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_774118-MLB121206132577_112026-F-kit-teclado-gamer-mobilador-rgb-80-suporte-mouse-hub-cabo.webp",
@@ -24,7 +24,7 @@
     {
       "titulo": "Headset QCY H3 Pro ANC 50dB Bluetooth 5.4 Multiponto Branco",
       "categoria": "Áudio",
-      "preco": 367.68,
+      "preco": 473.88,
       "precoAntigo": 587,
       "descricao": "Cancelamento de ruído adaptativo, LDAC, drivers de 40 mm e áudio espacial 360°.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_632647-MLA119565025638_112026-F.webp",
@@ -34,7 +34,7 @@
     {
       "titulo": "Monitor Gamer Curvo 24\" 3000R 144Hz 1ms Full HD com Alto-falante HDMI",
       "categoria": "Monitores",
-      "preco": 553.08,
+      "preco": 569.84,
       "precoAntigo": 838,
       "descricao": "144 Hz e 1 ms com tela curva: o upgrade que mais se sente em jogo competitivo.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_998626-MLB118776454106_102026-F-monitor-gamer-curvo-24-3000r-144hz-1ms-fhd-altofalante-hdmi.webp",
@@ -54,7 +54,7 @@
     {
       "titulo": "Roteador TP-Link EX1500 Wi-Fi 6 AX1500 Dual Band, 4 portas Gigabit, EasyMesh",
       "categoria": "Rede",
-      "preco": 144.41,
+      "preco": 169.15,
       "precoAntigo": 199,
       "descricao": "Wi-Fi 6 com baixa latência, até 60 dispositivos e 140 m²: ping mais estável no jogo.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_628878-MLA114426044122_082026-F.webp",
@@ -63,8 +63,8 @@
     {
       "titulo": "Notebook Gamer Acer Nitro V16 Intel Core 5 210H 16GB 512GB SSD RTX 5050 16\"",
       "categoria": "Notebooks",
-      "preco": 7799,
-      "precoAntigo": 10111.24,
+      "preco": 9499,
+      "precoAntigo": 10111,
       "descricao": "RTX 5050 de 8 GB GDDR7 e 16 GB de RAM DDR5 para jogar e criar conteúdo.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_623409-MLA122463101629_112026-F.webp",
       "link": "https://meli.la/1w8MCzi"
@@ -72,16 +72,16 @@
     {
       "titulo": "Notebook Dell Alienware DA15 C5 8GB 512GB RTX Ubuntu",
       "categoria": "Notebooks",
-      "preco": 6299,
+      "preco": 6173,
       "descricao": "Tela de 15,3\" 16:10 WUXGA a 165 Hz para jogos mais fluidos.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_860147-MLB116316930411_082026-F-notebook-dell-alienware-da15c5210hd10-c5-8-512-rtx-ubuntu.webp",
-      "link": "https://meli.la/2cRZBoV"
+      "link": "https://meli.la/2cRZBoV",
+      "precoAntigo": 6299
     },
     {
       "titulo": "Notebook Dell Inspiron 15,6\" i5 16GB 1TB SSD Tela Antirreflexo",
       "categoria": "Notebooks",
-      "preco": 5788.3,
-      "precoAntigo": 8248,
+      "preco": 8248,
       "descricao": "i5, 16 GB e 1 TB de SSD: leve e pronto para estudo, trabalho e entretenimento.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_687703-MLA114543461032_082026-F.webp",
       "link": "https://meli.la/1GM1cUG"
@@ -89,7 +89,7 @@
     {
       "titulo": "Mini Desktop Intel Core i5 16GB RAM SSD 240GB + Monitor 19\" W11",
       "categoria": "Computadores",
-      "preco": 1421.5,
+      "preco": 1400,
       "precoAntigo": 1850,
       "descricao": "Kit completo com monitor, teclado, mouse e Wi-Fi 5G. Garantia de 12 meses com nota fiscal.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_630369-MLB110418651513_042026-F-mini-desktop-intel-core-i5-16gb-ram-ssd-240gbmonitor-19-w11.webp",
@@ -98,7 +98,7 @@
     {
       "titulo": "SSD Gamer Black 128GB para Notebook e Desktop - 2 anos de garantia",
       "categoria": "Armazenamento",
-      "preco": 189.99,
+      "preco": 187.09,
       "precoAntigo": 200,
       "descricao": "Troque o HD por SSD: o Windows liga e abre programas muito mais rápido.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_780416-MLB117481637701_092026-F-ssd-gamerblack-128gb-para-notebook-e-desktop-2-ano-garantia.webp",
@@ -115,7 +115,7 @@
     {
       "titulo": "Processador AMD Ryzen 7 5800X3D 4.5GHz Turbo Cache 96MB AM4",
       "categoria": "Processadores",
-      "preco": 2759,
+      "preco": 2799,
       "descricao": "96 MB de cache para jogos: o topo da plataforma AM4.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_699392-MLA113258460830_072026-F.webp",
       "link": "https://meli.la/23R3ed9"
@@ -123,7 +123,7 @@
     {
       "titulo": "Processador AMD Ryzen 7 9800X3D 104MB 4.7GHz - 5.2GHz AM5",
       "categoria": "Processadores",
-      "preco": 3020,
+      "preco": 2825,
       "descricao": "O processador mais rápido para jogos, com 3D V-Cache de 2ª geração.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_731713-MLA99495051775_112025-F.webp",
       "link": "https://meli.la/26QAHjW"
@@ -134,12 +134,13 @@
       "preco": 809,
       "descricao": "Base AM5 com DDR5, Wi-Fi 6, rede 2.5 Gb e M.2 PCIe 5.0.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_711855-MLA100039534581_122025-F.webp",
-      "link": "https://meli.la/2ASy2yp"
+      "link": "https://meli.la/2ASy2yp",
+      "precoAntigo": 919
     },
     {
       "titulo": "Placa de Vídeo Onix Odyssey Intel Arc B580 12GB GDDR6",
       "categoria": "Placas de vídeo",
-      "preco": 3411.75,
+      "preco": 3411,
       "descricao": "12 GB de VRAM e 192 bits: ótima entrada para jogar em 1080p e 1440p.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_865963-MLB122884367527_122026-F-placa-de-video-onix-odyssey-intel-arc-b580--12gb-gddr6.webp",
       "link": "https://meli.la/2YGQnmx"
@@ -147,15 +148,16 @@
     {
       "titulo": "Placa de Vídeo ASUS Radeon RX 9060 XT Dual 16GB GDDR6",
       "categoria": "Placas de vídeo",
-      "preco": 5292.41,
+      "preco": 5292,
       "descricao": "16 GB de VRAM em formato compacto com duas ventoinhas Axial-tech.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_742955-MLA93975217853_102025-F.webp",
-      "link": "https://meli.la/1NkZtXs"
+      "link": "https://meli.la/1NkZtXs",
+      "precoAntigo": 6529
     },
     {
       "titulo": "Placa de Vídeo Zotac RTX 5060 Ti Twin Edge OC 16GB GDDR7",
       "categoria": "Placas de vídeo",
-      "preco": 8911.9,
+      "preco": 8911,
       "descricao": "16 GB GDDR7 e overclock de fábrica: folga de VRAM para jogos novos.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_946697-MLB121401699097_112026-F-placa-de-video-zotac-rtx-5060-ti-twin-edge-oc-16gb-gddr7.webp",
       "link": "https://meli.la/2DGsS6C"
@@ -163,7 +165,7 @@
     {
       "titulo": "Placa de Vídeo Galax RTX 5070 12GB GDDR7",
       "categoria": "Placas de vídeo",
-      "preco": 7299.99,
+      "preco": 7099,
       "descricao": "12 GB GDDR7 e 192 bits: feita para jogar em 1440p no alto.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_689714-MLA99969871161_112025-F.webp",
       "link": "https://meli.la/1sR9akT"
@@ -194,8 +196,8 @@
     {
       "titulo": "Placa de Vídeo Zotac RTX 5090 Solid OC 32GB GDDR7",
       "categoria": "Placas de vídeo",
-      "preco": 36281.8,
-      "precoAntigo": 39281.8,
+      "preco": 37876,
+      "precoAntigo": 39870,
       "descricao": "32 GB GDDR7 e 512 bits: o máximo em 4K e 8K.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_821551-MLA82393774374_022025-F.webp",
       "link": "https://meli.la/289tkRi"
@@ -203,7 +205,7 @@
     {
       "titulo": "Memória G.Skill Trident Z RGB DDR4 32GB (2x16GB) 3600MHz",
       "categoria": "Memória",
-      "preco": 4594.11,
+      "preco": 4594,
       "descricao": "32 GB em dual channel a 3600 MHz, com dissipador de alumínio RGB.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_845077-MLB117413986731_092026-F-memoria-ddr4-32gb-2x16gb-3600mhz-gskill-trident-z-rgb.webp",
       "link": "https://meli.la/2hKFdAb"
@@ -211,8 +213,8 @@
     {
       "titulo": "Memória Corsair Vengeance RGB DDR5 32GB (2x16GB) 6000MHz CL30",
       "categoria": "Memória",
-      "preco": 5428.98,
-      "precoAntigo": 9129.51,
+      "preco": 5428,
+      "precoAntigo": 9129,
       "descricao": "O ponto ideal para Ryzen AM5: 6000 MHz com latência CL30.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_670728-MLB119886322582_112026-F-memoria-corsair-vengeance-rgb-2x16gb-6000mhz-ddr5-cl30.webp",
       "link": "https://meli.la/32YHawd"
@@ -220,7 +222,7 @@
     {
       "titulo": "Placa de Vídeo ASRock Challenger OC RX 9070 XT 16GB GDDR6",
       "categoria": "Placas de vídeo",
-      "preco": 10369.99,
+      "preco": 10369,
       "descricao": "16 GB GDDR6 com overclock de fábrica e três ventoinhas.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_869307-MLB120137973462_112026-F-placa-de-video-asrock-challenger-oc-rx-9070-xt-16gb-gddr6.webp",
       "link": "https://meli.la/2sQvcDZ"
@@ -233,12 +235,12 @@
     },
     "Ryzen 7 5800X3D": {
       "link": "https://meli.la/23R3ed9",
-      "preco": 2759
+      "preco": 2799
     },
     "Ryzen 7 7800X3D": "",
     "Ryzen 7 9800X3D": {
       "link": "https://meli.la/26QAHjW",
-      "preco": 3020
+      "preco": 2825
     },
     "Core i7-14700K": "",
     "Placa-mãe AM5 B650": {
@@ -247,20 +249,20 @@
     },
     "Arc B580": {
       "link": "https://meli.la/2YGQnmx",
-      "preco": 3411.75
+      "preco": 3411
     },
     "RTX 5060": "",
     "RX 9060 XT 16GB": {
       "link": "https://meli.la/1NkZtXs",
-      "preco": 5292.41
+      "preco": 5292
     },
     "RTX 5060 Ti 16GB": {
       "link": "https://meli.la/2DGsS6C",
-      "preco": 8911.9
+      "preco": 8911
     },
     "RTX 5070": {
       "link": "https://meli.la/1sR9akT",
-      "preco": 7299.99
+      "preco": 7099
     },
     "RX 9070": "",
     "RTX 5070 Ti": {
@@ -277,15 +279,15 @@
     },
     "RTX 5090": {
       "link": "https://meli.la/289tkRi",
-      "preco": 36281.8
+      "preco": 37876
     },
     "Kit 2x16 GB DDR4 3600 CL16": {
       "link": "https://meli.la/2hKFdAb",
-      "preco": 4594.11
+      "preco": 4594
     },
     "Kit 2x16 GB DDR5 6000 CL30": {
       "link": "https://meli.la/32YHawd",
-      "preco": 5428.98
+      "preco": 5428
     }
   }
 }
