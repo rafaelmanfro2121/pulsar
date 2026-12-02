@@ -33,6 +33,7 @@ Para adicionar uma oferta, edite `ofertas.json` aqui no GitHub (ícone de lápis
 - `imagem`: clique com o botão direito na foto do anúncio > "Copiar endereço da imagem" (precisa ser do `mlstatic.com`).
 - `destaque: true`: aparece primeiro e também no Painel do app.
 - `principal: true`: vira o card grande de destaque da seção Promoções do site (use em só um produto).
+- `upgrade: "cpu"` (ou `"gpu"`, `"ram"`, `"vram"`): o app usa esse produto como sugestão de upgrade na tela **Gargalo e upgrade** quando aquela peça for o gargalo. Sem isso, o botão abre uma busca no Mercado Livre.
 - `precoAntigo` e `parcelas` são opcionais.
 
 Depois de salvar, o site atualiza em 1 ou 2 minutos e o app mostra as ofertas novas na próxima vez que a aba for aberta.
