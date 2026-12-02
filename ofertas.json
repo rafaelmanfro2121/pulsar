@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-30",
+  "atualizado": "2026-12-02",
   "ofertas": [
     {
       "titulo": "Cabo DisplayPort 1.4 8K/4K HDR 3 m Reforçado, 240Hz, G-Sync e FreeSync - Yuso",
@@ -103,26 +103,206 @@
       "descricao": "Troque o HD por SSD: o Windows liga e abre programas muito mais rápido.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_780416-MLB117481637701_092026-F-ssd-gamerblack-128gb-para-notebook-e-desktop-2-ano-garantia.webp",
       "link": "https://meli.la/2ALQf4m"
+    },
+    {
+      "titulo": "Processador AMD Ryzen 7 5700X3D 4.1GHz 8 Núcleos 16 Threads AM4",
+      "categoria": "Processadores",
+      "preco": 2550,
+      "descricao": "8 núcleos com 3D V-Cache: o melhor upgrade para quem já tem placa-mãe AM4.",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_792911-MLA100038055161_122025-F.webp",
+      "link": "https://meli.la/2je1Rfo"
+    },
+    {
+      "titulo": "Processador AMD Ryzen 7 5800X3D 4.5GHz Turbo Cache 96MB AM4",
+      "categoria": "Processadores",
+      "preco": 2759,
+      "descricao": "96 MB de cache para jogos: o topo da plataforma AM4.",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_699392-MLA113258460830_072026-F.webp",
+      "link": "https://meli.la/23R3ed9"
+    },
+    {
+      "titulo": "Processador AMD Ryzen 7 9800X3D 104MB 4.7GHz - 5.2GHz AM5",
+      "categoria": "Processadores",
+      "preco": 3020,
+      "descricao": "O processador mais rápido para jogos, com 3D V-Cache de 2ª geração.",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_731713-MLA99495051775_112025-F.webp",
+      "link": "https://meli.la/26QAHjW"
+    },
+    {
+      "titulo": "Processador Intel Core i7-14700K 3.4GHz (5.6GHz Turbo) 20 Núcleos 28 Threads LGA 1700",
+      "categoria": "Processadores",
+      "preco": 3540,
+      "descricao": "20 núcleos e overclock liberado; aceita memórias DDR4 e DDR5.",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_651436-MLA99950950291_112025-F.webp",
+      "link": "https://meli.la/2461EbN"
+    },
+    {
+      "titulo": "Placa-mãe ASUS B650M-AYW Wi-Fi AMD AM5 DDR5 mATX",
+      "categoria": "Placas-mãe",
+      "preco": 809,
+      "descricao": "Base AM5 com DDR5, Wi-Fi 6, rede 2.5 Gb e M.2 PCIe 5.0.",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_711855-MLA100039534581_122025-F.webp",
+      "link": "https://meli.la/2ASy2yp"
+    },
+    {
+      "titulo": "Placa de Vídeo Onix Odyssey Intel Arc B580 12GB GDDR6",
+      "categoria": "Placas de vídeo",
+      "preco": 3411.75,
+      "descricao": "12 GB de VRAM e 192 bits: ótima entrada para jogar em 1080p e 1440p.",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_865963-MLB122884367527_122026-F-placa-de-video-onix-odyssey-intel-arc-b580--12gb-gddr6.webp",
+      "link": "https://meli.la/2YGQnmx"
+    },
+    {
+      "titulo": "Placa de Vídeo ASUS RTX 5060 Dual 8GB GDDR7 128 bits",
+      "categoria": "Placas de vídeo",
+      "descricao": "DLSS 4 com geração de quadros para jogar em 1080p com folga.",
+      "link": "https://meli.la/2aUCNr3"
+    },
+    {
+      "titulo": "Placa de Vídeo ASUS Radeon RX 9060 XT Dual 16GB GDDR6",
+      "categoria": "Placas de vídeo",
+      "preco": 5292.41,
+      "descricao": "16 GB de VRAM em formato compacto com duas ventoinhas Axial-tech.",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_742955-MLA93975217853_102025-F.webp",
+      "link": "https://meli.la/1NkZtXs"
+    },
+    {
+      "titulo": "Placa de Vídeo Zotac RTX 5060 Ti Twin Edge OC 16GB GDDR7",
+      "categoria": "Placas de vídeo",
+      "preco": 8911.9,
+      "descricao": "16 GB GDDR7 e overclock de fábrica: folga de VRAM para jogos novos.",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_946697-MLB121401699097_112026-F-placa-de-video-zotac-rtx-5060-ti-twin-edge-oc-16gb-gddr7.webp",
+      "link": "https://meli.la/2DGsS6C"
+    },
+    {
+      "titulo": "Placa de Vídeo Galax RTX 5070 12GB GDDR7",
+      "categoria": "Placas de vídeo",
+      "preco": 7299.99,
+      "descricao": "12 GB GDDR7 e 192 bits: feita para jogar em 1440p no alto.",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_689714-MLA99969871161_112025-F.webp",
+      "link": "https://meli.la/1sR9akT"
+    },
+    {
+      "titulo": "Placa de Vídeo MSI RTX 5070 Ti Ventus 3X OC 16GB GDDR7",
+      "categoria": "Placas de vídeo",
+      "preco": 10999,
+      "descricao": "16 GB GDDR7 e 256 bits: 1440p no máximo e 4K com DLSS.",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_946715-MLA100037988887_122025-F.webp",
+      "link": "https://meli.la/2FL7ckR"
+    },
+    {
+      "titulo": "Placa de Vídeo ASRock RX 9070 XT Steel Legend ARGB 16GB",
+      "categoria": "Placas de vídeo",
+      "preco": 8239,
+      "descricao": "16 GB e desempenho de topo em 1440p e 4K, com iluminação ARGB.",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_736903-MLA99484759520_112025-F.webp",
+      "link": "https://meli.la/2oabjUV"
+    },
+    {
+      "titulo": "Placa de Vídeo Palit RTX 5080 Infinity 3 16GB GDDR7",
+      "categoria": "Placas de vídeo",
+      "preco": 15419,
+      "descricao": "Arquitetura Blackwell com 16 GB GDDR7 para jogar em 4K.",
+      "link": "https://meli.la/31FWMbs"
+    },
+    {
+      "titulo": "Placa de Vídeo Zotac RTX 5090 Solid OC 32GB GDDR7",
+      "categoria": "Placas de vídeo",
+      "preco": 36281.8,
+      "precoAntigo": 39281.8,
+      "descricao": "32 GB GDDR7 e 512 bits: o máximo em 4K e 8K.",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_821551-MLA82393774374_022025-F.webp",
+      "link": "https://meli.la/289tkRi"
+    },
+    {
+      "titulo": "Memória G.Skill Trident Z RGB DDR4 32GB (2x16GB) 3600MHz",
+      "categoria": "Memória",
+      "preco": 4594.11,
+      "descricao": "32 GB em dual channel a 3600 MHz, com dissipador de alumínio RGB.",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_845077-MLB117413986731_092026-F-memoria-ddr4-32gb-2x16gb-3600mhz-gskill-trident-z-rgb.webp",
+      "link": "https://meli.la/2hKFdAb"
+    },
+    {
+      "titulo": "Memória Corsair Vengeance RGB DDR5 32GB (2x16GB) 6000MHz CL30",
+      "categoria": "Memória",
+      "preco": 5428.98,
+      "precoAntigo": 9129.51,
+      "descricao": "O ponto ideal para Ryzen AM5: 6000 MHz com latência CL30.",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_670728-MLB119886322582_112026-F-memoria-corsair-vengeance-rgb-2x16gb-6000mhz-ddr5-cl30.webp",
+      "link": "https://meli.la/32YHawd"
+    },
+    {
+      "titulo": "Placa de Vídeo ASRock Challenger OC RX 9070 XT 16GB GDDR6",
+      "categoria": "Placas de vídeo",
+      "preco": 10369.99,
+      "descricao": "16 GB GDDR6 com overclock de fábrica e três ventoinhas.",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_869307-MLB120137973462_112026-F-placa-de-video-asrock-challenger-oc-rx-9070-xt-16gb-gddr6.webp",
+      "link": "https://meli.la/2sQvcDZ"
     }
   ],
   "upgrades": {
-    "Ryzen 7 5700X3D": { "link": "https://meli.la/2je1Rfo", "preco": 2550.00 },
-    "Ryzen 7 5800X3D": { "link": "https://meli.la/23R3ed9", "preco": 2759.00 },
+    "Ryzen 7 5700X3D": {
+      "link": "https://meli.la/2je1Rfo",
+      "preco": 2550
+    },
+    "Ryzen 7 5800X3D": {
+      "link": "https://meli.la/23R3ed9",
+      "preco": 2759
+    },
     "Ryzen 7 7800X3D": "",
-    "Ryzen 7 9800X3D": { "link": "https://meli.la/26QAHjW", "preco": 3020.00 },
-    "Core i7-14700K": { "link": "https://meli.la/2461EbN", "preco": 3540.00 },
-    "Placa-mãe AM5 B650": { "link": "https://meli.la/2ASy2yp", "preco": 809.00 },
-    "Arc B580": { "link": "https://meli.la/2YGQnmx", "preco": 3411.75 },
+    "Ryzen 7 9800X3D": {
+      "link": "https://meli.la/26QAHjW",
+      "preco": 3020
+    },
+    "Core i7-14700K": {
+      "link": "https://meli.la/2461EbN",
+      "preco": 3540
+    },
+    "Placa-mãe AM5 B650": {
+      "link": "https://meli.la/2ASy2yp",
+      "preco": 809
+    },
+    "Arc B580": {
+      "link": "https://meli.la/2YGQnmx",
+      "preco": 3411.75
+    },
     "RTX 5060": "https://meli.la/2aUCNr3",
-    "RX 9060 XT 16GB": { "link": "https://meli.la/1NkZtXs", "preco": 5292.41 },
-    "RTX 5060 Ti 16GB": { "link": "https://meli.la/2DGsS6C", "preco": 8911.90 },
-    "RTX 5070": { "link": "https://meli.la/1sR9akT", "preco": 7299.99 },
+    "RX 9060 XT 16GB": {
+      "link": "https://meli.la/1NkZtXs",
+      "preco": 5292.41
+    },
+    "RTX 5060 Ti 16GB": {
+      "link": "https://meli.la/2DGsS6C",
+      "preco": 8911.9
+    },
+    "RTX 5070": {
+      "link": "https://meli.la/1sR9akT",
+      "preco": 7299.99
+    },
     "RX 9070": "",
-    "RTX 5070 Ti": { "link": "https://meli.la/2FL7ckR", "preco": 10999.00 },
-    "RX 9070 XT": { "link": "https://meli.la/2oabjUV", "preco": 8239.00 },
-    "RTX 5080": { "link": "https://meli.la/31FWMbs", "preco": 15419.00 },
-    "RTX 5090": { "link": "https://meli.la/289tkRi", "preco": 36281.80 },
-    "Kit 2x16 GB DDR4 3600 CL16": { "link": "https://meli.la/2hKFdAb", "preco": 4594.11 },
-    "Kit 2x16 GB DDR5 6000 CL30": { "link": "https://meli.la/32YHawd", "preco": 5428.98 }
+    "RTX 5070 Ti": {
+      "link": "https://meli.la/2FL7ckR",
+      "preco": 10999
+    },
+    "RX 9070 XT": {
+      "link": "https://meli.la/2oabjUV",
+      "preco": 8239
+    },
+    "RTX 5080": {
+      "link": "https://meli.la/31FWMbs",
+      "preco": 15419
+    },
+    "RTX 5090": {
+      "link": "https://meli.la/289tkRi",
+      "preco": 36281.8
+    },
+    "Kit 2x16 GB DDR4 3600 CL16": {
+      "link": "https://meli.la/2hKFdAb",
+      "preco": 4594.11
+    },
+    "Kit 2x16 GB DDR5 6000 CL30": {
+      "link": "https://meli.la/32YHawd",
+      "preco": 5428.98
+    }
   }
 }
