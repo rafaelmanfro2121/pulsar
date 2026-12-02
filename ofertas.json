@@ -196,8 +196,7 @@
     {
       "titulo": "Placa de Vídeo Zotac RTX 5090 Solid OC 32GB GDDR7",
       "categoria": "Placas de vídeo",
-      "preco": 37876,
-      "precoAntigo": 39870,
+      "preco": 37989,
       "descricao": "32 GB GDDR7 e 512 bits: o máximo em 4K e 8K.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_821551-MLA82393774374_022025-F.webp",
       "link": "https://meli.la/289tkRi"
@@ -279,7 +278,7 @@
     },
     "RTX 5090": {
       "link": "https://meli.la/289tkRi",
-      "preco": 37876
+      "preco": 37989
     },
     "Kit 2x16 GB DDR4 3600 CL16": {
       "link": "https://meli.la/2hKFdAb",
