@@ -14,7 +14,7 @@
     {
       "titulo": "Kit Teclado Gamer Mobilador RGB 80% + Suporte de Mouse, Hub e Cabo",
       "categoria": "Periféricos",
-      "preco": 91.00,
+      "preco": 91,
       "precoAntigo": 167.54,
       "descricao": "Setup completo e organizado: teclado RGB compacto 80% com acessórios inclusos.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_774118-MLB121206132577_112026-F-kit-teclado-gamer-mobilador-rgb-80-suporte-mouse-hub-cabo.webp",
@@ -25,7 +25,7 @@
       "titulo": "Headset QCY H3 Pro ANC 50dB Bluetooth 5.4 Multiponto Branco",
       "categoria": "Áudio",
       "preco": 367.68,
-      "precoAntigo": 587.00,
+      "precoAntigo": 587,
       "descricao": "Cancelamento de ruído adaptativo, LDAC, drivers de 40 mm e áudio espacial 360°.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_632647-MLA119565025638_112026-F.webp",
       "link": "https://meli.la/2kdrnHL",
@@ -35,7 +35,7 @@
       "titulo": "Monitor Gamer Curvo 24\" 3000R 144Hz 1ms Full HD com Alto-falante HDMI",
       "categoria": "Monitores",
       "preco": 553.08,
-      "precoAntigo": 838.00,
+      "precoAntigo": 838,
       "descricao": "144 Hz e 1 ms com tela curva: o upgrade que mais se sente em jogo competitivo.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_998626-MLB118776454106_102026-F-monitor-gamer-curvo-24-3000r-144hz-1ms-fhd-altofalante-hdmi.webp",
       "link": "https://meli.la/2QgEyjm",
@@ -46,7 +46,7 @@
       "titulo": "Mouse Gamer Hrebos Sem Fio 8000 DPI com Base Recarregável",
       "categoria": "Periféricos",
       "preco": 135.05,
-      "precoAntigo": 199.00,
+      "precoAntigo": 199,
       "descricao": "Sem fio, 8000 DPI e base de carregamento RGB: precisão sem cabo atrapalhando a mira.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_912147-MLA117946196599_092026-F-mouse-gamer-hrebos-sem-fio-8000-dpi-com-base-recarregavel.webp",
       "link": "https://meli.la/2CgBTKN"
@@ -55,7 +55,7 @@
       "titulo": "Roteador TP-Link EX1500 Wi-Fi 6 AX1500 Dual Band, 4 portas Gigabit, EasyMesh",
       "categoria": "Rede",
       "preco": 144.41,
-      "precoAntigo": 199.00,
+      "precoAntigo": 199,
       "descricao": "Wi-Fi 6 com baixa latência, até 60 dispositivos e 140 m²: ping mais estável no jogo.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_628878-MLA114426044122_082026-F.webp",
       "link": "https://meli.la/1XLMvpa"
@@ -63,7 +63,7 @@
     {
       "titulo": "Notebook Gamer Acer Nitro V16 Intel Core 5 210H 16GB 512GB SSD RTX 5050 16\"",
       "categoria": "Notebooks",
-      "preco": 7799.00,
+      "preco": 7799,
       "precoAntigo": 10111.24,
       "descricao": "RTX 5050 de 8 GB GDDR7 e 16 GB de RAM DDR5 para jogar e criar conteúdo.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_623409-MLA122463101629_112026-F.webp",
@@ -72,7 +72,7 @@
     {
       "titulo": "Notebook Dell Alienware DA15 C5 8GB 512GB RTX Ubuntu",
       "categoria": "Notebooks",
-      "preco": 6299.00,
+      "preco": 6299,
       "descricao": "Tela de 15,3\" 16:10 WUXGA a 165 Hz para jogos mais fluidos.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_860147-MLB116316930411_082026-F-notebook-dell-alienware-da15c5210hd10-c5-8-512-rtx-ubuntu.webp",
       "link": "https://meli.la/2cRZBoV"
@@ -80,8 +80,8 @@
     {
       "titulo": "Notebook Dell Inspiron 15,6\" i5 16GB 1TB SSD Tela Antirreflexo",
       "categoria": "Notebooks",
-      "preco": 5788.30,
-      "precoAntigo": 8248.00,
+      "preco": 5788.3,
+      "precoAntigo": 8248,
       "descricao": "i5, 16 GB e 1 TB de SSD: leve e pronto para estudo, trabalho e entretenimento.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_687703-MLA114543461032_082026-F.webp",
       "link": "https://meli.la/1GM1cUG"
@@ -89,8 +89,8 @@
     {
       "titulo": "Mini Desktop Intel Core i5 16GB RAM SSD 240GB + Monitor 19\" W11",
       "categoria": "Computadores",
-      "preco": 1421.50,
-      "precoAntigo": 1850.00,
+      "preco": 1421.5,
+      "precoAntigo": 1850,
       "descricao": "Kit completo com monitor, teclado, mouse e Wi-Fi 5G. Garantia de 12 meses com nota fiscal.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_630369-MLB110418651513_042026-F-mini-desktop-intel-core-i5-16gb-ram-ssd-240gbmonitor-19-w11.webp",
       "link": "https://meli.la/2sPZkGt"
@@ -99,10 +99,30 @@
       "titulo": "SSD Gamer Black 128GB para Notebook e Desktop - 2 anos de garantia",
       "categoria": "Armazenamento",
       "preco": 189.99,
-      "precoAntigo": 200.00,
+      "precoAntigo": 200,
       "descricao": "Troque o HD por SSD: o Windows liga e abre programas muito mais rápido.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_780416-MLB117481637701_092026-F-ssd-gamerblack-128gb-para-notebook-e-desktop-2-ano-garantia.webp",
       "link": "https://meli.la/2ALQf4m"
     }
-  ]
+  ],
+  "upgrades": {
+    "Ryzen 7 5700X3D": "",
+    "Ryzen 7 5800X3D": "",
+    "Ryzen 7 7800X3D": "",
+    "Ryzen 7 9800X3D": "",
+    "Core i7-14700K": "",
+    "Placa-mãe AM5 B650": "",
+    "Arc B580": "",
+    "RTX 5060": "",
+    "RX 9060 XT 16GB": "",
+    "RTX 5060 Ti 16GB": "",
+    "RTX 5070": "",
+    "RX 9070": "",
+    "RTX 5070 Ti": "",
+    "RX 9070 XT": "",
+    "RTX 5080": "",
+    "RTX 5090": "",
+    "Kit 2x16 GB DDR4 3600 CL16": "",
+    "Kit 2x16 GB DDR5 6000 CL30": ""
+  }
 }
