@@ -1,7 +1,1 @@
-{
-  "versao": "1.8.4",
-  "url": "https://github.com/rafaelmanfro2121/pulsar/releases/download/v1.8.4/Pulsar-Setup.exe",
-  "tamanho": 122228123,
-  "sha256": "22e1cf43b0889cc8d2909e7dfb5e09c0bc669cd3d900cbf40010712fe500b90c",
-  "notas": "**Links de compra conferidos um por um**\n\n- Todos os produtos sugeridos abrem o link do Pulsar no Mercado Livre, conferido produto por produto.\n- A lista de links vem do site: um link retirado de lá some do app na hora, sem precisar de versão nova.\n- Inclui tudo da 1.8.3: gargalo mostrando só a peça certa e atualização automática."
-}
+{"versao":"1.8.5","url":"https://github.com/rafaelmanfro2121/pulsar/releases/download/v1.8.5/Pulsar-Setup.exe","tamanho":122230717,"sha256":"408af91b3cd8d77a53832711ddedfbe0caeb3e533f1fbde31136e5e036f7fa5d","notas":"Gargalo mais preciso: mede a thread principal do jogo (o processador no limite não fica mais escondido em jogos como CS2 e Valorant)."}
