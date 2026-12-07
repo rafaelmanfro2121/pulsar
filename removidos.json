@@ -9,5 +9,42 @@
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_869307-MLB120137973462_112026-F-placa-de-video-asrock-challenger-oc-rx-9070-xt-16gb-gddr6.webp",
       "link": "https://meli.la/2sQvcDZ"
     }
+  },
+  {
+    "quando": "2026-12-07",
+    "oferta": {
+      "titulo": "Placa de Vídeo Onix Odyssey Intel Arc B580 12GB GDDR6",
+      "categoria": "Placas de vídeo",
+      "preco": 3411,
+      "descricao": "12 GB de VRAM e 192 bits: ótima entrada para jogar em 1080p e 1440p.",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_865963-MLB122884367527_122026-F-placa-de-video-onix-odyssey-intel-arc-b580--12gb-gddr6.webp",
+      "link": "https://meli.la/2YGQnmx"
+    }
+  },
+  {
+    "quando": "2026-12-07",
+    "oferta": {
+      "titulo": "Placa de Vídeo Palit RTX 5080 Infinity 3 16GB GDDR7",
+      "categoria": "Placas de vídeo",
+      "preco": 15419,
+      "descricao": "Arquitetura Blackwell com 16 GB GDDR7 para jogar em 4K.",
+      "link": "https://meli.la/31FWMbs"
+    }
+  },
+  {
+    "quando": "2026-12-07",
+    "upgrade": "Arc B580",
+    "valor": {
+      "link": "https://meli.la/2YGQnmx",
+      "preco": 3411
+    }
+  },
+  {
+    "quando": "2026-12-07",
+    "upgrade": "RTX 5080",
+    "valor": {
+      "link": "https://meli.la/31FWMbs",
+      "preco": 15419
+    }
   }
 ]

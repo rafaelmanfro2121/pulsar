@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-04",
+  "atualizado": "2026-12-07",
   "ofertas": [
     {
       "titulo": "Cabo DisplayPort 1.4 8K/4K HDR 3 m Reforçado, 240Hz, G-Sync e FreeSync - Yuso",
@@ -14,7 +14,7 @@
     {
       "titulo": "Kit Teclado Gamer Mobilador RGB 80% + Suporte de Mouse, Hub e Cabo",
       "categoria": "Periféricos",
-      "preco": 91.34,
+      "preco": 108.22,
       "precoAntigo": 167.54,
       "descricao": "Setup completo e organizado: teclado RGB compacto 80% com acessórios inclusos.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_774118-MLB121206132577_112026-F-kit-teclado-gamer-mobilador-rgb-80-suporte-mouse-hub-cabo.webp",
@@ -24,7 +24,7 @@
     {
       "titulo": "Headset QCY H3 Pro ANC 50dB Bluetooth 5.4 Multiponto Branco",
       "categoria": "Áudio",
-      "preco": 473.88,
+      "preco": 429.98,
       "precoAntigo": 587,
       "descricao": "Cancelamento de ruído adaptativo, LDAC, drivers de 40 mm e áudio espacial 360°.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_632647-MLA119565025638_112026-F.webp",
@@ -54,7 +54,7 @@
     {
       "titulo": "Roteador TP-Link EX1500 Wi-Fi 6 AX1500 Dual Band, 4 portas Gigabit, EasyMesh",
       "categoria": "Rede",
-      "preco": 169.15,
+      "preco": 167.27,
       "precoAntigo": 199,
       "descricao": "Wi-Fi 6 com baixa latência, até 60 dispositivos e 140 m²: ping mais estável no jogo.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_628878-MLA114426044122_082026-F.webp",
@@ -72,10 +72,11 @@
     {
       "titulo": "Notebook Dell Alienware DA15 C5 8GB 512GB RTX Ubuntu",
       "categoria": "Notebooks",
-      "preco": 6299,
+      "preco": 6173,
       "descricao": "Tela de 15,3\" 16:10 WUXGA a 165 Hz para jogos mais fluidos.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_860147-MLB116316930411_082026-F-notebook-dell-alienware-da15c5210hd10-c5-8-512-rtx-ubuntu.webp",
-      "link": "https://meli.la/2cRZBoV"
+      "link": "https://meli.la/2cRZBoV",
+      "precoAntigo": 6299
     },
     {
       "titulo": "Notebook Dell Inspiron 15,6\" i5 16GB 1TB SSD Tela Antirreflexo",
@@ -114,7 +115,7 @@
     {
       "titulo": "Processador AMD Ryzen 7 5800X3D 4.5GHz Turbo Cache 96MB AM4",
       "categoria": "Processadores",
-      "preco": 2845,
+      "preco": 2660,
       "descricao": "96 MB de cache para jogos: o topo da plataforma AM4.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_699392-MLA113258460830_072026-F.webp",
       "link": "https://meli.la/23R3ed9",
@@ -123,11 +124,10 @@
     {
       "titulo": "Processador AMD Ryzen 7 9800X3D 104MB 4.7GHz - 5.2GHz AM5",
       "categoria": "Processadores",
-      "preco": 2351,
+      "preco": 2825,
       "descricao": "O processador mais rápido para jogos, com 3D V-Cache de 2ª geração.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_731713-MLA99495051775_112025-F.webp",
-      "link": "https://meli.la/26QAHjW",
-      "precoAntigo": 2799
+      "link": "https://meli.la/26QAHjW"
     },
     {
       "titulo": "Placa-mãe ASUS B650M-AYW Wi-Fi AMD AM5 DDR5 mATX",
@@ -137,14 +137,6 @@
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_711855-MLA100039534581_122025-F.webp",
       "link": "https://meli.la/2ASy2yp",
       "precoAntigo": 919
-    },
-    {
-      "titulo": "Placa de Vídeo Onix Odyssey Intel Arc B580 12GB GDDR6",
-      "categoria": "Placas de vídeo",
-      "preco": 3411,
-      "descricao": "12 GB de VRAM e 192 bits: ótima entrada para jogar em 1080p e 1440p.",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_865963-MLB122884367527_122026-F-placa-de-video-onix-odyssey-intel-arc-b580--12gb-gddr6.webp",
-      "link": "https://meli.la/2YGQnmx"
     },
     {
       "titulo": "Placa de Vídeo ASUS Radeon RX 9060 XT Dual 16GB GDDR6",
@@ -189,20 +181,13 @@
       "link": "https://meli.la/2oabjUV"
     },
     {
-      "titulo": "Placa de Vídeo Palit RTX 5080 Infinity 3 16GB GDDR7",
-      "categoria": "Placas de vídeo",
-      "preco": 15419,
-      "descricao": "Arquitetura Blackwell com 16 GB GDDR7 para jogar em 4K.",
-      "link": "https://meli.la/31FWMbs"
-    },
-    {
       "titulo": "Placa de Vídeo Zotac RTX 5090 Solid OC 32GB GDDR7",
       "categoria": "Placas de vídeo",
-      "preco": 37886,
+      "preco": 36089,
       "descricao": "32 GB GDDR7 e 512 bits: o máximo em 4K e 8K.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_821551-MLA82393774374_022025-F.webp",
       "link": "https://meli.la/289tkRi",
-      "precoAntigo": 39880
+      "precoAntigo": 37989
     },
     {
       "titulo": "Memória G.Skill Trident Z RGB DDR4 32GB (2x16GB) 3600MHz",
@@ -229,22 +214,19 @@
     },
     "Ryzen 7 5800X3D": {
       "link": "https://meli.la/23R3ed9",
-      "preco": 2845
+      "preco": 2660
     },
     "Ryzen 7 7800X3D": "",
     "Ryzen 7 9800X3D": {
       "link": "https://meli.la/26QAHjW",
-      "preco": 2351
+      "preco": 2825
     },
     "Core i7-14700K": "",
     "Placa-mãe AM5 B650": {
       "link": "https://meli.la/2ASy2yp",
       "preco": 809
     },
-    "Arc B580": {
-      "link": "https://meli.la/2YGQnmx",
-      "preco": 3411
-    },
+    "Arc B580": "",
     "RTX 5060": "",
     "RX 9060 XT 16GB": {
       "link": "https://meli.la/1NkZtXs",
@@ -267,13 +249,10 @@
       "link": "https://meli.la/2oabjUV",
       "preco": 8239
     },
-    "RTX 5080": {
-      "link": "https://meli.la/31FWMbs",
-      "preco": 15419
-    },
+    "RTX 5080": "",
     "RTX 5090": {
       "link": "https://meli.la/289tkRi",
-      "preco": 37886
+      "preco": 36089
     },
     "Kit 2x16 GB DDR4 3600 CL16": {
       "link": "https://meli.la/2hKFdAb",
