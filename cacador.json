@@ -1,0 +1,24 @@
+{
+  "_como_usar": "Cada item de 'buscas' é um segmento que o robô vasculha todo dia no Mercado Livre. Para mudar, edite aqui no GitHub (lápis). 'termo' é o que ele digita na busca; 'categoria' é o nome que aparece no site; 'quantidade' é quantas ofertas ele traz desse segmento; 'descontoMinimo' em %; 'precoMin'/'precoMax' em reais (opcionais); 'exigir' = palavras que o título TEM que ter; 'evitar' = palavras que descartam o produto.",
+  "afiliado": {
+    "matt_word": "",
+    "matt_tool": ""
+  },
+  "padrao": {
+    "quantidade": 3,
+    "descontoMinimo": 15,
+    "notaMinima": 4.3
+  },
+  "limiteTotal": 30,
+  "buscas": [
+    { "termo": "mouse gamer", "categoria": "Periféricos", "precoMin": 60, "evitar": ["mousepad", "mouse pad", "kit"] },
+    { "termo": "teclado mecanico gamer", "categoria": "Periféricos", "precoMin": 80, "exigir": ["teclado"] },
+    { "termo": "headset gamer", "categoria": "Áudio", "precoMin": 80 },
+    { "termo": "monitor gamer 144hz", "categoria": "Monitores", "precoMin": 400, "exigir": ["monitor"] },
+    { "termo": "ssd nvme 1tb", "categoria": "Armazenamento", "precoMin": 200, "exigir": ["ssd"] },
+    { "termo": "memoria ram ddr4 16gb", "categoria": "Memória", "precoMin": 100, "exigir": ["16"] },
+    { "termo": "placa de video", "categoria": "Placas de vídeo", "precoMin": 900, "exigir": ["placa de v"], "quantidade": 2 },
+    { "termo": "cadeira gamer", "categoria": "Cadeiras", "precoMin": 400, "exigir": ["cadeira"], "quantidade": 2 },
+    { "termo": "controle xbox", "categoria": "Controles", "precoMin": 150, "exigir": ["controle"], "quantidade": 2 }
+  ]
+}

@@ -47,7 +47,8 @@ function sameProduct(expected, got) {
 
 const data = JSON.parse(fs.readFileSync(FILE, 'utf8'));
 const links = new Map(); // link -> { titulo, preco }
-for (const o of data.ofertas || []) if (o.link) links.set(o.link, { titulo: o.titulo, preco: o.preco });
+// as ofertas automáticas ("auto": true) são renovadas todo dia pelo cacar-ofertas.mjs, então ficam de fora daqui
+for (const o of data.ofertas || []) if (o.link && !o.auto) links.set(o.link, { titulo: o.titulo, preco: o.preco });
 for (const [k, v] of Object.entries(data.upgrades || {})) { const l = linkOf(v); if (l && !links.has(l)) links.set(l, { titulo: k, preco: v && v.preco }); }
 
 const log = [];
@@ -83,7 +84,7 @@ if (gone.size) {
   fs.writeFileSync(REMOVED, JSON.stringify(removed, null, 2) + '\n');
 }
 // se nada pôde ser lido (bloqueio geral), não mexe em nada
-if (failed === links.size) { console.log('O Mercado Livre não respondeu a nenhum link. Nada foi alterado.\n' + log.join('\n')); process.exit(1); }
+if (links.size && failed === links.size) { console.log('O Mercado Livre não respondeu a nenhum link. Nada foi alterado.\n' + log.join('\n')); process.exit(1); }
 if (changed || gone.size) { data.atualizado = new Date().toISOString().slice(0, 10); fs.writeFileSync(FILE, JSON.stringify(data, null, 2) + '\n'); }
 console.log(`${links.size} links lidos · ${changed} preço(s) alterado(s) · ${gone.size} removido(s) · ${failed} sem leitura\n` + log.join('\n'));
 const sum = process.env.GITHUB_STEP_SUMMARY;

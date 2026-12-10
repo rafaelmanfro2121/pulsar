@@ -1,0 +1,36 @@
+name: Caçar ofertas do dia no Mercado Livre
+on:
+  schedule:
+    - cron: '0 10 * * *' # todo dia às 7h (horário de Brasília)
+  workflow_dispatch:
+  push:
+    branches: [cacador-teste]
+permissions:
+  contents: write
+concurrency:
+  group: precos
+  cancel-in-progress: false
+jobs:
+  ofertas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Vasculhar os segmentos do cacador.json
+        run: node scripts/cacar-ofertas.mjs
+        env:
+          DEBUG_HTML: ${{ github.ref_name == 'cacador-teste' && '1' || '0' }}
+      - name: Salvar se algo mudou
+        if: always()
+        run: |
+          if [ "${{ github.ref_name }}" = "cacador-teste" ]; then git add -f debug; fi
+          git add ofertas.json
+          if git diff --cached --quiet; then echo "Nada mudou."; exit 0; fi
+          git config user.name "pulsar-ofertas"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Ofertas do dia atualizadas automaticamente"
+          git pull --rebase
+          git push
