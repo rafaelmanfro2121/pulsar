@@ -46,5 +46,24 @@
       "link": "https://meli.la/31FWMbs",
       "preco": 15419
     }
+  },
+  {
+    "quando": "2026-12-11",
+    "oferta": {
+      "titulo": "Processador AMD Ryzen 7 5700X3D 4.1GHz 8 Núcleos 16 Threads AM4",
+      "categoria": "Processadores",
+      "preco": 2499,
+      "descricao": "8 núcleos com 3D V-Cache: o melhor upgrade para quem já tem placa-mãe AM4.",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_792911-MLA100038055161_122025-F.webp",
+      "link": "https://meli.la/2je1Rfo"
+    }
+  },
+  {
+    "quando": "2026-12-11",
+    "upgrade": "Ryzen 7 5700X3D",
+    "valor": {
+      "link": "https://meli.la/2je1Rfo",
+      "preco": 2499
+    }
   }
 ]
