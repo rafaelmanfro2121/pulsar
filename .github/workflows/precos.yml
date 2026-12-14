@@ -1,7 +1,7 @@
 name: Atualizar preços do Mercado Livre
 on:
   schedule:
-    - cron: '0 9 */3 * *'
+    - cron: '0 9,21 * * *'
   workflow_dispatch:
 permissions:
   contents: write

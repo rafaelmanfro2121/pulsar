@@ -1,5 +1,5 @@
 // Atualiza os preços do ofertas.json lendo cada link de afiliado no Mercado Livre.
-// Roda sozinho no GitHub a cada 3 dias (.github/workflows/precos.yml) e também pode ser rodado à mão:
+// Roda sozinho no GitHub a cada 12 horas (.github/workflows/precos.yml) e também pode ser rodado à mão:
 //   node scripts/atualizar-precos.mjs
 //
 // Regras de segurança (nunca coloca um preço errado no ar):
@@ -26,11 +26,20 @@ async function readPage(url) {
   const title = (/poly-component__title[^>]*>([^<]+)/.exec(h.slice(i - 200)) || [])[1] || '';
   const end = h.indexOf('Ir para produto', i);
   const card = h.slice(i, end > i ? end : i + 8000);
-  const labels = [...card.matchAll(/aria-label="([^"]*reais[^"]*)"/g)].map((m) => m[1]);
-  const val = (s) => { const m = /(\d+) reais(?: com (\d+) centavos)?/.exec(s); return m ? Number(m[1]) + (m[2] ? Number(m[2]) / 100 : 0) : null; };
-  const before = labels.find((l) => /^antes/i.test(l));
-  const now = labels.find((l) => !/^antes/i.test(l));
-  return { status: 'ok', title: decode(title.trim()), preco: now ? val(now) : null, precoAntigo: before ? val(before) : null };
+  // lê o valor pela estrutura da página (parte inteira + centavos), não pelo texto do aria-label,
+  // que o Mercado Livre já trocou de idioma ("reais" -> "reales") e quebrou a leitura
+  const amount = (html) => {
+    if (!html) return null;
+    const f = /andes-money-amount__fraction[^>]*>([\d.]+)</.exec(html);
+    if (!f) return null;
+    const c = /andes-money-amount__cents[^>]*>(\d+)</.exec(html);
+    return Number(f[1].replace(/\./g, '')) + (c ? Number(c[1]) / 100 : 0);
+  };
+  const block = (cls) => { const k = card.indexOf(cls); return k < 0 ? '' : card.slice(k, k + 1500); };
+  const prev = block('andes-money-amount--previous');
+  const curIdx = card.indexOf('poly-price__current');
+  const now = amount(curIdx >= 0 ? card.slice(curIdx, curIdx + 1500) : card.replace(/<s [\s\S]*?<\/s>/, ''));
+  return { status: 'ok', title: decode(title.trim()), preco: now, precoAntigo: amount(prev.split('</s>')[0]) };
 }
 const decode = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'");
 
@@ -85,6 +94,9 @@ if (gone.size) {
 // se nada pôde ser lido (bloqueio geral), não mexe em nada
 if (failed === links.size) { console.log('O Mercado Livre não respondeu a nenhum link. Nada foi alterado.\n' + log.join('\n')); process.exit(1); }
 if (changed || gone.size) { data.atualizado = new Date().toISOString().slice(0, 10); fs.writeFileSync(FILE, JSON.stringify(data, null, 2) + '\n'); }
-console.log(`${links.size} links lidos · ${changed} preço(s) alterado(s) · ${gone.size} removido(s) · ${failed} sem leitura\n` + log.join('\n'));
+const resumo = `${links.size} links lidos · ${changed} preço(s) alterado(s) · ${gone.size} removido(s) · ${failed} sem leitura`;
+console.log(resumo + '\n' + log.join('\n'));
 const sum = process.env.GITHUB_STEP_SUMMARY;
 if (sum) fs.appendFileSync(sum, `### Preços do Mercado Livre\n\n${links.size} links lidos · ${changed} preço(s) alterado(s) · ${gone.size} removido(s) · ${failed} sem leitura\n\n\`\`\`\n${log.join('\n') || 'nenhuma mudança'}\n\`\`\`\n`);
+// leitura falhando em mais da metade: provavelmente o site mudou. Marca a execução como falha para alguém ver.
+if (failed > links.size / 2) { console.log('Mais da metade dos links sem leitura: confira se o Mercado Livre mudou a página.'); process.exit(1); }
