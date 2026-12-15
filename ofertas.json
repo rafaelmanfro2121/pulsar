@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-14",
+  "atualizado": "2026-12-15",
   "ofertas": [
     {
       "titulo": "Cabo DisplayPort 1.4 8K/4K HDR 3 m Reforçado, 240Hz, G-Sync e FreeSync - Yuso",
@@ -14,7 +14,7 @@
     {
       "titulo": "Kit Teclado Gamer Mobilador RGB 80% + Suporte de Mouse, Hub e Cabo",
       "categoria": "Periféricos",
-      "preco": 129,
+      "preco": 127.33,
       "precoAntigo": 167.54,
       "descricao": "Setup completo e organizado: teclado RGB compacto 80% com acessórios inclusos.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_774118-MLB121206132577_112026-F-kit-teclado-gamer-mobilador-rgb-80-suporte-mouse-hub-cabo.webp",
@@ -89,7 +89,7 @@
     {
       "titulo": "Mini Desktop Intel Core i5 16GB RAM SSD 240GB + Monitor 19\" W11",
       "categoria": "Computadores",
-      "preco": 1400,
+      "preco": 1367,
       "precoAntigo": 1850,
       "descricao": "Kit completo com monitor, teclado, mouse e Wi-Fi 5G. Garantia de 12 meses com nota fiscal.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_630369-MLB110418651513_042026-F-mini-desktop-intel-core-i5-16gb-ram-ssd-240gbmonitor-19-w11.webp",
@@ -107,18 +107,20 @@
     {
       "titulo": "Processador AMD Ryzen 7 5800X3D 4.5GHz Turbo Cache 96MB AM4",
       "categoria": "Processadores",
-      "preco": 2867.57,
+      "preco": 2910.7,
       "descricao": "96 MB de cache para jogos: o topo da plataforma AM4.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_699392-MLA113258460830_072026-F.webp",
-      "link": "https://meli.la/23R3ed9"
+      "link": "https://meli.la/23R3ed9",
+      "precoAntigo": 3664
     },
     {
       "titulo": "Processador AMD Ryzen 7 9800X3D 104MB 4.7GHz - 5.2GHz AM5",
       "categoria": "Processadores",
-      "preco": 2889.68,
+      "preco": 3023.6,
       "descricao": "O processador mais rápido para jogos, com 3D V-Cache de 2ª geração.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_731713-MLA99495051775_112025-F.webp",
-      "link": "https://meli.la/26QAHjW"
+      "link": "https://meli.la/26QAHjW",
+      "precoAntigo": 3999
     },
     {
       "titulo": "Placa-mãe ASUS B650M-AYW Wi-Fi AMD AM5 DDR5 mATX",
@@ -132,7 +134,7 @@
     {
       "titulo": "Placa de Vídeo ASUS Radeon RX 9060 XT Dual 16GB GDDR6",
       "categoria": "Placas de vídeo",
-      "preco": 5292,
+      "preco": 5292.69,
       "descricao": "16 GB de VRAM em formato compacto com duas ventoinhas Axial-tech.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_742955-MLA93975217853_102025-F.webp",
       "link": "https://meli.la/1NkZtXs",
@@ -157,10 +159,11 @@
     {
       "titulo": "Placa de Vídeo MSI RTX 5070 Ti Ventus 3X OC 16GB GDDR7",
       "categoria": "Placas de vídeo",
-      "preco": 9999.07,
+      "preco": 9899.46,
       "descricao": "16 GB GDDR7 e 256 bits: 1440p no máximo e 4K com DLSS.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_946715-MLA100037988887_122025-F.webp",
-      "link": "https://meli.la/2FL7ckR"
+      "link": "https://meli.la/2FL7ckR",
+      "precoAntigo": 10999
     },
     {
       "titulo": "Placa de Vídeo ASRock RX 9070 XT Steel Legend ARGB 16GB",
@@ -201,12 +204,12 @@
     "Ryzen 7 5700X3D": "",
     "Ryzen 7 5800X3D": {
       "link": "https://meli.la/23R3ed9",
-      "preco": 2867.57
+      "preco": 2910.7
     },
     "Ryzen 7 7800X3D": "",
     "Ryzen 7 9800X3D": {
       "link": "https://meli.la/26QAHjW",
-      "preco": 2889.68
+      "preco": 3023.6
     },
     "Core i7-14700K": "",
     "Placa-mãe AM5 B650": {
@@ -217,7 +220,7 @@
     "RTX 5060": "",
     "RX 9060 XT 16GB": {
       "link": "https://meli.la/1NkZtXs",
-      "preco": 5292
+      "preco": 5292.69
     },
     "RTX 5060 Ti 16GB": {
       "link": "https://meli.la/2DGsS6C",
@@ -230,7 +233,7 @@
     "RX 9070": "",
     "RTX 5070 Ti": {
       "link": "https://meli.la/2FL7ckR",
-      "preco": 9999.07
+      "preco": 9899.46
     },
     "RX 9070 XT": {
       "link": "https://meli.la/2oabjUV",
