@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  issues: write
 concurrency:
   group: precos
   cancel-in-progress: false
@@ -28,3 +29,28 @@ jobs:
           if [ -f removidos.json ]; then git add removidos.json; fi
           git commit -m "Preços atualizados automaticamente"
           git push
+
+      # Aviso: se qualquer passo falhar, abre (ou comenta) um aviso no GitHub,
+      # que chega por e-mail. Quando volta a funcionar, o aviso é fechado.
+      - name: Avisar se o robô falhou
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          titulo="Robô de preços falhou"
+          url="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          aberto=$(gh issue list --repo "${{ github.repository }}" --state open --search "\"$titulo\" in:title" --json number -q '.[0].number')
+          if [ -n "$aberto" ]; then
+            gh issue comment "$aberto" --repo "${{ github.repository }}" --body "Falhou de novo em $(date -u '+%d/%m %H:%M') UTC: $url"
+          else
+            gh issue create --repo "${{ github.repository }}" --title "$titulo" --body "O robô de preços parou em $(date -u '+%d/%m %H:%M') UTC. Detalhes: $url"
+          fi
+
+      - name: Fechar aviso de falha antigo
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for n in $(gh issue list --repo "${{ github.repository }}" --state open --search "\"Robô de preços falhou\" in:title" --json number -q '.[].number'); do
+            gh issue close "$n" --repo "${{ github.repository }}" --comment "Voltou a funcionar: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          done
