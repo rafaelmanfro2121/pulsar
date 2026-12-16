@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-15",
+  "atualizado": "2026-12-16",
   "ofertas": [
     {
       "titulo": "Cabo DisplayPort 1.4 8K/4K HDR 3 m Reforçado, 240Hz, G-Sync e FreeSync - Yuso",
@@ -107,38 +107,35 @@
     {
       "titulo": "Processador AMD Ryzen 7 5800X3D 4.5GHz Turbo Cache 96MB AM4",
       "categoria": "Processadores",
-      "preco": 2910.7,
+      "preco": 2867.57,
       "descricao": "96 MB de cache para jogos: o topo da plataforma AM4.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_699392-MLA113258460830_072026-F.webp",
-      "link": "https://meli.la/23R3ed9",
-      "precoAntigo": 3664
+      "link": "https://meli.la/23R3ed9"
     },
     {
       "titulo": "Processador AMD Ryzen 7 9800X3D 104MB 4.7GHz - 5.2GHz AM5",
       "categoria": "Processadores",
-      "preco": 3023.6,
+      "preco": 2934.48,
       "descricao": "O processador mais rápido para jogos, com 3D V-Cache de 2ª geração.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_731713-MLA99495051775_112025-F.webp",
-      "link": "https://meli.la/26QAHjW",
-      "precoAntigo": 3999
+      "link": "https://meli.la/26QAHjW"
     },
     {
       "titulo": "Placa-mãe ASUS B650M-AYW Wi-Fi AMD AM5 DDR5 mATX",
       "categoria": "Placas-mãe",
-      "preco": 799.9,
+      "preco": 769.36,
       "descricao": "Base AM5 com DDR5, Wi-Fi 6, rede 2.5 Gb e M.2 PCIe 5.0.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_711855-MLA100039534581_122025-F.webp",
       "link": "https://meli.la/2ASy2yp",
-      "precoAntigo": 1281
+      "precoAntigo": 1059
     },
     {
       "titulo": "Placa de Vídeo ASUS Radeon RX 9060 XT Dual 16GB GDDR6",
       "categoria": "Placas de vídeo",
-      "preco": 5292.69,
+      "preco": 5299.32,
       "descricao": "16 GB de VRAM em formato compacto com duas ventoinhas Axial-tech.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_742955-MLA93975217853_102025-F.webp",
-      "link": "https://meli.la/1NkZtXs",
-      "precoAntigo": 6529
+      "link": "https://meli.la/1NkZtXs"
     },
     {
       "titulo": "Placa de Vídeo Zotac RTX 5060 Ti Twin Edge OC 16GB GDDR7",
@@ -151,7 +148,7 @@
     {
       "titulo": "Placa de Vídeo Galax RTX 5070 12GB GDDR7",
       "categoria": "Placas de vídeo",
-      "preco": 7789.65,
+      "preco": 7299.65,
       "descricao": "12 GB GDDR7 e 192 bits: feita para jogar em 1440p no alto.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_689714-MLA99969871161_112025-F.webp",
       "link": "https://meli.la/1sR9akT"
@@ -159,7 +156,7 @@
     {
       "titulo": "Placa de Vídeo MSI RTX 5070 Ti Ventus 3X OC 16GB GDDR7",
       "categoria": "Placas de vídeo",
-      "preco": 9899.46,
+      "preco": 10099,
       "descricao": "16 GB GDDR7 e 256 bits: 1440p no máximo e 4K com DLSS.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_946715-MLA100037988887_122025-F.webp",
       "link": "https://meli.la/2FL7ckR",
@@ -204,23 +201,23 @@
     "Ryzen 7 5700X3D": "",
     "Ryzen 7 5800X3D": {
       "link": "https://meli.la/23R3ed9",
-      "preco": 2910.7
+      "preco": 2867.57
     },
     "Ryzen 7 7800X3D": "",
     "Ryzen 7 9800X3D": {
       "link": "https://meli.la/26QAHjW",
-      "preco": 3023.6
+      "preco": 2934.48
     },
     "Core i7-14700K": "",
     "Placa-mãe AM5 B650": {
       "link": "https://meli.la/2ASy2yp",
-      "preco": 799.9
+      "preco": 769.36
     },
     "Arc B580": "",
     "RTX 5060": "",
     "RX 9060 XT 16GB": {
       "link": "https://meli.la/1NkZtXs",
-      "preco": 5292.69
+      "preco": 5299.32
     },
     "RTX 5060 Ti 16GB": {
       "link": "https://meli.la/2DGsS6C",
@@ -228,12 +225,12 @@
     },
     "RTX 5070": {
       "link": "https://meli.la/1sR9akT",
-      "preco": 7789.65
+      "preco": 7299.65
     },
     "RX 9070": "",
     "RTX 5070 Ti": {
       "link": "https://meli.la/2FL7ckR",
-      "preco": 9899.46
+      "preco": 10099
     },
     "RX 9070 XT": {
       "link": "https://meli.la/2oabjUV",
