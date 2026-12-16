@@ -106,10 +106,11 @@
     {
       "titulo": "Processador AMD Ryzen 7 5800X3D 4.5GHz Turbo Cache 96MB AM4",
       "categoria": "Processadores",
-      "preco": 3099.87,
+      "preco": 3107.69,
       "descricao": "96 MB de cache para jogos: o topo da plataforma AM4.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_699392-MLA113258460830_072026-F.webp",
-      "link": "https://meli.la/23R3ed9"
+      "link": "https://meli.la/23R3ed9",
+      "precoAntigo": 3664
     },
     {
       "titulo": "Processador AMD Ryzen 7 9800X3D 104MB 4.7GHz - 5.2GHz AM5",
@@ -201,7 +202,7 @@
     "Ryzen 7 5700X3D": "",
     "Ryzen 7 5800X3D": {
       "link": "https://meli.la/23R3ed9",
-      "preco": 3099.87
+      "preco": 3107.69
     },
     "Ryzen 7 7800X3D": "",
     "Ryzen 7 9800X3D": {
