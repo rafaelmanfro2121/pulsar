@@ -77,7 +77,7 @@ fetch('ofertas.json?t=' + Date.now()).then((r) => r.json()).then((d) => {
   $('#ps-max').textContent = Math.max(...all.map((o) => o._off)) + '%';
   if (d.atualizado) $('#ps-upd').textContent = new Date(d.atualizado + 'T12:00:00').toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' });
   // faixa rolando
-  const tick = all.filter((o) => o._off).map((o) => `<a href="${esc(o.link)}" target="_blank" rel="sponsored noopener">🔥 ${esc(o.titulo.split(/[,|-]/)[0].slice(0, 46))} <b>-${o._off}%</b></a>`).join('');
+  const tick = all.filter((o) => o._off).sort((a, b) => b._off - a._off).slice(0, 20).map((o) => `<a href="${esc(o.link)}" target="_blank" rel="sponsored noopener">🔥 ${esc(o.titulo.split(/[,|-]/)[0].slice(0, 46))} <b>-${o._off}%</b></a>`).join('');
   $('#ticker').innerHTML = tick + tick;
   // destaque principal: maior desconto entre os marcados como destaque
   const top = all.find((o) => o.principal) || [...all].sort((a, b) => (b.destaque ? 1 : 0) - (a.destaque ? 1 : 0) || b._off - a._off)[0];
@@ -90,20 +90,27 @@ fetch('ofertas.json?t=' + Date.now()).then((r) => r.json()).then((d) => {
   // filtros e ordenação
   const cats = [...new Set(all.map((o) => o.categoria).filter(Boolean))];
   let cat = 'Todas'; let sort = 'off';
+  // com centenas de ofertas, mostra de 24 em 24 ("Ver mais")
+  const POR_VEZ = 24; let limite = POR_VEZ;
   const chips = () => { $('#pchips').innerHTML = ['Todas', ...cats].map((c) => `<button class="pchip" aria-pressed="${c === cat}" data-c="${esc(c)}">${esc(c)}<i>${c === 'Todas' ? all.length : all.filter((o) => o.categoria === c).length}</i></button>`).join(''); };
   const grid = () => {
     let list = all.filter((o) => o !== top && (cat === 'Todas' || o.categoria === cat));
     if (cat !== 'Todas' && top.categoria === cat) list = [top, ...list];
     list.sort(sort === 'low' ? (a, b) => a.preco - b.preco : sort === 'high' ? (a, b) => b.preco - a.preco : (a, b) => b._off - a._off);
+    const total = list.length; list = list.slice(0, limite);
     $('#offers').innerHTML = list.map((o, i) => `<a class="offer" href="${esc(o.link)}" target="_blank" rel="sponsored noopener" style="animation-delay:${Math.min(i, 8) * 45}ms">
       <div class="img">${o._img ? `<img src="${esc(o._img)}" alt="" loading="lazy">` : ''}${o.destaque ? '<span class="flag">DESTAQUE</span>' : ''}${o._off ? `<span class="off">-${o._off}%</span>` : ''}</div>
       <div class="body"><div class="cat">${esc(o.categoria || '')}</div><h3>${esc(o.titulo)}</h3>${o.descricao ? `<p class="ds">${esc(o.descricao)}</p>` : ''}
         <div class="price">${o.precoAntigo ? `<s>${brl(o.precoAntigo)}</s>` : ''}<b>${brl(o.preco)}</b></div>
         ${o.precoAntigo > o.preco ? `<span class="save">Economize ${brl(o.precoAntigo - o.preco)}</span>` : ''}
         <div class="ml">Ver no Mercado Livre</div></div></a>`).join('') || '<p class="note">Nenhuma oferta nesta categoria.</p>';
+    const m = $('#pmais');
+    if (m) { m.hidden = total <= limite; m.textContent = `Ver mais ${Math.min(POR_VEZ, total - limite)} · ${limite} de ${total}`; }
   };
-  $('#pchips').addEventListener('click', (e) => { const b = e.target.closest('[data-c]'); if (!b) return; cat = b.dataset.c; chips(); grid(); });
-  $('#psort').addEventListener('change', (e) => { sort = e.target.value; grid(); });
+  $('#pchips').addEventListener('click', (e) => { const b = e.target.closest('[data-c]'); if (!b) return; cat = b.dataset.c; limite = POR_VEZ; chips(); grid(); });
+  $('#psort').addEventListener('change', (e) => { sort = e.target.value; limite = POR_VEZ; grid(); });
+  if (!$('#pmais')) { const b = document.createElement('button'); b.id = 'pmais'; b.className = 'pchip'; b.style.cssText = 'display:block;margin:22px auto 0;padding:12px 22px'; b.hidden = true; $('#offers').after(b); }
+  $('#pmais').addEventListener('click', () => { limite += POR_VEZ; grid(); });
   chips(); grid();
   $('#ofertas').hidden = false; $('#nav-ofertas').hidden = false;
   const hp = $('#hero-promo'); if (hp) { hp.querySelector('b').textContent = $('#ps-max').textContent; hp.hidden = false; }
