@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-16",
+  "atualizado": "2026-12-17",
   "ofertas": [
     {
       "titulo": "Cabo DisplayPort 1.4 8K/4K HDR 3 m Reforçado, 240Hz, G-Sync e FreeSync - Yuso",
@@ -71,11 +71,10 @@
     {
       "titulo": "Notebook Dell Alienware DA15 C5 8GB 512GB RTX Ubuntu",
       "categoria": "Notebooks",
-      "preco": 5928.86,
+      "preco": 7999.9,
       "descricao": "Tela de 15,3\" 16:10 WUXGA a 165 Hz para jogos mais fluidos.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_860147-MLB116316930411_082026-F-notebook-dell-alienware-da15c5210hd10-c5-8-512-rtx-ubuntu.webp",
-      "link": "https://meli.la/2cRZBoV",
-      "precoAntigo": 7999
+      "link": "https://meli.la/2cRZBoV"
     },
     {
       "titulo": "Notebook Dell Inspiron 15,6\" i5 16GB 1TB SSD Tela Antirreflexo",
@@ -98,37 +97,36 @@
     {
       "titulo": "SSD Gamer Black 128GB para Notebook e Desktop - 2 anos de garantia",
       "categoria": "Armazenamento",
-      "preco": 179.8,
+      "preco": 173.63,
       "descricao": "Troque o HD por SSD: o Windows liga e abre programas muito mais rápido.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_780416-MLB117481637701_092026-F-ssd-gamerblack-128gb-para-notebook-e-desktop-2-ano-garantia.webp",
-      "link": "https://meli.la/2ALQf4m"
+      "link": "https://meli.la/2ALQf4m",
+      "precoAntigo": 179
     },
     {
       "titulo": "Processador AMD Ryzen 7 5800X3D 4.5GHz Turbo Cache 96MB AM4",
       "categoria": "Processadores",
-      "preco": 3107.69,
+      "preco": 3099.87,
       "descricao": "96 MB de cache para jogos: o topo da plataforma AM4.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_699392-MLA113258460830_072026-F.webp",
-      "link": "https://meli.la/23R3ed9",
-      "precoAntigo": 3664
+      "link": "https://meli.la/23R3ed9"
     },
     {
       "titulo": "Processador AMD Ryzen 7 9800X3D 104MB 4.7GHz - 5.2GHz AM5",
       "categoria": "Processadores",
-      "preco": 2889.68,
+      "preco": 2934.48,
       "descricao": "O processador mais rápido para jogos, com 3D V-Cache de 2ª geração.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_731713-MLA99495051775_112025-F.webp",
-      "link": "https://meli.la/26QAHjW",
-      "precoAntigo": 3119
+      "link": "https://meli.la/26QAHjW"
     },
     {
       "titulo": "Placa-mãe ASUS B650M-AYW Wi-Fi AMD AM5 DDR5 mATX",
       "categoria": "Placas-mãe",
-      "preco": 843.5,
+      "preco": 769.36,
       "descricao": "Base AM5 com DDR5, Wi-Fi 6, rede 2.5 Gb e M.2 PCIe 5.0.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_711855-MLA100039534581_122025-F.webp",
       "link": "https://meli.la/2ASy2yp",
-      "precoAntigo": 1362
+      "precoAntigo": 1059
     },
     {
       "titulo": "Placa de Vídeo ASUS Radeon RX 9060 XT Dual 16GB GDDR6",
@@ -174,11 +172,11 @@
     {
       "titulo": "Placa de Vídeo Zotac RTX 5090 Solid OC 32GB GDDR7",
       "categoria": "Placas de vídeo",
-      "preco": 37876,
+      "preco": 36571,
       "descricao": "32 GB GDDR7 e 512 bits: o máximo em 4K e 8K.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_821551-MLA82393774374_022025-F.webp",
       "link": "https://meli.la/289tkRi",
-      "precoAntigo": 39870
+      "precoAntigo": 40680
     },
     {
       "titulo": "Memória G.Skill Trident Z RGB DDR4 32GB (2x16GB) 3600MHz",
@@ -202,17 +200,17 @@
     "Ryzen 7 5700X3D": "",
     "Ryzen 7 5800X3D": {
       "link": "https://meli.la/23R3ed9",
-      "preco": 3107.69
+      "preco": 3099.87
     },
     "Ryzen 7 7800X3D": "",
     "Ryzen 7 9800X3D": {
       "link": "https://meli.la/26QAHjW",
-      "preco": 2889.68
+      "preco": 2934.48
     },
     "Core i7-14700K": "",
     "Placa-mãe AM5 B650": {
       "link": "https://meli.la/2ASy2yp",
-      "preco": 843.5
+      "preco": 769.36
     },
     "Arc B580": "",
     "RTX 5060": "",
@@ -240,7 +238,7 @@
     "RTX 5080": "",
     "RTX 5090": {
       "link": "https://meli.la/289tkRi",
-      "preco": 37876
+      "preco": 36571
     },
     "Kit 2x16 GB DDR4 3600 CL16": {
       "link": "https://meli.la/2hKFdAb",
