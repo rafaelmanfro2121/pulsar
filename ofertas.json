@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-17",
+  "atualizado": "2026-12-18",
   "ofertas": [
     {
       "titulo": "Cabo DisplayPort 1.4 8K/4K HDR 3 m Reforçado, 240Hz, G-Sync e FreeSync - Yuso",
@@ -60,15 +60,6 @@
       "link": "https://meli.la/1XLMvpa"
     },
     {
-      "titulo": "Notebook Gamer Acer Nitro V16 Intel Core 5 210H 16GB 512GB SSD RTX 5050 16\"",
-      "categoria": "Notebooks",
-      "preco": 7999.9,
-      "precoAntigo": 10111,
-      "descricao": "RTX 5050 de 8 GB GDDR7 e 16 GB de RAM DDR5 para jogar e criar conteúdo.",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_623409-MLA122463101629_112026-F.webp",
-      "link": "https://meli.la/1w8MCzi"
-    },
-    {
       "titulo": "Notebook Dell Alienware DA15 C5 8GB 512GB RTX Ubuntu",
       "categoria": "Notebooks",
       "preco": 7999.9,
@@ -97,7 +88,7 @@
     {
       "titulo": "SSD Gamer Black 128GB para Notebook e Desktop - 2 anos de garantia",
       "categoria": "Armazenamento",
-      "preco": 173.63,
+      "preco": 152.15,
       "descricao": "Troque o HD por SSD: o Windows liga e abre programas muito mais rápido.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_780416-MLB117481637701_092026-F-ssd-gamerblack-128gb-para-notebook-e-desktop-2-ano-garantia.webp",
       "link": "https://meli.la/2ALQf4m",
@@ -114,19 +105,20 @@
     {
       "titulo": "Processador AMD Ryzen 7 9800X3D 104MB 4.7GHz - 5.2GHz AM5",
       "categoria": "Processadores",
-      "preco": 2889.68,
+      "preco": 2666.31,
       "descricao": "O processador mais rápido para jogos, com 3D V-Cache de 2ª geração.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_731713-MLA99495051775_112025-F.webp",
-      "link": "https://meli.la/26QAHjW"
+      "link": "https://meli.la/26QAHjW",
+      "precoAntigo": 2969
     },
     {
       "titulo": "Placa-mãe ASUS B650M-AYW Wi-Fi AMD AM5 DDR5 mATX",
       "categoria": "Placas-mãe",
-      "preco": 843.5,
+      "preco": 799.9,
       "descricao": "Base AM5 com DDR5, Wi-Fi 6, rede 2.5 Gb e M.2 PCIe 5.0.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_711855-MLA100039534581_122025-F.webp",
       "link": "https://meli.la/2ASy2yp",
-      "precoAntigo": 1362
+      "precoAntigo": 1281
     },
     {
       "titulo": "Placa de Vídeo ASUS Radeon RX 9060 XT Dual 16GB GDDR6",
@@ -205,12 +197,12 @@
     "Ryzen 7 7800X3D": "",
     "Ryzen 7 9800X3D": {
       "link": "https://meli.la/26QAHjW",
-      "preco": 2889.68
+      "preco": 2666.31
     },
     "Core i7-14700K": "",
     "Placa-mãe AM5 B650": {
       "link": "https://meli.la/2ASy2yp",
-      "preco": 843.5
+      "preco": 799.9
     },
     "Arc B580": "",
     "RTX 5060": "",

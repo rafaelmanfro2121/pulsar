@@ -65,5 +65,17 @@
       "link": "https://meli.la/2je1Rfo",
       "preco": 2499
     }
+  },
+  {
+    "quando": "2026-12-18",
+    "oferta": {
+      "titulo": "Notebook Gamer Acer Nitro V16 Intel Core 5 210H 16GB 512GB SSD RTX 5050 16\"",
+      "categoria": "Notebooks",
+      "preco": 7999.9,
+      "precoAntigo": 10111,
+      "descricao": "RTX 5050 de 8 GB GDDR7 e 16 GB de RAM DDR5 para jogar e criar conteúdo.",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_623409-MLA122463101629_112026-F.webp",
+      "link": "https://meli.la/1w8MCzi"
+    }
   }
 ]
