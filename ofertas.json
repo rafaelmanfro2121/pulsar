@@ -34,7 +34,7 @@
     {
       "titulo": "Monitor Gamer Curvo 24\" 3000R 144Hz 1ms Full HD com Alto-falante HDMI",
       "categoria": "Monitores",
-      "preco": 586.6,
+      "preco": 557.27,
       "precoAntigo": 838,
       "descricao": "144 Hz e 1 ms com tela curva: o upgrade que mais se sente em jogo competitivo.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_998626-MLB118776454106_102026-F-monitor-gamer-curvo-24-3000r-144hz-1ms-fhd-altofalante-hdmi.webp",
@@ -97,7 +97,7 @@
     {
       "titulo": "Processador AMD Ryzen 7 5800X3D 4.5GHz Turbo Cache 96MB AM4",
       "categoria": "Processadores",
-      "preco": 2982.7,
+      "preco": 3099.87,
       "descricao": "96 MB de cache para jogos: o topo da plataforma AM4.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_699392-MLA113258460830_072026-F.webp",
       "link": "https://meli.la/23R3ed9"
@@ -105,11 +105,10 @@
     {
       "titulo": "Processador AMD Ryzen 7 9800X3D 104MB 4.7GHz - 5.2GHz AM5",
       "categoria": "Processadores",
-      "preco": 2666.31,
+      "preco": 2795.65,
       "descricao": "O processador mais rápido para jogos, com 3D V-Cache de 2ª geração.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_731713-MLA99495051775_112025-F.webp",
-      "link": "https://meli.la/26QAHjW",
-      "precoAntigo": 2969
+      "link": "https://meli.la/26QAHjW"
     },
     {
       "titulo": "Placa-mãe ASUS B650M-AYW Wi-Fi AMD AM5 DDR5 mATX",
@@ -156,7 +155,7 @@
     {
       "titulo": "Placa de Vídeo ASRock RX 9070 XT Steel Legend ARGB 16GB",
       "categoria": "Placas de vídeo",
-      "preco": 8239.91,
+      "preco": 9886.29,
       "descricao": "16 GB e desempenho de topo em 1440p e 4K, com iluminação ARGB.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_736903-MLA99484759520_112025-F.webp",
       "link": "https://meli.la/2oabjUV"
@@ -192,12 +191,12 @@
     "Ryzen 7 5700X3D": "",
     "Ryzen 7 5800X3D": {
       "link": "https://meli.la/23R3ed9",
-      "preco": 2982.7
+      "preco": 3099.87
     },
     "Ryzen 7 7800X3D": "",
     "Ryzen 7 9800X3D": {
       "link": "https://meli.la/26QAHjW",
-      "preco": 2666.31
+      "preco": 2795.65
     },
     "Core i7-14700K": "",
     "Placa-mãe AM5 B650": {
@@ -225,7 +224,7 @@
     },
     "RX 9070 XT": {
       "link": "https://meli.la/2oabjUV",
-      "preco": 8239.91
+      "preco": 9886.29
     },
     "RTX 5080": "",
     "RTX 5090": {
