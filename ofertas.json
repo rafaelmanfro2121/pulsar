@@ -54,10 +54,11 @@
     {
       "titulo": "Roteador TP-Link EX1500 Wi-Fi 6 AX1500 Dual Band, 4 portas Gigabit, EasyMesh",
       "categoria": "Rede",
-      "preco": 199.1,
+      "preco": 169.23,
       "descricao": "Wi-Fi 6 com baixa latência, até 60 dispositivos e 140 m²: ping mais estável no jogo.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_628878-MLA114426044122_082026-F.webp",
-      "link": "https://meli.la/1XLMvpa"
+      "link": "https://meli.la/1XLMvpa",
+      "precoAntigo": 199.1
     },
     {
       "titulo": "Notebook Dell Alienware DA15 C5 8GB 512GB RTX Ubuntu",
@@ -70,7 +71,7 @@
     {
       "titulo": "Notebook Dell Inspiron 15,6\" i5 16GB 1TB SSD Tela Antirreflexo",
       "categoria": "Notebooks",
-      "preco": 6429.93,
+      "preco": 7880.09,
       "descricao": "i5, 16 GB e 1 TB de SSD: leve e pronto para estudo, trabalho e entretenimento.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_687703-MLA114543461032_082026-F.webp",
       "link": "https://meli.la/1GM1cUG",
@@ -79,7 +80,7 @@
     {
       "titulo": "Mini Desktop Intel Core i5 16GB RAM SSD 240GB + Monitor 19\" W11",
       "categoria": "Computadores",
-      "preco": 1367,
+      "preco": 1357,
       "precoAntigo": 1850,
       "descricao": "Kit completo com monitor, teclado, mouse e Wi-Fi 5G. Garantia de 12 meses com nota fiscal.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_630369-MLB110418651513_042026-F-mini-desktop-intel-core-i5-16gb-ram-ssd-240gbmonitor-19-w11.webp",
@@ -106,10 +107,11 @@
     {
       "titulo": "Processador AMD Ryzen 7 9800X3D 104MB 4.7GHz - 5.2GHz AM5",
       "categoria": "Processadores",
-      "preco": 2795.65,
+      "preco": 2666.31,
       "descricao": "O processador mais rápido para jogos, com 3D V-Cache de 2ª geração.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_731713-MLA99495051775_112025-F.webp",
-      "link": "https://meli.la/26QAHjW"
+      "link": "https://meli.la/26QAHjW",
+      "precoAntigo": 3599
     },
     {
       "titulo": "Placa-mãe ASUS B650M-AYW Wi-Fi AMD AM5 DDR5 mATX",
@@ -188,7 +190,7 @@
     "Ryzen 7 7800X3D": "",
     "Ryzen 7 9800X3D": {
       "link": "https://meli.la/26QAHjW",
-      "preco": 2795.65
+      "preco": 2666.31
     },
     "Core i7-14700K": "",
     "Placa-mãe AM5 B650": {
