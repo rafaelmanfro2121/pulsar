@@ -77,5 +77,25 @@
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_623409-MLA122463101629_112026-F.webp",
       "link": "https://meli.la/1w8MCzi"
     }
+  },
+  {
+    "quando": "2026-12-19",
+    "oferta": {
+      "titulo": "Memória Corsair Vengeance RGB DDR5 32GB (2x16GB) 6000MHz CL30",
+      "categoria": "Memória",
+      "preco": 5428.9,
+      "precoAntigo": 9129,
+      "descricao": "O ponto ideal para Ryzen AM5: 6000 MHz com latência CL30.",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_670728-MLB119886322582_112026-F-memoria-corsair-vengeance-rgb-2x16gb-6000mhz-ddr5-cl30.webp",
+      "link": "https://meli.la/32YHawd"
+    }
+  },
+  {
+    "quando": "2026-12-19",
+    "upgrade": "Kit 2x16 GB DDR5 6000 CL30",
+    "valor": {
+      "link": "https://meli.la/32YHawd",
+      "preco": 5428.9
+    }
   }
 ]
