@@ -1,0 +1,45 @@
+# Ligação com o Robô de Ofertas (rafaelmanfro2121/robo-ofertas).
+#
+# Link aprovado na página do robô entra na loja em até 3 horas, sem esperar a
+# rotina de preços da manhã. A conferência é leve (baixa um JSON); o resto só
+# roda quando chegou produto novo. Mesmo grupo de concorrência do robô de
+# preços: os dois editam o mesmo arquivo, então um espera o outro.
+name: Robô de Ofertas
+
+on:
+  schedule:
+    - cron: '41 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: precos
+  cancel-in-progress: false
+
+jobs:
+  importar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Trazer os aprovados do Robô de Ofertas
+        run: node scripts/importar-aprovados.mjs pulsar ofertas.json removidos.json
+      - name: Chegou produto novo?
+        id: mudou
+        run: |
+          if git diff --quiet; then echo "houve=nao" >> "$GITHUB_OUTPUT"; echo "Nenhum produto novo."; else echo "houve=sim" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Salvar
+        if: steps.mudou.outputs.houve == 'sim'
+        run: |
+          git config user.name "pulsar-precos"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for f in ofertas.json removidos.json; do [ -f "$f" ] && git add "$f"; done
+          git commit -m "Produtos novos do Robô de Ofertas"
+          git pull --rebase
+          git push
