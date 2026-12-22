@@ -1,0 +1,1 @@
+Unbounded, Inter e JetBrains Mono são distribuídas sob a SIL Open Font License 1.1 (https://openfontlicense.org).

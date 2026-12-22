@@ -3,20 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pulsar — Mais FPS, menos input lag. Grátis.</title>
-<meta name="description" content="Pulsar é um otimizador de Windows gratuito para gamers: Modo Jogo automático, menos input lag, limpeza, rede e 87 ajustes que você pode desfazer.">
-<meta property="og:title" content="Pulsar — Mais FPS, menos input lag">
-<meta property="og:description" content="Otimizador de Windows gratuito para quem joga. Leve, sem conta e reversível.">
-<meta property="og:image" content="https://rafaelmanfro2121.github.io/pulsar/img/painel.png">
-<meta name="theme-color" content="#060608">
+<title>Pulsar: mais FPS e menos input lag, grátis</title>
+<meta name="description" content="Pulsar é um otimizador de Windows gratuito para gamers: Modo Jogo automático, menos input lag, limpeza, rede e 136 ajustes que você pode desfazer.">
+<meta property="og:title" content="Pulsar: mais FPS, menos delay, zero peso">
+<meta property="og:description" content="Otimizador de Windows gratuito para quem joga. Leve, sem conta e com desfazer em um clique.">
+<meta property="og:image" content="https://rafaelmanfro2121.github.io/pulsar/img/painel.jpg">
+<meta name="theme-color" content="#07080a">
 <link rel="icon" href="img/icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=4">
+<link rel="preload" href="assets/fonts/Unbounded-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fontes.css">
+<link rel="stylesheet" href="assets/home.css?v=1">
 </head>
 <body>
-<div class="bg-grid" aria-hidden="true"></div>
-
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="pulse" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M2 12h4l3-7 4 14 3-7h6"/></symbol>
 <symbol id="win" viewBox="0 0 24 24"><path fill="currentColor" d="M3 5.5l7.5-1v7H3v-6zm8.5-1.2L21 3v8.5h-9.5V4.3zM3 12.5h7.5v7L3 18.5v-6zm8.5 0H21V21l-9.5-1.3v-7.2z"/></symbol>
@@ -37,69 +35,52 @@
 
 <nav id="nav"><div class="wrap">
   <a class="brand" href="#"><i><svg><use href="#pulse"/></svg></i>Pulsar</a>
-  <div class="navlinks"><a href="#demo">Antes × depois</a><a href="#app">Teste o app</a><a href="#inputlag">Input lag</a><a href="#recursos">Recursos</a><a href="promocoes.html" class="promo">Promoções</a><a href="#faq">Dúvidas</a></div>
-  <a class="btn volt sm" href="#baixar"><svg><use href="#dl"/></svg>Baixar grátis</a>
+  <div class="navlinks"><a href="#partida">Na partida</a><a href="#app">Teste o app</a><a href="#recursos">Recursos</a><a href="#faq">Dúvidas</a><a href="promocoes.html" class="promo">Promoções</a></div>
+  <a class="btn volt sm" href="#baixar">Baixar grátis</a>
 </div></nav>
 
-<header class="hero"><div class="wrap hero-grid">
-  <div>
-    <span class="tag"><b>NOVO</b>Modo Jogo automático · v<span class="ver">1.1.0</span></span>
+<header class="hero" id="hero">
+  <canvas id="ondas" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
     <h1><span class="line"><span>Mais FPS.</span></span><span class="line"><span>Menos delay.</span></span><span class="line"><span class="volt">Zero peso.</span></span></h1>
-    <p class="lead">O Pulsar ajusta o Windows para jogar: dá prioridade ao jogo, corta o input lag e limpa o que pesa. Fechou a janela, ele vira um ícone que usa 0,2% da CPU.</p>
+    <p class="lead">O Pulsar deixa o Windows pronto para jogar: o jogo vem primeiro, o mouse responde mais rápido e o que só pesava sai do caminho.</p>
     <div class="cta">
       <a class="btn volt xl" href="#baixar"><svg><use href="#win"/></svg>Baixar para Windows</a>
-      <a class="btn xl" href="#demo">Ver na prática</a>
+      <a class="btn xl" href="#app">Testar aqui no site</a>
     </div>
-    <a href="promocoes.html" id="hero-promo" hidden style="display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:9px 16px;border-radius:99px;background:rgba(255,230,0,.1);border:1px solid rgba(255,230,0,.35);color:#ffe600;font-weight:600;font-size:14px"><span>🔥 Promoções da semana para o seu setup: até <b>0%</b> OFF →</span></a>
-    <div class="trust"><span><svg><use href="#ck"/></svg>100% grátis</span><span><svg><use href="#ck"/></svg>Sem conta</span><span><svg><use href="#ck"/></svg>Tudo reversível</span><span><svg><use href="#ck"/></svg>Seguro p/ anti-cheat</span></div>
+    <p class="trust">Grátis, sem conta e com desfazer em um clique. Versão <span class="ver">2.3.0</span>.</p>
   </div>
-
-  <div class="sim reveal" id="sim">
-    <div class="sim-top"><i></i><i></i><i></i><span class="mono">partida_ranqueada.exe</span><span class="st" id="sim-st">Windows padrão</span></div>
-    <div class="screen"><canvas id="scene" aria-label="Cena de jogo animada"></canvas>
-      <div class="hud"><div class="k">FPS</div><div class="fps" id="h-fps">76</div><div><span class="k">1% low </span><span id="h-low">31</span></div><div><span class="k">frame </span><span id="h-ft">13.2</span><span class="k"> ms</span></div></div>
-      <div class="ft"><canvas id="ftg"></canvas><span class="lbl">FRAMETIME</span></div>
-      <div class="boom"></div>
+  <div class="painel-onda">
+    <p id="onda-txt" aria-live="polite">Dezenas de programas disputando o processador com o seu jogo.</p>
+    <div class="chave" role="group" aria-label="Comparar o Windows de fábrica com o Pulsar">
+      <button type="button" data-m="0" aria-pressed="true">Windows de fábrica</button><button type="button" data-m="1" aria-pressed="false">Com o Pulsar</button>
     </div>
-    <div class="sim-bottom">
-      <div class="metric"><div class="l">Input lag</div><div class="v"><span id="m-lag">41</span><small> ms</small></div><div class="d" id="d-lag">−0 ms</div></div>
-      <div class="metric"><div class="l">Travadas/min</div><div class="v"><span id="m-st">14</span></div><div class="d" id="d-st">−0</div></div>
-      <div class="metric"><div class="l">RAM livre</div><div class="v"><span id="m-ram">3.1</span><small> GB</small></div><div class="d" id="d-ram">+0 GB</div></div>
-    </div>
-    <div class="sim-action">
-      <button class="btn volt pulse-ring" id="boost"><svg><use href="#bolt"/></svg><span>Ativar Pulsar</span></button>
-      <div class="term mono" id="term" aria-live="polite"><div>&gt; clique em "Ativar Pulsar" ⚡</div></div>
-    </div>
-    <div class="disclaim">Simulação ilustrativa. O ganho real varia de PC para PC.</div>
+    <small>Ilustração. Cada linha é um segundo do processador.</small>
   </div>
-</div>
-<div class="marquee" aria-hidden="true"><div class="track"><span>Counter-Strike 2</span><span>Valorant</span><span>Fortnite</span><span>League of Legends</span><span>Call of Duty: Warzone</span><span>Apex Legends</span><span>Rainbow Six Siege</span><span>Rocket League</span><span>Overwatch 2</span><span>Dota 2</span><span>PUBG: Battlegrounds</span><span>Marvel Rivals</span><span>Counter-Strike 2</span><span>Valorant</span><span>Fortnite</span><span>League of Legends</span><span>Call of Duty: Warzone</span><span>Apex Legends</span><span>Rainbow Six Siege</span><span>Rocket League</span><span>Overwatch 2</span><span>Dota 2</span><span>PUBG: Battlegrounds</span><span>Marvel Rivals</span></div></div>
 </header>
 
 <main>
-<section style="padding-top:90px"><div class="wrap">
-  <div class="nums reveal">
-    <div class="num"><b><em data-count="87">0</em></b><span>ajustes com desfazer em um clique</span></div>
-    <div class="num"><b><em data-count="5">0</em>s</b><span>para o Modo Jogo detectar sua partida</span></div>
-    <div class="num"><b><em data-count="62">0</em></b><span>apps oficiais para instalar sem propaganda</span></div>
-    <div class="num"><b><em data-count="0" data-dec="0.2">0</em>%</b><span>de CPU parado na bandeja</span></div>
-  </div>
+<section class="vitrine"><div class="wrap">
+  <figure class="tela" id="tela"><img src="img/painel.jpg" alt="Painel do Pulsar com a nota 98 de 100 e o processador desenhado segundo a segundo" width="1360" height="880"></figure>
+  <div class="vit-txt reveal"><h2>Você abre e já sabe <br>como o seu PC está</h2><p>Uma nota de 0 a 100, oito áreas e um botão. Clicou em Otimizar agora, o Pulsar aplica o que falta, limpa o que sobra e mostra cada passo na tela.</p></div>
+  <a href="promocoes.html" id="hero-promo" hidden><span>Trocar uma peça também ajuda. Promoções para o seu setup com até <b>0%</b> de desconto</span><i aria-hidden="true">→</i></a>
 </div></section>
 
-<section id="demo"><div class="wrap">
-  <div class="sh c reveal"><span class="eyebrow">Antes × depois</span><h2>Arraste e sinta a <span class="volt">diferença</span></h2><p>À esquerda, o Windows de fábrica disputando o processador com dezenas de tarefas. À direita, o mesmo PC com o Pulsar: quadros entregues no ritmo certo.</p></div>
-  <div class="cmp reveal" id="cmp"><canvas id="cmpc"></canvas><span class="side l">Windows padrão</span><span class="side r">Com Pulsar</span><div class="handle" id="cmph"></div></div>
-  <div class="cmp-legend reveal">
-    <div><div class="l">FPS médio</div><div class="v"><s>76</s>198</div></div>
-    <div><div class="l">1% low</div><div class="v"><s>31</s>142</div></div>
-    <div><div class="l">Input lag</div><div class="v"><s>41 ms</s>11 ms</div></div>
-    <div><div class="l">Travadas por minuto</div><div class="v"><s>14</s>0</div></div>
-  </div>
-  <p class="note">Exemplo ilustrativo de um PC com muitos programas em segundo plano. Em PCs já otimizados o ganho é menor.</p>
+<section id="partida"><div class="wrap partida">
+  <div class="fixo"><h2>Você só abre <br>o jogo</h2><p>Nem precisa abrir o Pulsar. Ele fica quieto no ícone perto do relógio e entra em ação sozinho, em qualquer jogo da Steam, da Epic, da Riot e dos outros launchers.</p>
+    <div class="jogos">Counter-Strike 2, Valorant, Fortnite, League of Legends, Warzone, Apex Legends, Rainbow Six Siege, Rocket League, Overwatch 2, Dota 2, PUBG, Marvel Rivals e o que mais você jogar.</div></div>
+  <ol class="passos">
+    <li><b>O jogo abriu</b><p>Em até 5 segundos o Pulsar percebe e liga o Modo Jogo.</p></li>
+    <li><b>O jogo passa na frente</b><p>Navegador, launchers e apps de fundo esperam a vez. O Discord continua normal.</p></li>
+    <li><b>O Windows para de atrapalhar</b><p>Atualizações, indexação e diagnósticos ficam em pausa até você terminar.</p></li>
+    <li><b>Energia no máximo</b><p>O processador para de economizar justo na hora do clutch.</p></li>
+    <li><b>Tela e cores do seu jeito</b><p>O mouse não foge para o outro monitor, e cada jogo pode ter as próprias cores.</p></li>
+    <li><b>Acabou, voltou ao normal</b><p>Tudo é devolvido como estava. E você descobre qual peça segurou o seu FPS na partida.</p></li>
+  </ol>
 </div></section>
 
 <section id="app"><div class="wrap">
-  <div class="sh reveal"><span class="eyebrow">Teste aqui</span><h2>Mexa no app <span class="volt">antes de baixar</span></h2><p>Uma réplica interativa do Pulsar. Clique nas abas, ligue os ajustes, rode a limpeza e o teste de velocidade.</p></div>
+  <div class="cab reveal"><h2>Mexa no app <br>antes de baixar</h2><p class="txt">Esta réplica funciona: ligue ajustes, rode a limpeza e abra um jogo. Os números aqui são de exemplo; no app, são os do seu PC.</p></div>
   <div class="mock reveal">
     <div class="mock-side" role="tablist">
       <div class="b"><i></i>Pulsar</div>
@@ -120,10 +101,10 @@
         <button class="btn volt sm" id="play"><svg><use href="#game"/></svg>Simular: abrir Counter-Strike 2</button>
         <div class="timeline" id="tl">
           <div class="tl"><span class="dot">1</span><div><b>Jogo detectado</b><span>cs2.exe abriu: Modo Jogo ligado</span></div></div>
-          <div class="tl"><span class="dot">2</span><div><b>Prioridade alta para o jogo</b><span>O Windows atende o jogo antes dos outros programas</span></div></div>
-          <div class="tl"><span class="dot">3</span><div><b>2,4 GB de RAM liberados</b><span>Memória presa em programas de fundo foi esvaziada</span></div></div>
+          <div class="tl"><span class="dot">2</span><div><b>Apps de fundo esperam a vez</b><span>O Windows atende o jogo antes dos outros programas</span></div></div>
+          <div class="tl"><span class="dot">3</span><div><b>Serviços do Windows em pausa</b><span>Atualizações e indexação esperam você terminar</span></div></div>
           <div class="tl"><span class="dot">4</span><div><b>Plano de alto desempenho</b><span>Só durante a partida; volta ao normal quando fechar</span></div></div>
-          <div class="tl"><span class="dot">5</span><div><b>Bom jogo! 🎯</b><span>Ao fechar o jogo tudo é desfeito e a partida fica registrada</span></div></div>
+          <div class="tl"><span class="dot">5</span><div><b>Bom jogo!</b><span>Ao fechar o jogo tudo é desfeito e a partida fica registrada</span></div></div>
         </div>
       </div>
       <div class="pane" id="p-limpeza">
@@ -144,298 +125,78 @@
   </div>
 </div></section>
 
-<section id="inputlag"><div class="wrap">
-  <div class="sh reveal"><span class="eyebrow">Input lag</span><h2>Quanto tempo o seu clique <span class="volt">demora</span>?</h2><p>Teste o seu reflexo agora. Depois veja quanto do atraso vem do Windows, que é a parte que o Pulsar corta.</p></div>
-  <div class="react-wrap">
-    <div class="react reveal" id="react" role="button" tabindex="0"><div><div class="big mono" id="rv">Clique</div><p id="rt">Quando ficar <b>verde</b>, clique o mais rápido que puder.</p></div></div>
-    <div class="lat reveal d1">
-      <b style="font-size:18px">Onde está o atraso entre a mão e a tela</b>
-      <div class="lat-row bad"><div class="row"><span>Windows padrão</span><b class="mono">41 ms</b></div><div class="bar"><i data-w="100"></i></div></div>
-      <div class="lat-row"><div class="row"><span>Com o perfil Menos input lag</span><b class="mono volt">11 ms</b></div><div class="bar"><i data-w="27"></i></div></div>
-      <ul style="list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px;color:var(--muted);font-size:15px">
-        <li class="row"><svg style="width:18px;height:18px;color:var(--volt)"><use href="#ck"/></svg>Mouse 1:1, sem aceleração</li>
-        <li class="row"><svg style="width:18px;height:18px;color:var(--volt)"><use href="#ck"/></svg>Fila de entrada do driver menor</li>
-        <li class="row"><svg style="width:18px;height:18px;color:var(--volt)"><use href="#ck"/></svg>Timer de alta precisão e prioridade para o jogo</li>
-        <li class="row"><svg style="width:18px;height:18px;color:var(--volt)"><use href="#ck"/></svg>USB sem economia de energia</li>
-      </ul>
-      <p style="font-size:12px;color:var(--dim);margin:16px 0 0">Valores de exemplo do atraso do sistema (sem contar o seu reflexo). O app mede o seu PC de verdade na aba Testes.</p>
-    </div>
-  </div>
+<section id="inputlag"><div class="wrap reflexo">
+  <div class="react" id="react" role="button" tabindex="0" aria-label="Teste de reflexo"><div><div class="big mono" id="rv">Clique</div><p id="rt">Quando a tela ficar <b>verde</b>, clique o mais rápido que puder.</p></div></div>
+  <div class="reveal"><h2>Teste o seu <br>reflexo</h2><p class="txt">Uma pessoa comum leva uns 250 ms. O que você não controla é o atraso que o Windows soma no caminho entre a mão e a tela. É essa parte que o perfil Menos input lag reduz:</p>
+    <ul class="lista"><li>Mouse 1:1, sem aceleração</li><li>Teclado que repete na hora</li><li>Fila de entrada mais curta</li><li>USB que não entra em economia de energia</li></ul></div>
 </div></section>
 
 <section id="recursos"><div class="wrap">
-  <div class="sh c reveal"><span class="eyebrow">Tudo incluso</span><h2>Um app. <span class="volt">Tudo</span> que o PC gamer precisa.</h2></div>
-  <div class="feat">
-    <div class="fc wide reveal"><div class="ic"><svg><use href="#game"/></svg></div><h3>Modo Jogo automático</h3><p>Detecta seus jogos da Steam e da Epic. Na partida: prioridade alta, RAM liberada, plano de alto desempenho e as cores do seu jogo. Fechou o jogo, tudo volta ao normal e a partida fica registrada.</p></div>
-    <div class="fc reveal d1"><div class="ic"><svg><use href="#mouse"/></svg></div><h3>Menos input lag</h3><p>14 ajustes de mouse, teclado e USB, mais testes de latência, reação e polling.</p></div>
-    <div class="fc reveal"><div class="ic"><svg><use href="#bolt"/></svg></div><h3>87 ajustes e 5 perfis</h3><p>Competitivo, Menos input lag, Equilíbrio, Privacidade e PC modesto. Crie e compartilhe os seus.</p></div>
-    <div class="fc reveal d1"><div class="ic"><svg><use href="#eye"/></svg></div><h3>Cores da tela</h3><p>Cores mais vivas, sombras mais claras e o contraste do seu jeito, com prévia numa imagem real do jogo. Cada jogo pode ter as suas.</p></div>
-    <div class="fc reveal d2"><div class="ic"><svg><use href="#broom"/></svg></div><h3>Limpeza inteligente</h3><p>20 categorias: temporários, Windows Update, navegadores, Discord, Steam e cache de shaders.</p></div>
-    <div class="fc reveal"><div class="ic"><svg><use href="#wifi"/></svg></div><h3>Rede e ping</h3><p>Velocidade com nota de bufferbloat, perda de pacotes, rota até o servidor e o DNS mais rápido.</p></div>
-    <div class="fc reveal d1"><div class="ic"><svg><use href="#trash"/></svg></div><h3>Remover apps e IA</h3><p>Tire apps de fábrica, o OneDrive, o Copilot, o Recall e a propaganda do Windows.</p></div>
-    <div class="fc reveal d2"><div class="ic"><svg><use href="#dl"/></svg></div><h3>62 apps oficiais</h3><p>Steam, Discord, OBS, Chrome e muito mais, direto da fonte, sem instalador com propaganda.</p></div>
-    <div class="fc reveal"><div class="ic"><svg><use href="#cpu"/></svg></div><h3>Meu PC</h3><p>Pentes de RAM, dual channel, XMP, checklist da BIOS e comparador de placas de vídeo.</p></div>
-    <div class="fc reveal d1"><div class="ic"><svg><use href="#heart"/></svg></div><h3>Saúde e manutenção</h3><p>Check-up de discos e erros, reparo do Windows, liberar RAM e reiniciar o driver de vídeo.</p></div>
-    <div class="fc reveal d2"><div class="ic"><svg><use href="#shield"/></svg></div><h3>Seguro de verdade</h3><p>Ponto de restauração automático, desfazer em um clique e conferência depois de reiniciar.</p></div>
+  <h2 class="reveal">Tudo o que você instalaria <br>separado, num app só</h2>
+  <div class="indice">
+    <div class="ln reveal"><h3>136 ajustes</h3><p>Seis perfis prontos, do Equilíbrio à Potência máxima. Cada ajuste explica o que muda e tem o próprio botão de desfazer.</p></div>
+    <div class="ln reveal"><h3>Limpeza</h3><p>20 tipos de lixo: temporários, sobras do Windows Update, cache de navegador, Discord, Steam e placa de vídeo. Senhas e downloads não são tocados.</p></div>
+    <div class="ln reveal"><h3>Gargalo e upgrade</h3><p>O Pulsar mede o PC durante a partida e mostra qual peça vale a pena trocar primeiro.</p></div>
+    <div class="ln reveal"><h3>Cores da tela</h3><p>Inimigo na sombra fica visível. Ajuste vibração, brilho e contraste vendo uma cena real do jogo.</p></div>
+    <div class="ln reveal"><h3>Rede e ping</h3><p>Velocidade, ping com a internet ocupada, perda de pacotes e o DNS mais rápido para você.</p></div>
+    <div class="ln reveal"><h3>Adeus, propaganda</h3><p>Tire os apps de fábrica, o OneDrive, o Copilot, o Recall e os anúncios do menu Iniciar.</p></div>
+    <div class="ln reveal"><h3>PC formatado?</h3><p>62 apps oficiais, perfil aplicado e limpeza no final. Tudo numa tela só, sem instalador com propaganda.</p></div>
+    <div class="ln reveal"><h3>Saúde do PC</h3><p>Discos, memória, BIOS, temperatura e reparo do Windows quando algo quebra.</p></div>
   </div>
 </div></section>
 
-<section><div class="wrap">
-  <div class="sh reveal"><span class="eyebrow">Telas reais</span><h2>Do jeito que fica no seu PC</h2></div>
+<section id="leve"><div class="wrap leve">
+  <h2 class="reveal">Um otimizador <br>que não pesa</h2>
+  <div class="fatos reveal"><div><b>5 s</b><span>é o tempo máximo para o Pulsar perceber que um jogo abriu.</span></div><div><b>20 MB</b><span>de memória para os ajudantes que trabalham durante a partida.</span></div><div><b>1 clique</b><span>para desfazer qualquer ajuste, quando você quiser.</span></div></div>
+</div></section>
+
+<section id="telas"><div class="wrap">
+  <h2 class="reveal">Por dentro</h2>
   <div class="gal reveal">
     <div class="gal-tabs" role="tablist">
-      <button class="gtab" role="tab" aria-selected="true" data-img="painel"><b>Painel</b><span>Pontuação e medidores ao vivo</span></button>
-      <button class="gtab" role="tab" aria-selected="false" data-img="jogos"><b>Jogos</b><span>Modo Jogo automático</span></button>
-      <button class="gtab" role="tab" aria-selected="false" data-img="ajustes"><b>Ajustes</b><span>Perfis e 87 ajustes</span></button>
-      <button class="gtab" role="tab" aria-selected="false" data-img="testes"><b>Testes</b><span>Monitor, mouse e input lag</span></button>
-      <button class="gtab" role="tab" aria-selected="false" data-img="limpeza"><b>Limpeza</b><span>20 categorias</span></button>
-      <button class="gtab" role="tab" aria-selected="false" data-img="rede"><b>Rede</b><span>Velocidade, ping e DNS</span></button>
+      <button class="gtab" role="tab" aria-selected="true" data-img="ajustes">Perfis e ajustes</button>
+      <button class="gtab" role="tab" aria-selected="false" data-img="jogos">Jogos</button>
+      <button class="gtab" role="tab" aria-selected="false" data-img="cores">Cores da tela</button>
+      <button class="gtab" role="tab" aria-selected="false" data-img="limpeza">Limpeza</button>
+      <button class="gtab" role="tab" aria-selected="false" data-img="rede">Rede e ping</button>
+      <button class="gtab" role="tab" aria-selected="false" data-img="testes">Testes</button>
     </div>
-    <div class="gal-frame"><img id="gal" src="img/painel.png" alt="Tela do Pulsar" width="1360" height="880"></div>
+    <img id="gal" src="img/ajustes.jpg" alt="Tela Perfis e ajustes do Pulsar" width="1360" height="880" loading="lazy">
   </div>
 </div></section>
 
-
-
-<div class="wrap" id="baixar"><div class="dl reveal">
-  <h2>Seu PC no <span class="volt">modo competitivo</span>.</h2>
-  <p>Baixe, aplique um perfil e reinicie. Em dois minutos o Windows está pronto para a próxima partida.</p>
+<section id="baixar" class="baixar"><canvas id="ondas2" aria-hidden="true"></canvas><div class="wrap">
+  <h2>Bora <span class="volt">jogar</span>?</h2>
+  <p class="txt">Baixe, clique em Otimizar agora e reinicie. Em poucos minutos o Windows está pronto para a próxima partida.</p>
   <a class="btn volt xl" href="https://github.com/rafaelmanfro2121/pulsar/releases/latest/download/Pulsar-Setup.exe"><svg><use href="#win"/></svg>Baixar o Pulsar grátis</a>
-  <div class="meta">Versão <span class="ver">1.1.0</span> · Windows 10 e 11 (64 bits) · ~116 MB</div>
-  <div class="warnbox"><svg style="width:22px;height:22px;flex:none;color:#ffd76a"><use href="#alert"/></svg><div><b>O navegador pode avisar que o arquivo é "incomum" ou "pode ser perigoso".</b> Isso acontece com todo programa novo que ainda não tem certificado digital pago. Clique nos três pontinhos do download e em <b>Manter</b> (Edge: "Manter" &gt; "Manter mesmo assim"). O instalador vem direto do GitHub e não altera nada sem você pedir.</div></div>
-  <div class="steps">
-    <div class="step"><b>1</b><p><strong>Baixe</strong> e, se o navegador perguntar, clique em <strong>Manter</strong>.</p></div>
-    <div class="step"><b>2</b><p>No aviso azul do Windows, clique em <strong>Mais informações</strong> e depois em <strong>Executar assim mesmo</strong>.</p></div>
-    <div class="step"><b>3</b><p><strong>Aceite</strong> o pedido de administrador: ele é necessário para ajustar o Windows.</p></div>
-    <div class="step"><b>4</b><p><strong>Aplique</strong> um perfil e reinicie. O Pulsar confere tudo sozinho.</p></div>
-  </div>
-</div></div>
+  <p class="meta">Versão <span class="ver">2.3.0</span>, Windows 10 e 11 de 64 bits, <span id="tam">117 MB</span></p>
+</div></section>
+
+<section class="instalar"><div class="wrap">
+  <h3>O navegador ou o Windows avisou? É normal.</h3>
+  <p class="txt">Todo programa novo sem certificado digital pago recebe esse aviso. O instalador vem direto do GitHub e não altera nada sem você pedir.</p>
+  <ol>
+    <li><b>Baixe</b> e, se o navegador perguntar, clique em <b>Manter</b>.</li>
+    <li>No aviso azul do Windows, clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>.</li>
+    <li><b>Aceite</b> o pedido de administrador. Sem ele não dá para ajustar o Windows.</li>
+    <li>Clique em <b>Otimizar agora</b> e reinicie o PC.</li>
+  </ol>
+</div></section>
 
 <section id="faq"><div class="wrap">
-  <div class="sh c reveal"><span class="eyebrow">Dúvidas</span><h2>Perguntas frequentes</h2></div>
+  <h2 class="reveal">Perguntas frequentes</h2>
   <div class="faq reveal">
     <details><summary>O Pulsar é grátis mesmo?</summary><p>Sim. Sem assinatura, sem conta e sem função bloqueada.</p></details>
     <details><summary>Por que o navegador diz que o arquivo pode ser perigoso?</summary><p>Chrome e Edge avisam sobre qualquer programa novo que ainda tem poucos downloads e não tem certificado digital pago (assinatura de código). Não é detecção de vírus. Clique em "Manter" no download e, no aviso azul do Windows, em "Mais informações" e depois "Executar assim mesmo".</p></details>
-    <details><summary>Vou ganhar quanto de FPS?</summary><p>Depende do PC. Quem tem muita coisa rodando em segundo plano costuma sentir mais diferença, principalmente no 1% low (as travadas). Em PCs já enxutos o ganho maior é no input lag e na estabilidade. Meça antes e depois com o registro de partidas do Pulsar.</p></details>
+    <details><summary>Vou ganhar quanto de FPS?</summary><p>Depende do PC. Quem tem muita coisa rodando em segundo plano costuma sentir mais diferença, principalmente no 1% low (as travadas). Em PCs já enxutos o ganho maior é no input lag e na estabilidade. Depois de cada partida o Pulsar mostra o que segurou o seu PC.</p></details>
     <details><summary>Dá ban em jogo com anti-cheat?</summary><p>Não. O Pulsar não toca nos arquivos nem na memória dos jogos: ele só ajusta configurações do Windows. Os ajustes de jogos têm o selo "Ok p/ anti-cheat".</p></details>
     <details><summary>Posso desfazer tudo?</summary><p>Sim. Cada ajuste tem o seu interruptor, existe o botão "Reverter tudo", e o Pulsar cria um ponto de restauração do Windows antes de aplicar.</p></details>
-    <details><summary>Ele fica pesando no PC?</summary><p>Não. Ao fechar, vira só um ícone perto do relógio usando cerca de 0,2% da CPU. O monitor ao vivo só roda com o painel aberto.</p></details>
+    <details><summary>Ele fica pesando no PC?</summary><p>Não. Ao fechar, vira só um ícone perto do relógio com consumo perto de zero. O monitor ao vivo só roda com o painel aberto.</p></details>
   </div>
 </div></section>
 </main>
 
-<footer><div class="wrap"><div><b style="color:var(--text)">Pulsar</b> · Otimizador de Windows gratuito para gamers</div><div>Ofertas com links de afiliado do Mercado Livre. Nomes de jogos e Windows são marcas dos seus donos; o Pulsar não tem vínculo com eles.</div></div></footer>
-
-<script>
-const $ = (s, r = document) => r.querySelector(s);
-const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const lerp = (a, b, t) => a + (b - a) * t;
-const ease = (t) => 1 - Math.pow(1 - t, 3);
-function tween(ms, fn, done) { const t0 = performance.now(); const step = (t) => { const k = Math.min(1, (t - t0) / ms); fn(ease(k)); if (k < 1) requestAnimationFrame(step); else if (done) done(); }; requestAnimationFrame(step); }
-function fitCanvas(c) { const r = c.getBoundingClientRect(); const d = Math.min(2, devicePixelRatio || 1); c.width = Math.max(1, Math.round(r.width * d)); c.height = Math.max(1, Math.round(r.height * d)); return d; }
-
-addEventListener('scroll', () => $('#nav').classList.toggle('solid', scrollY > 20), { passive: true });
-
-const io = new IntersectionObserver((es) => es.forEach((e) => {
-  if (!e.isIntersecting) return;
-  e.target.classList.add('in'); io.unobserve(e.target);
-  $$('[data-count]', e.target).forEach((n) => {
-    const to = parseFloat(n.dataset.dec || n.dataset.count);
-    tween(1400, (k) => (n.textContent = n.dataset.dec ? (to * k).toFixed(1).replace('.', ',') : Math.round(to * k)));
-  });
-  $$('.bar i[data-w]', e.target).forEach((b) => setTimeout(() => (b.style.width = b.dataset.w + '%'), 250));
-}), { threshold: .15 });
-$$('.reveal').forEach((el) => io.observe(el));
-
-$$('.fc').forEach((c) => c.addEventListener('pointermove', (e) => { const r = c.getBoundingClientRect(); c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px'); }));
-
-/* ===== simulador do topo ===== */
-(() => {
-  const sim = $('#sim'); const cv = $('#scene'); const ctx = cv.getContext('2d'); const fg = $('#ftg'); const fctx = fg.getContext('2d');
-  let dpr = fitCanvas(cv); fitCanvas(fg);
-  addEventListener('resize', () => { dpr = fitCanvas(cv); fitCanvas(fg); });
-  const st = { fps: 76, low: 31, lag: 41, stut: 14, ram: 3.1, on: false };
-  let z = 0; let last = performance.now(); let lastDraw = 0; let hitch = 0; const ft = []; let visible = true;
-  new IntersectionObserver((e) => (visible = e[0].isIntersecting)).observe(cv);
-  function draw(dt) {
-    const w = cv.width; const h = cv.height; const hz = h * .52;
-    z += dt * .5;
-    const g = ctx.createLinearGradient(0, 0, 0, hz); g.addColorStop(0, '#07060d'); g.addColorStop(1, st.on ? '#0d1a0a' : '#1b0f2e');
-    ctx.fillStyle = g; ctx.fillRect(0, 0, w, hz);
-    const sg = ctx.createLinearGradient(0, hz - h * .32, 0, hz); sg.addColorStop(0, st.on ? '#c8ff2e' : '#ff9f43'); sg.addColorStop(1, st.on ? '#2ee6a6' : '#ff4d6d');
-    ctx.save(); ctx.beginPath(); ctx.arc(w / 2, hz, h * .26, Math.PI, 0); ctx.fillStyle = sg; ctx.shadowColor = st.on ? '#c8ff2e' : '#ff4d6d'; ctx.shadowBlur = 40 * dpr; ctx.fill(); ctx.restore();
-    ctx.fillStyle = st.on ? '#0b1309' : '#120b1f';
-    for (let i = 0; i < 6; i++) { const yy = hz - h * .2 + i * h * .035; ctx.fillRect(0, yy, w, (i + 1) * dpr * 1.6); }
-    ctx.fillStyle = '#0b0914'; ctx.beginPath(); ctx.moveTo(0, hz);
-    for (let x = 0; x <= w; x += w / 32) ctx.lineTo(x, hz - (Math.sin(x * 9 / w + 1) * .5 + .5) * h * .13 - (Math.sin(x * 23 / w) * .5 + .5) * h * .05);
-    ctx.lineTo(w, hz); ctx.fill();
-    ctx.fillStyle = '#05040a'; ctx.fillRect(0, hz, w, h - hz);
-    const col = st.on ? 'rgba(200,255,46,' : 'rgba(255,77,109,';
-    ctx.lineWidth = 1.2 * dpr;
-    for (let i = 0; i < 26; i++) { const p = ((i + (z % 1)) / 26); const y = hz + Math.pow(p, 2.2) * (h - hz); ctx.strokeStyle = col + (p * .8).toFixed(3) + ')'; ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(w, y); ctx.stroke(); }
-    for (let i = -14; i <= 14; i++) { ctx.strokeStyle = col + '.4)'; ctx.beginPath(); ctx.moveTo(w / 2 + i * w * .012, hz); ctx.lineTo(w / 2 + i * w * .16, h); ctx.stroke(); }
-    const sx = w / 2 + Math.sin(z * .8) * w * .08; const sy = h * .78;
-    ctx.fillStyle = st.on ? '#c8ff2e' : '#ff4d6d'; ctx.shadowColor = ctx.fillStyle; ctx.shadowBlur = 20 * dpr;
-    ctx.beginPath(); ctx.moveTo(sx, sy - h * .05); ctx.lineTo(sx + w * .035, sy + h * .02); ctx.lineTo(sx, sy); ctx.lineTo(sx - w * .035, sy + h * .02); ctx.closePath(); ctx.fill(); ctx.shadowBlur = 0;
-  }
-  function drawFt() {
-    const w = fg.width; const h = fg.height; fctx.clearRect(0, 0, w, h);
-    const max = 60; const n = 120; const step = w / (n - 1); const pts = ft.slice(-n); const off = (n - pts.length) * step;
-    fctx.lineWidth = 1.8 * (devicePixelRatio || 1); fctx.strokeStyle = st.on ? '#c8ff2e' : '#ff4d6d'; fctx.beginPath();
-    pts.forEach((v, i) => { const y = h - Math.min(v, max) / max * h * .9 - 2; i ? fctx.lineTo(off + i * step, y) : fctx.moveTo(off, y); }); fctx.stroke();
-  }
-  function loop(t) {
-    requestAnimationFrame(loop);
-    if (!visible) return;
-    const target = 1000 / st.fps;
-    if (t - lastDraw < target - 1 || t < hitch) return;
-    const dt = Math.min(.1, (t - last) / 1000); last = t; lastDraw = t;
-    let frame = target + (Math.random() - .5) * (st.on ? .6 : 4);
-    if (!st.on && Math.random() < .045) { const spike = 45 + Math.random() * 40; hitch = t + spike; frame = spike; }
-    ft.push(frame); if (ft.length > 200) ft.shift();
-    draw(dt); drawFt();
-  }
-  requestAnimationFrame(loop);
-  setInterval(() => {
-    $('#h-fps').textContent = Math.round(st.fps + (Math.random() - .5) * (st.on ? 2 : 7));
-    $('#h-low').textContent = Math.round(st.low);
-    $('#h-ft').textContent = (1000 / st.fps).toFixed(1);
-  }, 250);
-  const steps = ['Modo Jogo: partida_ranqueada.exe detectado', 'Prioridade alta para o jogo', '2,4 GB de RAM liberados', 'Fila de entrada do mouse reduzida', 'Timer de alta precisão ativo', 'Plano de alto desempenho', 'Game DVR e tarefas de fundo pausados'];
-  const btn = $('#boost'); const term = $('#term');
-  const line = (txt, ok) => { const d = document.createElement('div'); d.innerHTML = (ok ? '<span class="ok">✓</span> ' : '&gt; ') + txt; term.appendChild(d); while (term.children.length > 2) term.firstChild.remove(); };
-  const OFF = { fps: 76, low: 31, lag: 41, stut: 14, ram: 3.1 }; const ON = { fps: 198, low: 142, lag: 11, stut: 0, ram: 5.5 };
-  const setM = (k, a, b) => {
-    for (const key in a) st[key] = lerp(a[key], b[key], k);
-    $('#m-lag').textContent = Math.round(st.lag); $('#m-st').textContent = Math.round(st.stut); $('#m-ram').textContent = st.ram.toFixed(1);
-    $('#d-lag').textContent = `−${Math.round(41 - st.lag)} ms`; $('#d-st').textContent = `−${Math.round(14 - st.stut)}`; $('#d-ram').textContent = `+${(st.ram - 3.1).toFixed(1)} GB`;
-  };
-  let busy = false;
-  btn.addEventListener('click', async () => {
-    if (busy) return; busy = true; btn.classList.remove('pulse-ring');
-    if (st.on) {
-      line('Ajustes desfeitos: Windows padrão'); sim.classList.remove('on'); st.on = false; $('#sim-st').textContent = 'Windows padrão';
-      tween(900, (k) => setM(k, ON, OFF), () => { busy = false; btn.querySelector('span').textContent = 'Ativar Pulsar'; });
-      return;
-    }
-    btn.querySelector('span').textContent = 'Otimizando…';
-    for (const s of steps) { line(s); await new Promise((r) => setTimeout(r, RM ? 40 : 380)); term.lastChild.innerHTML = '<span class="ok">✓</span> ' + s; }
-    sim.classList.add('on', 'flash'); setTimeout(() => sim.classList.remove('flash'), 900);
-    st.on = true; $('#sim-st').textContent = 'Pulsar ativo';
-    line('Pronto. Bom jogo! 🎯', true);
-    tween(1700, (k) => setM(k, OFF, ON), () => { busy = false; btn.querySelector('span').textContent = 'Voltar ao padrão'; });
-  });
-})();
-
-/* ===== antes x depois ===== */
-(() => {
-  const box = $('#cmp'); const c = $('#cmpc'); const ctx = c.getContext('2d'); const hd = $('#cmph');
-  let split = .5; let dpr = fitCanvas(c); let vis = false; let auto = true;
-  addEventListener('resize', () => (dpr = fitCanvas(c)));
-  new IntersectionObserver((e) => { vis = e[0].isIntersecting; if (vis) dpr = fitCanvas(c); }).observe(box);
-  const bad = []; const good = [];
-  for (let i = 0; i < 400; i++) { let b = 13 + (Math.random() - .5) * 5; if (Math.random() < .05) b = 30 + Math.random() * 45; bad.push(b); good.push(5.1 + (Math.random() - .5) * .5); }
-  let off = 0;
-  const plot = (data, color, bg, x0, x1, label) => {
-    const w = c.width; const h = c.height;
-    ctx.save(); ctx.beginPath(); ctx.rect(x0, 0, x1 - x0, h); ctx.clip();
-    ctx.fillStyle = bg; ctx.fillRect(x0, 0, x1 - x0, h);
-    ctx.strokeStyle = 'rgba(255,255,255,.05)'; ctx.lineWidth = 1;
-    for (let y = 0; y < h; y += h / 6) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(w, y); ctx.stroke(); }
-    const n = 160; const step = w / n; const base = h * .86;
-    ctx.beginPath();
-    for (let i = 0; i <= n; i++) { const v = data[(Math.floor(off) + i) % 400]; const y = base - (v / 80) * h * .62; i ? ctx.lineTo(i * step, y) : ctx.moveTo(0, y); }
-    ctx.strokeStyle = color; ctx.lineWidth = 2.4 * dpr; ctx.shadowColor = color; ctx.shadowBlur = 14 * dpr; ctx.stroke(); ctx.shadowBlur = 0;
-    ctx.lineTo(w, h); ctx.lineTo(0, h); ctx.closePath(); const gr = ctx.createLinearGradient(0, base - h * .5, 0, h); gr.addColorStop(0, color + '33'); gr.addColorStop(1, color + '00'); ctx.fillStyle = gr; ctx.fill();
-    ctx.fillStyle = color; ctx.font = `700 ${Math.round(Math.min(56, w / dpr / 14) * dpr)}px "JetBrains Mono", monospace`; ctx.textAlign = 'center';
-    ctx.fillText(label, (x0 + x1) / 2, h * .34);
-    ctx.restore();
-  };
-  (function render(t) {
-    requestAnimationFrame(render); if (!vis) return;
-    if (auto && !RM) split = .5 + Math.sin(t / 1400) * .2;
-    off = (off + .6) % 400;
-    const w = c.width; ctx.clearRect(0, 0, w, c.height);
-    const sx = w * split;
-    plot(bad, '#ff4d6d', '#0d0507', 0, sx, '76 FPS');
-    plot(good, '#c8ff2e', '#070a03', sx, w, '198 FPS');
-    hd.style.left = (split * 100) + '%';
-  })(0);
-  const move = (e) => { const r = box.getBoundingClientRect(); split = Math.min(.92, Math.max(.08, (e.clientX - r.left) / r.width)); };
-  box.addEventListener('pointerdown', (e) => { auto = false; box.setPointerCapture(e.pointerId); move(e); });
-  box.addEventListener('pointermove', (e) => { if (e.buttons) move(e); });
-})();
-
-/* ===== réplica do app ===== */
-(() => {
-  $$('.mtab').forEach((t) => t.addEventListener('click', () => {
-    $$('.mtab').forEach((x) => x.setAttribute('aria-selected', x === t));
-    $$('.pane').forEach((p) => p.classList.toggle('on', p.id === t.dataset.p));
-  }));
-  const TW = [
-    ['Mouse sem aceleração', 'Mira 1:1 com o movimento da mão', 'input lag', 9],
-    ['Prioridade para jogos', 'Mais CPU e GPU para o jogo', 'fps', 10],
-    ['Desligar gravação em segundo plano', 'A Game Bar para de gravar o tempo todo', 'fps', 8],
-    ['Fila de entrada menor', 'Cliques chegam antes ao jogo', 'input lag', 8],
-    ['Timer de alta precisão', 'Frame pacing mais constante', '1% low', 9],
-    ['Sem propaganda no Windows', 'Iniciar e tela de bloqueio limpos', 'leveza', 6],
-  ];
-  let score = 40; const ring = $('#ring');
-  const setScore = (v) => {
-    const from = score; score = v;
-    tween(700, (k) => ($('#ring-v').textContent = Math.round(lerp(from, v, k))));
-    ring.style.strokeDashoffset = 238.8 * (1 - v / 100);
-    ring.style.stroke = v >= 85 ? '#c8ff2e' : v >= 60 ? '#ffc93c' : '#ff4d6d';
-    $('#ring-t').textContent = v >= 85 ? 'Sistema otimizado' : v >= 60 ? 'Quase lá' : 'Precisa de atenção';
-  };
-  $('#tws').innerHTML = TW.map(([t, d, p]) => `<div class="tw"><div class="t"><b>${t}</b><span>${d}</span></div><span class="pill">${p}</span><button class="sw" role="switch" aria-checked="false" aria-label="${t}"></button></div>`).join('');
-  const recompute = () => { const els = $$('.tw'); setScore(40 + els.reduce((a, el, i) => a + (el.classList.contains('on') ? TW[i][3] : 0), 0) + (els.every((x) => x.classList.contains('on')) ? 10 : 0)); };
-  $$('.tw .sw').forEach((s) => s.addEventListener('click', () => { const on = s.getAttribute('aria-checked') !== 'true'; s.setAttribute('aria-checked', on); s.closest('.tw').classList.toggle('on', on); recompute(); }));
-  $('#all-on').addEventListener('click', () => $$('.tw').forEach((el, i) => setTimeout(() => { el.classList.add('on'); el.querySelector('.sw').setAttribute('aria-checked', true); recompute(); }, i * 170)));
-  $('#play').addEventListener('click', () => { const items = $$('#tl .tl'); items.forEach((x) => x.classList.remove('on')); items.forEach((x, i) => setTimeout(() => x.classList.add('on'), 350 + i * 650)); });
-  const CL = [['Cache do Chrome', 1.9], ['Cache de shaders (NVIDIA)', 1.3], ['Cache web da Steam', 0.7], ['Logs antigos do Windows', 0.5], ['Arquivos temporários', 0.3]];
-  $('#scan').addEventListener('click', () => {
-    const b = $('#scanbar'); const list = $('#cl'); list.innerHTML = ''; b.style.width = '0'; let total = 0;
-    CL.forEach(([n, g], i) => setTimeout(() => {
-      total += g; b.style.width = ((i + 1) / CL.length * 100) + '%'; $('#gb').textContent = total.toFixed(1) + ' GB';
-      list.insertAdjacentHTML('beforeend', `<div class="cl"><span>${n}</span><b>${g.toFixed(1)} GB</b></div>`);
-      if (i === CL.length - 1) setTimeout(() => { $$('#cl .cl b').forEach((x) => (x.innerHTML = '<span class="volt">limpo ✓</span>')); $('#gb').innerHTML = `<span class="volt">−${total.toFixed(1)} GB</span>`; }, 900);
-    }, 300 + i * 380));
-  });
-  $('#speed').addEventListener('click', () => {
-    const arc = $('#garc'); const v = $('#gv'); ['#np', '#nl', '#ng'].forEach((s) => ($(s).textContent = '…'));
-    setTimeout(() => ($('#np').textContent = '6 ms'), 500);
-    tween(2600, (k) => { const m = Math.round(527 * k + (k < 1 ? Math.random() * 25 : 0)); v.textContent = m; arc.style.strokeDashoffset = 314 * (1 - Math.min(1, m / 600)); }, () => { $('#nl').textContent = '9 ms'; $('#ng').textContent = 'A+'; });
-  });
-})();
-
-/* ===== teste de reação ===== */
-(() => {
-  const el = $('#react'); let state = 'idle'; let t0 = 0; let tm = null; const res = [];
-  const set = (cls, big, txt) => { el.className = 'react in ' + cls; $('#rv').innerHTML = big; $('#rt').innerHTML = txt; };
-  const go = (e) => {
-    if (state === 'idle' || state === 'done') { state = 'wait'; set('wait', '...', 'Espere ficar verde'); tm = setTimeout(() => { state = 'go'; t0 = performance.now(); set('go', 'AGORA!', 'Clique!'); }, 1300 + Math.random() * 2400); }
-    else if (state === 'wait') { clearTimeout(tm); state = 'done'; set('', 'Cedo!', 'Calma :) Clique para tentar de novo'); }
-    else if (state === 'go') { const ms = Math.round(performance.now() - t0); res.push(ms); state = 'done'; const avg = Math.round(res.reduce((a, b) => a + b, 0) / res.length); set('', `${ms}<span style="font-size:22px"> ms</span>`, `Média de ${res.length}: <b>${avg} ms</b>. No Windows padrão, até ~30 ms disso é atraso do sistema. Clique para repetir.`); }
-  };
-  el.addEventListener('pointerdown', go);
-  el.addEventListener('keydown', (e) => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); go(e); } });
-})();
-
-$$('.gtab').forEach((t) => t.addEventListener('click', () => {
-  $$('.gtab').forEach((x) => x.setAttribute('aria-selected', x === t));
-  const img = $('#gal'); img.style.opacity = 0; setTimeout(() => { img.onload = () => (img.style.opacity = 1); img.src = 'img/' + t.dataset.img + '.png'; }, 180);
-}));
-
-const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const brl = (n) => Number(n).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
-const okLink = (u) => { try { const x = new URL(u); return x.protocol === 'https:' && /(^|\.)(mercadolivre\.com\.br|mercadolibre\.com|meli\.la)$/i.test(x.hostname); } catch { return false; } };
-fetch('ofertas.json?t=' + Date.now()).then((r) => r.json()).then((d) => {
-  const offs = (d.ofertas || []).filter((o) => okLink(o.link) && o.precoAntigo > o.preco).map((o) => Math.round((1 - o.preco / o.precoAntigo) * 100));
-  const hp = $('#hero-promo'); if (hp && offs.length) { hp.querySelector('b').textContent = Math.max(...offs) + '%'; hp.hidden = false; }
-}).catch(() => {});
-fetch('versao.json?t=' + Date.now()).then((r) => r.json()).then((v) => $$('.ver').forEach((e) => (e.textContent = v.versao))).catch(() => {});
-</script>
+<footer><div class="wrap"><div><b>Pulsar</b>, otimizador de Windows gratuito para gamers</div><div>Ofertas com links de afiliado do Mercado Livre. Nomes de jogos e Windows são marcas dos seus donos; o Pulsar não tem vínculo com eles.</div></div></footer>
+<script src="assets/home.js?v=1"></script>
 </body>
 </html>

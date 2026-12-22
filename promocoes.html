@@ -3,18 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Promoções para o seu setup — Pulsar</title>
+<title>Promoções para o seu setup | Pulsar</title>
 <meta name="description" content="As melhores promoções da semana para montar ou melhorar o seu setup gamer: monitores, periféricos, notebooks e peças.">
 <meta property="og:title" content="Promoções para o seu setup: peças, periféricos e monitores">
-<meta property="og:image" content="https://rafaelmanfro2121.github.io/pulsar/img/painel.png">
-<meta name="theme-color" content="#060608">
+<meta property="og:image" content="https://rafaelmanfro2121.github.io/pulsar/img/painel.jpg">
+<meta name="theme-color" content="#07080a">
 <link rel="icon" href="img/icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=4">
+<link rel="stylesheet" href="assets/fontes.css">
+<link rel="stylesheet" href="assets/site.css?v=5">
 </head>
 <body>
-<div class="bg-grid" aria-hidden="true"></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="pulse" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M2 12h4l3-7 4 14 3-7h6"/></symbol>
 <symbol id="win" viewBox="0 0 24 24"><path fill="currentColor" d="M3 5.5l7.5-1v7H3v-6zm8.5-1.2L21 3v8.5h-9.5V4.3zM3 12.5h7.5v7L3 18.5v-6zm8.5 0H21V21l-9.5-1.3v-7.2z"/></symbol>
@@ -34,13 +32,13 @@
 </defs></svg>
 <nav id="nav"><div class="wrap">
   <a class="brand" href="./"><i><svg><use href="#pulse"/></svg></i>Pulsar</a>
-  <div class="navlinks"><a href="./#demo">Antes × depois</a><a href="./#app">Teste o app</a><a href="./#recursos">Recursos</a><a href="promocoes.html" class="promo">Promoções</a><a href="./#faq">Dúvidas</a></div>
+  <div class="navlinks"><a href="./#partida">Na partida</a><a href="./#app">Teste o app</a><a href="./#recursos">Recursos</a><a href="promocoes.html" class="promo">Promoções</a><a href="./#faq">Dúvidas</a></div>
   <a class="btn volt sm" href="./#baixar"><svg><use href="#dl"/></svg>Baixar o Pulsar</a>
 </div></nav>
 <main>
 <section id="ofertas" style="padding-top:56px"><div class="wrap">
   <div class="promo-head">
-    <div class="sh"><span class="eyebrow" style="color:#ffe600">Promoções para o seu setup</span><h2>Upgrade no setup, <span style="color:#ffe600">preço de promoção</span></h2><p>Monitores, periféricos, notebooks e peças com desconto real. Na dúvida sobre qual peça trocar? O Pulsar mede o seu PC enquanto você joga e mostra qual delas mais aumenta o seu FPS.</p></div>
+    <div class="sh"><h2>Upgrade no setup, <span style="color:#ffe600">preço de promoção</span></h2><p>Monitores, periféricos, notebooks e peças com desconto real. Na dúvida sobre qual peça trocar? O Pulsar mede o seu PC enquanto você joga e mostra qual delas mais aumenta o seu FPS.</p></div>
     <div class="promo-stats"><div class="pstat"><b id="ps-n">0</b><span>ofertas no ar</span></div><div class="pstat"><b id="ps-max">0%</b><span>maior desconto</span></div><div class="pstat"><b id="ps-upd">–</b><span>atualizado em</span></div></div>
   </div>
   <div class="ticker" aria-hidden="true"><div class="tt" id="ticker"></div></div>
@@ -77,13 +75,13 @@ fetch('ofertas.json?t=' + Date.now()).then((r) => r.json()).then((d) => {
   $('#ps-max').textContent = Math.max(...all.map((o) => o._off)) + '%';
   if (d.atualizado) $('#ps-upd').textContent = new Date(d.atualizado + 'T12:00:00').toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' });
   // faixa rolando
-  const tick = all.filter((o) => o._off).sort((a, b) => b._off - a._off).slice(0, 20).map((o) => `<a href="${esc(o.link)}" target="_blank" rel="sponsored noopener">🔥 ${esc(o.titulo.split(/[,|-]/)[0].slice(0, 46))} <b>-${o._off}%</b></a>`).join('');
+  const tick = all.filter((o) => o._off).sort((a, b) => b._off - a._off).slice(0, 20).map((o) => `<a href="${esc(o.link)}" target="_blank" rel="sponsored noopener">${esc(o.titulo.split(/[,|-]/)[0].slice(0, 46))} <b>-${o._off}%</b></a>`).join('');
   $('#ticker').innerHTML = tick + tick;
   // destaque principal: maior desconto entre os marcados como destaque
   const top = all.find((o) => o.principal) || [...all].sort((a, b) => (b.destaque ? 1 : 0) - (a.destaque ? 1 : 0) || b._off - a._off)[0];
   $('#spot').innerHTML = `<a class="spot" href="${esc(top.link)}" target="_blank" rel="sponsored noopener">
     <div class="pic">${top._img ? `<img src="${esc(top._img)}" alt="${esc(top.titulo)}">` : ''}${top._off ? `<div class="burst"><div>-${top._off}%<small>OFF</small></div></div>` : ''}</div>
-    <div class="info"><div class="lbl">⚡ Oferta em destaque · ${esc(top.categoria || '')}</div><h3>${esc(top.titulo)}</h3>${top.descricao ? `<p>${esc(top.descricao)}</p>` : ''}
+    <div class="info"><div class="lbl">Oferta em destaque: ${esc(top.categoria || '')}</div><h3>${esc(top.titulo)}</h3>${top.descricao ? `<p>${esc(top.descricao)}</p>` : ''}
       <div class="pr">${top.precoAntigo ? `<s>${brl(top.precoAntigo)}</s>` : ''}<b>${brl(top.preco)}</b></div>
       ${top.precoAntigo > top.preco ? `<span class="save">Você economiza ${brl(top.precoAntigo - top.preco)}</span>` : ''}
       <span class="mlbtn">Ver oferta no Mercado Livre ${extIco}</span></div></a>`;
@@ -99,7 +97,7 @@ fetch('ofertas.json?t=' + Date.now()).then((r) => r.json()).then((d) => {
     list.sort(sort === 'low' ? (a, b) => a.preco - b.preco : sort === 'high' ? (a, b) => b.preco - a.preco : (a, b) => b._off - a._off);
     const total = list.length; list = list.slice(0, limite);
     $('#offers').innerHTML = list.map((o, i) => `<a class="offer" href="${esc(o.link)}" target="_blank" rel="sponsored noopener" style="animation-delay:${Math.min(i, 8) * 45}ms">
-      <div class="img">${o._img ? `<img src="${esc(o._img)}" alt="" loading="lazy">` : ''}${o.destaque ? '<span class="flag">DESTAQUE</span>' : ''}${o._off ? `<span class="off">-${o._off}%</span>` : ''}</div>
+      <div class="img">${o._img ? `<img src="${esc(o._img)}" alt="" loading="lazy">` : ''}${o.destaque ? '<span class="flag">Destaque</span>' : ''}${o._off ? `<span class="off">-${o._off}%</span>` : ''}</div>
       <div class="body"><div class="cat">${esc(o.categoria || '')}</div><h3>${esc(o.titulo)}</h3>${o.descricao ? `<p class="ds">${esc(o.descricao)}</p>` : ''}
         <div class="price">${o.precoAntigo ? `<s>${brl(o.precoAntigo)}</s>` : ''}<b>${brl(o.preco)}</b></div>
         ${o.precoAntigo > o.preco ? `<span class="save">Economize ${brl(o.precoAntigo - o.preco)}</span>` : ''}
