@@ -111,5 +111,44 @@
       "mlb": "MLB61702644",
       "entrouEm": "2026-12-21"
     }
+  },
+  {
+    "quando": "2026-12-22",
+    "oferta": {
+      "titulo": "Processador Amd Ryzen 7 5800x3d, 4.5ghz Turbo,cache 96mb Am4",
+      "link": "https://meli.la/2n2CvaE",
+      "preco": 2867.57,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_699392-MLA113258460830_072026-F.jpg",
+      "descricao": "O processador AMD Ryzen 7 5800X3D 10th Anniversary foi projetado para desktops que buscam desempenho sólido em jogos e tarefas intensivas.",
+      "categoria": "Processadores",
+      "mlb": "MLB75448717",
+      "entrouEm": "2026-12-21"
+    }
+  },
+  {
+    "quando": "2026-12-22",
+    "oferta": {
+      "titulo": "Teclado Gamer Redragon Mecânico Sindri Rainbow Preto Idioma Português Brasil",
+      "link": "https://meli.la/12jwqv3",
+      "preco": 220.78,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_702743-MLA99525725786_122025-F.jpg",
+      "descricao": "Teclado Mecanico Gamer Redragon Sindri, Rainbow, Switch Marrom, USB, Preto, K671 O Teclado Mecânico Gamer Redragon Sindri K671 combina a robustez dos switches mecânicos marrons…",
+      "categoria": "Periféricos",
+      "mlb": "MLB41198260",
+      "entrouEm": "2026-12-21"
+    }
+  },
+  {
+    "quando": "2026-12-22",
+    "oferta": {
+      "titulo": "Repetidor De Sinal Wifi Roteador Wifi 6 Antenas 1200mpbs Longo Alcance Potente FixMyCell",
+      "link": "https://meli.la/1THT5Ee",
+      "preco": 66,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_636394-MLA111787667697_052026-F.jpg",
+      "descricao": "REPETIDOR WIFI 6 ANTENAS ALTO ALCANCE Amplia o sinal Wi-Fi e leva conexão estável para todos os ambientes da casa ou escritório.",
+      "categoria": "Rede",
+      "mlb": "MLB69762762",
+      "entrouEm": "2026-12-21"
+    }
   }
 ]
