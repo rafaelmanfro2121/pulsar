@@ -2737,6 +2737,92 @@
       "categoria": "Gabinetes",
       "mlb": "MLB23189315",
       "entrouEm": "2026-12-21"
+    },
+    {
+      "titulo": "Placa De Vídeo Amd Radeon G-Rx580 8g",
+      "link": "https://meli.la/2JEuJB1",
+      "preco": 999,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_958706-MLA99505985346_112025-F.jpg",
+      "descricao": "Desempenho Gráfico Incrível para Jogos e Tarefas Intensas!",
+      "categoria": "Placas de vídeo",
+      "mlb": "MLB42341021",
+      "entrouEm": "2026-12-22"
+    },
+    {
+      "titulo": "Processador Amd Ryzen 5 5500 Am4 3.6ghz 6c 12t Cache 19mb",
+      "link": "https://meli.la/1K1WKhs",
+      "preco": 759.9,
+      "precoAntigo": 1100,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_963795-MLA117594396221_092026-F.jpg",
+      "descricao": "O AMD Ryzen 5 5500 é um processador com arquitetura Zen 3, equipado com 6 núcleos e 12 threads, projetado para alto desempenho em computadores gamer, estações de trabalho…",
+      "categoria": "Processadores",
+      "mlb": "MLB79297426",
+      "entrouEm": "2026-12-22"
+    },
+    {
+      "titulo": "Memória Ram 16gb 3200mhz Pro Gamer Para Pc Desktop",
+      "link": "https://meli.la/16QuVB7",
+      "preco": 700.2,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_879402-MLA120879412115_112026-F.jpg",
+      "descricao": "Memória RAM 16GB DDR4 3200MHz DarkPlayer para PC Desktop Especificações técnicas: Marca: DarkPlayer Modelo: Legacy DDR4 3200MHz Capacidade total: 16GB Módulo: 1x16GB Tipo: DDR4…",
+      "categoria": "Memória",
+      "mlb": "MLB79731450",
+      "entrouEm": "2026-12-22"
+    },
+    {
+      "titulo": "Roteador Wi-fi Tp-Link TL- Wr840 N Wireless 300Mbps",
+      "link": "https://meli.la/2otcCQU",
+      "preco": 96.29,
+      "precoAntigo": 129,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_834911-MLA113520035601_062026-F.jpg",
+      "descricao": "Roteador Wi-Fi TP-Link TL-WR840N Wireless N para redes domésticas ou pequenos escritórios.",
+      "categoria": "Rede",
+      "mlb": "MLB15314118",
+      "entrouEm": "2026-12-22"
+    },
+    {
+      "titulo": "Placa De Video GeForce RTX 5060 8Gb Asus Dual Oc Edition",
+      "link": "https://meli.la/32vUNT6",
+      "preco": 3944,
+      "precoAntigo": 5963,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_831157-MLA116077379846_092026-F.jpg",
+      "descricao": "- Marca : ASUS - Modelo : Dual GeForce RTX 5060 8GB GDDR7 OC Edition Advanced - P/N : DUAL-RTX5060-O8G-A - UPC : 199291627468 - EAN : 4711636627467 - Chipset : NVIDIA GeForce…",
+      "categoria": "Placas de vídeo",
+      "mlb": "MLB79221780",
+      "entrouEm": "2026-12-22"
+    },
+    {
+      "titulo": "Placa-mãe Am4 Msi B550m A Pro Msi",
+      "link": "https://meli.la/2CewXmu",
+      "preco": 554.8,
+      "precoAntigo": 873.64,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_752599-MLA100010456343_122025-F.jpg",
+      "descricao": "Descrição do Produto A placa-mãe MSI B550M-A PRO foi projetada para oferecer excelente equilíbrio entre desempenho e custo-benefício em PCs gamer e de uso geral compactos.",
+      "categoria": "Placas-mãe",
+      "mlb": "MLB22878162",
+      "entrouEm": "2026-12-22"
+    },
+    {
+      "titulo": "Teclado Redragon Gamer Fizz Rainbow Switch Brown Mecanico Cor de teclado Preto Idioma Português Brasil",
+      "link": "https://meli.la/1BXKrts",
+      "preco": 139,
+      "precoAntigo": 219.9,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_731011-MLA99850412233_112025-F.jpg",
+      "descricao": "Características: - Layout compacto 60% para gamers que procuram deixar o máximo de espaço possível sobre a mesa.",
+      "categoria": "Periféricos",
+      "mlb": "MLB22313189",
+      "entrouEm": "2026-12-22"
+    },
+    {
+      "titulo": "Monitor Gamer Philips Evnia 27'' Ips 144Hz 0.5ms Fhd27m2n3200nf Preto",
+      "link": "https://meli.la/2A2NtXz",
+      "preco": 632,
+      "precoAntigo": 899,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_997395-MLA114299889989_072026-F.jpg",
+      "descricao": "Monitor Gamer Philips Evnia 27\", Full HD, IPS, 144Hz, 0,5ms, HDR, G-Sync, 27M2N3200NF/57 O Monitor Gamer Philips Evnia 27M2N3200NF/57 foi desenvolvido para entregar imagens…",
+      "categoria": "Monitores",
+      "mlb": "MLB70526158",
+      "entrouEm": "2026-12-22"
     }
   ],
   "upgrades": {
