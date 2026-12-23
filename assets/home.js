@@ -91,6 +91,9 @@ if (!RM) {
 const ps = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { const it = $$('.passos li'); const n = it.indexOf(e.target); it.forEach((x, i) => x.classList.toggle('on', i <= n)); } }), { rootMargin: '-45% 0px -45% 0px' });
 $$('.passos li').forEach((li) => ps.observe(li));
 
+/* ===== partida de exemplo: cada barra conta a rodada ===== */
+$$('.fita button').forEach((b) => ['pointerenter', 'focus', 'click'].forEach((ev) => b.addEventListener(ev, () => { $$('.fita .sel').forEach((x) => x.classList.remove('sel')); b.classList.add('sel'); $('#pl-txt').textContent = b.dataset.t; })));
+
 /* ===== réplica do app ===== */
 (() => {
   $$('.mtab').forEach((t) => t.addEventListener('click', () => {
