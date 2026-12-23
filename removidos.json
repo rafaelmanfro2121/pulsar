@@ -164,5 +164,19 @@
       "mlb": "MLB70187877",
       "entrouEm": "2026-12-21"
     }
+  },
+  {
+    "quando": "2026-12-23",
+    "oferta": {
+      "titulo": "Processador Amd Ryzen 5 5500 Am4 3.6ghz 6c 12t Cache 19mb",
+      "link": "https://meli.la/1K1WKhs",
+      "preco": 597.9,
+      "precoAntigo": 999,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_963795-MLA117594396221_092026-F.jpg",
+      "descricao": "O AMD Ryzen 5 5500 é um processador com arquitetura Zen 3, equipado com 6 núcleos e 12 threads, projetado para alto desempenho em computadores gamer, estações de trabalho…",
+      "categoria": "Processadores",
+      "mlb": "MLB79297426",
+      "entrouEm": "2026-12-22"
+    }
   }
 ]
