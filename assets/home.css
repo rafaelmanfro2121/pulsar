@@ -17,7 +17,7 @@ nav.solid{background:rgba(7,8,10,.94);border-color:var(--line)}
 nav .wrap{display:flex;align-items:center;height:72px;gap:32px}
 .brand{display:flex;align-items:center;gap:10px;font:700 18px Unbounded,sans-serif;letter-spacing:-.02em}
 .brand i{width:30px;height:30px;border-radius:9px;background:var(--volt);display:grid;place-items:center}
-.brand i svg{width:18px;height:18px;color:#000}
+.brand i svg{width:23px;height:23px;color:#07080a}
 .navlinks{display:flex;gap:28px;margin-left:auto;color:var(--muted);font-size:15px;font-weight:500}
 .navlinks a{transition:color .2s}.navlinks a:hover{color:var(--text)}.navlinks .promo{color:#ffe600}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:50px;padding:0 24px;border-radius:14px;font-weight:700;font-size:16px;border:1px solid var(--line2);background:rgba(7,8,10,.6);cursor:pointer;transition:transform .2s var(--ease),background-color .2s,filter .2s;white-space:nowrap}
@@ -108,7 +108,7 @@ footer{margin-top:120px;border-top:1px solid var(--line);padding:40px 0 56px;col
 .mock{display:grid;grid-template-columns:220px 1fr;border-radius:24px;overflow:hidden;border:1px solid var(--line2);background:var(--s1);min-height:540px;}
 .mock-side{background:#08090c;border-right:1px solid var(--line);padding:16px 12px}
 .mock-side .b{display:flex;align-items:center;gap:9px;font:700 15px Unbounded,sans-serif;padding:4px 8px 16px}
-.mock-side .b i{width:24px;height:24px;border-radius:7px;background:var(--volt)}
+.mock-side .b i{width:24px;height:24px;border-radius:7px;background:var(--volt);color:#07080a;display:grid;place-items:center}
 .mtab{display:flex;align-items:center;gap:10px;width:100%;padding:10px 12px;border-radius:11px;border:0;background:none;color:var(--muted);font-weight:600;font-size:14px;cursor:pointer;text-align:left;transition:background .2s,color .2s}
 .mtab svg{width:18px;height:18px;flex:none}
 .mtab:hover{color:var(--text);background:rgba(255,255,255,.04)}

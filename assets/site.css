@@ -24,7 +24,7 @@ nav.solid{background:rgba(7,8,10,.94);border-color:var(--line)}
 nav .wrap{display:flex;align-items:center;height:70px;gap:32px}
 .brand{display:flex;align-items:center;gap:10px;font:700 18px Unbounded,sans-serif}
 .brand i{width:30px;height:30px;border-radius:9px;background:var(--volt);display:grid;place-items:center;box-shadow:0 0 24px rgba(200,255,46,.45)}
-.brand i svg{width:18px;height:18px;color:#000}
+.brand i svg{width:23px;height:23px;color:#07080a}
 .navlinks{display:flex;gap:26px;margin-left:auto;font-weight:500;color:var(--muted);font-size:15px}
 .navlinks a:hover{color:var(--text)}
 .btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;height:50px;padding:0 24px;border-radius:14px;font-weight:700;font-size:16px;border:1px solid var(--line2);background:rgba(255,255,255,.03);cursor:pointer;transition:transform .2s var(--ease),background .2s,box-shadow .2s;white-space:nowrap}
