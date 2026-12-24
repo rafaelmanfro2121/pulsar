@@ -178,5 +178,31 @@
       "mlb": "MLB79297426",
       "entrouEm": "2026-12-22"
     }
+  },
+  {
+    "quando": "2026-12-24",
+    "oferta": {
+      "titulo": "Cadeira Gamer Lancer Preta Healer",
+      "link": "https://meli.la/2B6dJ3Y",
+      "preco": 359.99,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_986648-MLA105118436464_012026-F.jpg",
+      "descricao": "A Cadeira Gamer Lancer da Healer foi criada para quem busca bem estar e desempenho, seja durante as partidas ou nas horas de trabalho e estudo.",
+      "categoria": "Cadeiras",
+      "mlb": "MLB18628781",
+      "entrouEm": "2026-12-21"
+    }
+  },
+  {
+    "quando": "2026-12-24",
+    "oferta": {
+      "titulo": "Processador Gamer Amd Ryzen 5 5600x 4.6ghz Am4 6/12 Cores",
+      "link": "https://meli.la/2H2EZqT",
+      "preco": 1199.39,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_649198-MLA97435491905_112025-F.jpg",
+      "descricao": "O AMD Ryzen 5 5600X é um processador de alto desempenho da arquitetura Zen 3, ideal para quem busca potência, eficiência e excelente custo-benefício.",
+      "categoria": "Processadores",
+      "mlb": "MLB46582763",
+      "entrouEm": "2026-12-21"
+    }
   }
 ]
