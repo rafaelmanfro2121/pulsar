@@ -1,0 +1,88 @@
+/* Loja de promoções: o mesmo arquivo no app (renderer/loja.css) e no site (assets/loja.css). */
+.lj { --c: var(--accent, #c8ff2e); --tinta: var(--on-accent, #0a0a0a); --p: #111319; --p2: #1a1d24; --li: rgba(255,255,255,.1); --su: #a7aab6; container-type: inline-size; scroll-margin-top: 90px; }
+:where(.lj) button, :where(.lj) input, :where(.lj) select { font: inherit; color: inherit; }
+:where(.lj) button { cursor: pointer; }
+.lj svg { width: 18px; height: 18px; flex: none; }
+.lj :focus-visible { outline: 2px solid var(--c); outline-offset: 2px; }
+.lj h2 { margin: 0; font-family: Unbounded, sans-serif; font-weight: 700; font-size: clamp(20px, 2.6cqw, 30px); line-height: 1.15; letter-spacing: -.03em; text-wrap: balance; }
+.lj header p { margin: 6px 0 0; color: var(--su); font-size: 15px; }
+
+.lj-topo { display: flex; gap: 12px; margin-bottom: 18px; }
+.lj-busca { flex: 1; display: flex; align-items: center; gap: 10px; height: 48px; padding: 0 16px; border-radius: 14px; background: var(--p); border: 1px solid var(--li); color: var(--su); }
+.lj-busca:focus-within { border-color: var(--c); }
+.lj-busca input { flex: 1; min-width: 0; height: 100%; background: none; border: 0; outline: 0; color: #f4f5f7; font-size: 16px; }
+.lj-busca input::placeholder { color: #8b8e9b; }
+.lj-ord { display: flex; align-items: center; gap: 10px; color: var(--su); font-size: 14px; }
+.lj-ord select { height: 48px; padding: 0 12px; border-radius: 14px; background: var(--p); border: 1px solid var(--li); color: #f4f5f7; font-size: 15px; }
+
+/* categorias: foto do produto recortada na diagonal sobre o cartão */
+.lj-cats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.lj-cat { display: flex; flex-direction: column; padding: 0; text-align: left; border: 0; border-radius: 18px; overflow: hidden; background: var(--p2); color: #f4f5f7; transition: background-color .2s, color .2s, transform .2s cubic-bezier(.2,.8,.2,1); }
+.lj-cat.larga { grid-column: span 2; flex-direction: row-reverse; background: var(--c); color: var(--tinta); }
+.lj-corte { display: grid; place-items: center; width: 100%; height: 150px; padding: 12px 14px 26px; background: #fff; clip-path: polygon(0 0, 100% 0, 100% 84%, 0 100%); }
+.larga .lj-corte { width: 50%; height: auto; min-height: 214px; padding: 14px 14px 14px 42px; clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 18% 50%); }
+.larga .lj-corte img { max-height: 190px; }
+.lj-corte img { width: 100%; height: 100%; min-height: 0; object-fit: contain; transition: transform .3s cubic-bezier(.2,.8,.2,1); }
+.lj-nome { display: flex; flex-direction: column; gap: 4px; padding: 8px 16px 16px; min-width: 0; flex: 1; }
+.larga .lj-nome { justify-content: center; padding: 20px 8px 20px 24px; }
+.lj-nome b { font-family: Unbounded, sans-serif; font-weight: 700; font-size: 16px; line-height: 1.2; letter-spacing: -.02em; }
+.larga .lj-nome b { font-size: clamp(20px, 2.5cqw, 28px); }
+.lj-nome i { font-style: normal; font-size: 14px; font-weight: 600; opacity: .78; }
+.lj-cat:hover { background: var(--c); color: var(--tinta); }
+.lj-cat:hover .lj-corte img { transform: scale(1.06); }
+.lj-cat:active { transform: scale(.985); }
+
+.lj-sec { margin-top: 56px; padding: 0; content-visibility: auto; contain-intrinsic-size: auto 460px; }
+.lj-sec > header { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 18px; }
+.lj-sec > header > div { min-width: 0; flex: 1; }
+.lj-bt { display: inline-flex; flex: none; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 12px; border: 1px solid var(--li); background: var(--p2); font-weight: 600; font-size: 15px; white-space: nowrap; transition: border-color .2s; }
+.lj-bt:hover { border-color: var(--c); }
+.lj-mais { display: flex; margin: 24px auto 0; }
+
+/* produtos */
+.lj-grade { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.lj-item { display: flex; flex-direction: column; overflow: hidden; border-radius: 18px; background: var(--p); border: 1px solid var(--li); color: #f4f5f7; text-decoration: none; cursor: pointer; transition: border-color .2s, transform .2s cubic-bezier(.2,.8,.2,1); }
+.lj-item:hover { border-color: var(--c); transform: translateY(-3px); }
+.lj-foto { position: relative; display: grid; place-items: center; height: 200px; padding: 16px; background: #fff; }
+.lj-foto img { width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+.lj-off { position: absolute; left: 10px; top: 10px; padding: 4px 9px; border-radius: 9px; background: #0a0a0a; color: #fff; font-weight: 700; font-size: 14px; font-variant-numeric: tabular-nums; }
+.lj-txt { display: flex; flex-direction: column; gap: 10px; flex: 1; padding: 14px 16px 16px; }
+.lj-tit { font-weight: 600; font-size: 15px; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.lj-preco { display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 8px; margin-top: auto; font-variant-numeric: tabular-nums; }
+.lj-preco b { font-size: 21px; font-weight: 700; letter-spacing: -.02em; }
+.lj-preco s { color: #8b8e9b; font-size: 14px; }
+.lj-ir { display: grid; place-items: center; min-height: 42px; border-radius: 11px; background: var(--p2); font-weight: 600; font-size: 14px; transition: background-color .2s, color .2s; }
+.lj-ir span + span { display: none; }
+.lj-item:hover .lj-ir { background: var(--c); color: var(--tinta); }
+
+/* categoria aberta */
+.lj-volta { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0; border: 0; background: none; color: var(--su); font-weight: 600; font-size: 15px; }
+.lj-volta:hover { color: #f4f5f7; }
+.lj-cab { margin: 8px 0 22px; }
+.lj-cab h2 { font-size: clamp(26px, 4.4cqw, 46px); }
+.lj-filtros { display: grid; gap: 12px; padding: 18px; border-radius: 18px; background: var(--p); border: 1px solid var(--li); }
+.lj-f { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 12px; align-items: baseline; }
+.lj-f > span { color: var(--su); font-size: 14px; font-weight: 600; }
+.lj-f > div { display: flex; flex-wrap: wrap; gap: 8px; }
+.lj-chip { display: inline-flex; align-items: center; gap: 7px; min-height: 36px; padding: 0 13px; border-radius: 10px; border: 1px solid var(--li); background: none; font-weight: 600; font-size: 14px; white-space: nowrap; transition: border-color .15s, background-color .15s; }
+.lj-chip i { font-style: normal; font-weight: 500; opacity: .6; font-variant-numeric: tabular-nums; }
+.lj-chip:hover { border-color: var(--c); }
+.lj-chip[aria-pressed=true] { background: var(--c); border-color: var(--c); color: var(--tinta); }
+.lj-conta { display: flex; align-items: center; gap: 16px; min-height: 44px; margin: 14px 0 10px; font-size: 15px; }
+.lj-limpa { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0; border: 0; background: none; color: var(--su); font-weight: 600; }
+.lj-limpa:hover { color: #f4f5f7; }
+.lj-limpa svg { width: 15px; height: 15px; }
+.lj-vazio { padding: 48px 20px; text-align: center; border-radius: 18px; background: var(--p); border: 1px solid var(--li); }
+.lj-vazio p { margin: 0 0 16px; color: var(--su); font-size: 16px; }
+
+@container (max-width: 860px) { .lj-grade { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@container (max-width: 700px) {
+  .lj-cats, .lj-grade { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .lj-topo { flex-wrap: wrap; } .lj-busca { flex: 1 0 100%; } .lj-ord { width: 100%; } .lj-ord select { flex: 1; }
+  .lj-corte { height: 120px; } .larga .lj-corte { min-height: 170px; } .lj-nome { padding: 6px 12px 14px; } .lj-nome b { font-size: 14px; } .larga .lj-nome { padding-left: 18px; } .larga .lj-nome b { font-size: clamp(13px, 4.7cqw, 17px); }
+  .lj-ir span { display: none; } .lj-ir span + span { display: inline; }
+  .lj-sec { margin-top: 44px; } .lj-sec > header { gap: 10px; } .lj-sec > header h2 { font-size: 19px; } .lj-sec .lj-bt { padding: 0 13px; font-size: 14px; } .lj-sec .lj-bt svg { display: none; } .lj-foto { height: 150px; padding: 12px; } .lj-txt { padding: 12px; } .lj-tit { font-size: 14px; } .lj-preco b { font-size: 18px; }
+  .lj-filtros { padding: 14px 0 14px 14px; } .lj-f { grid-template-columns: minmax(0, 1fr); gap: 7px; }
+  .lj-f > div { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 2px 14px 2px 2px; } .lj-f > div::-webkit-scrollbar { display: none; } .lj-chip { min-height: 42px; }
+}
+@media (prefers-reduced-motion: reduce) { .lj * { transition: none !important; } }
