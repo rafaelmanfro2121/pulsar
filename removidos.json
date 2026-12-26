@@ -204,5 +204,31 @@
       "mlb": "MLB46582763",
       "entrouEm": "2026-12-21"
     }
+  },
+  {
+    "quando": "2026-12-26",
+    "oferta": {
+      "titulo": "Cadeira Gamer azul com almofada reclinável de apoio para os pés",
+      "link": "https://meli.la/1J3GYcP",
+      "preco": 499.99,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_848582-MLA94375072916_102025-F.jpg",
+      "descricao": "Especificações Técnicas: Categoria: Gamer Encosto reclinável: Sim Graus de inclinação: 135 graus Ajuste de altura: Sim (42 cm a 72 cm no assento) Densidade da espuma: 60 kg/m³…",
+      "categoria": "Cadeiras",
+      "mlb": "MLB59794247",
+      "entrouEm": "2026-12-21"
+    }
+  },
+  {
+    "quando": "2026-12-26",
+    "oferta": {
+      "titulo": "Memoria Ram color verde 8gb 1 ddr4 3200mhz crucial ct8g4sfra32a",
+      "link": "https://meli.la/1i7PkaG",
+      "preco": 399.99,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_759966-MLA99451388346_112025-F.jpg",
+      "descricao": "A Memória Notebook Crucial 8GB DDR4 3200MHz - CT8G4SFRA32A é a escolha ideal para quem busca desempenho e confiabilidade em notebooks.",
+      "categoria": "Memória",
+      "mlb": "MLB17451543",
+      "entrouEm": "2026-12-21"
+    }
   }
 ]
