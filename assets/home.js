@@ -104,8 +104,8 @@ $$('.fita button').forEach((b) => ['pointerenter', 'focus', 'click'].forEach((ev
     ['Mouse sem aceleração', 'Mira 1:1 com o movimento da mão', 'input lag', 9],
     ['Prioridade para jogos', 'Mais CPU e GPU para o jogo', 'fps', 10],
     ['Desligar gravação em segundo plano', 'A Game Bar para de gravar o tempo todo', 'fps', 8],
-    ['Fila de entrada menor', 'Cliques chegam antes ao jogo', 'input lag', 8],
-    ['Timer de alta precisão', 'Frame pacing mais constante', '1% low', 9],
+    ['Menos quadros na fila (NVIDIA)', 'A tela mostra o seu comando mais cedo', 'input lag', 8],
+    ['Placa NVIDIA sem economizar', 'O clock não cai no meio da partida', 'menos travadas', 9],
     ['Sem propaganda no Windows', 'Iniciar e tela de bloqueio limpos', 'leveza', 6],
   ];
   let score = 40; const ring = $('#ring');
