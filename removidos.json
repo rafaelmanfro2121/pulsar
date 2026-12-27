@@ -257,5 +257,33 @@
       "mlb": "MLB19763672",
       "entrouEm": "2026-12-21"
     }
+  },
+  {
+    "quando": "2026-12-27",
+    "oferta": {
+      "titulo": "Mouse Gamer X11 Attack Shark Tri Mode 22000dpi Paw3311 Dock Cor Preto",
+      "link": "https://meli.la/1MAsHRA",
+      "preco": 184.21,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_707423-MLA116473712642_092026-F.jpg",
+      "descricao": "Mouse Gamer Attack Shark X11 - Desempenho Imbatível para Jogos O Ultimate para Gamers: Eleve seu jogo ao próximo nível com o Attack Shark X11, um mouse projetado para oferecer…",
+      "categoria": "Periféricos",
+      "mlb": "MLB39936557",
+      "entrouEm": "2026-12-21",
+      "precoAntigo": 230
+    }
+  },
+  {
+    "quando": "2026-12-27",
+    "oferta": {
+      "titulo": "Teclado Mecânico Gamer TKL 87 Teclas RGB com Knob, Tri-Mode Bluetooth/2.4G/USB-C, Recarregável Anti-Ghosting para PC, Notebook, Computador, Mac, Home e Office",
+      "link": "https://meli.la/2fFvsZt",
+      "preco": 222.3,
+      "precoAntigo": 482.48,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_949869-MLA115370715698_082026-F.jpg",
+      "descricao": "Teclado Mecânico Gamer Basike Ba-KEY312 – RGB, Tri-Mode e Layout Compacto ========Teclado Wireless======== Marca: Basike Modelo: Ba-KEY312-black Tipo: Teclado mecânico gamer…",
+      "categoria": "Periféricos",
+      "mlb": "MLB63190657",
+      "entrouEm": "2026-12-21"
+    }
   }
 ]
