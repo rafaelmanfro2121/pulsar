@@ -312,5 +312,75 @@
       "mlb": "MLB80717375",
       "entrouEm": "2026-12-27"
     }
+  },
+  {
+    "quando": "2026-12-28",
+    "oferta": {
+      "titulo": "Mouse Sem Fio Logitech M170 2.4ghz Ambidestro Com Nano Receptor Usb Conexão Sem Fio Tecnologia Wireless De 1000dpi",
+      "link": "https://meli.la/154fi1Q",
+      "preco": 51.35,
+      "precoAntigo": 69.9,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_956180-MLA99964568593_112025-F.jpg",
+      "descricao": "Mouse sem fio Logitech M170 Escolha uma conexão sem fio confiável com o mouse sem fio Logitech M170.",
+      "categoria": "Periféricos",
+      "mlb": "MLB15144095",
+      "entrouEm": "2026-12-21"
+    }
+  },
+  {
+    "quando": "2026-12-28",
+    "oferta": {
+      "titulo": "Cadeira Gamer DRX Premium Ergonômica Reclinável com Apoio de Pés e Rodas",
+      "link": "https://meli.la/1b3hLE6",
+      "preco": 514.99,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_796224-MLA112012971386_062026-F.jpg",
+      "descricao": "Cadeira Gamer DRX Ergonômica – Conforto e Estilo A Cadeira Gamer DRX foi desenvolvida para quem busca conforto, design moderno e durabilidade.",
+      "categoria": "Cadeiras",
+      "mlb": "MLB61694509",
+      "entrouEm": "2026-12-21",
+      "precoAntigo": 925
+    }
+  },
+  {
+    "quando": "2026-12-28",
+    "oferta": {
+      "titulo": "Cadeira Gamer Rise Mode Z11 Preta, Angulo Ajustável 100kg Preto Tecido RM-CG-Z11-BK Rise Mode",
+      "link": "https://meli.la/1ucAuAr",
+      "preco": 727.98,
+      "precoAntigo": 851.31,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_993140-MLA119347024993_102026-F.jpg",
+      "descricao": "A Cadeira Gamer Rise Mode Z11 foi pensada para quem passa longos períodos diante da mesa e busca apoio com visual discreto.",
+      "categoria": "Cadeiras",
+      "mlb": "MLB80549704",
+      "entrouEm": "2026-12-21"
+    }
+  },
+  {
+    "quando": "2026-12-28",
+    "oferta": {
+      "titulo": "Cadeira Gamer X-ray Com Led Reclinável Ergonômica Cor Preta Material Do Estofamento Couro Sintético",
+      "link": "https://meli.la/2M9FYsk",
+      "preco": 587.88,
+      "precoAntigo": 1315,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_929964-MLA109633387762_042026-F.jpg",
+      "descricao": "Apresentamos a Cadeira Gamer X-ray Com Led Reclinável Ergonômica, um item essencial para gamers e streamers que buscam conforto e estilo durante longas sessões de jogo.",
+      "categoria": "Cadeiras",
+      "mlb": "MLB54251679",
+      "entrouEm": "2026-12-21"
+    }
+  },
+  {
+    "quando": "2026-12-28",
+    "oferta": {
+      "titulo": "Cadeira De Escritório Drxdrx Premium Drx Gamer Ergonômica",
+      "link": "https://meli.la/2wqaRxE",
+      "preco": 480.42,
+      "precoAntigo": 925,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_934942-MLA113141749933_062026-F.jpg",
+      "descricao": "Cadeira Gamer DRX Ergonômica – Conforto e Estilo A Cadeira Gamer DRX foi desenvolvida com design moderno e foco em durabilidade.",
+      "categoria": "Cadeiras",
+      "mlb": "MLB61738150",
+      "entrouEm": "2026-12-27"
+    }
   }
 ]
