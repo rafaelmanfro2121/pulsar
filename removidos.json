@@ -285,5 +285,32 @@
       "mlb": "MLB63190657",
       "entrouEm": "2026-12-21"
     }
+  },
+  {
+    "quando": "2026-12-28",
+    "oferta": {
+      "titulo": "Cabo HDMI 5m Reforçado Dupla Blindagem Alta Durabilidade Versão 2.0 4K Ultra HD HDR ARC CEC Ethernet Conector Banhado a Ouro 5 metros",
+      "link": "https://meli.la/2KUgwNX",
+      "preco": 39.99,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_802420-MLA107638551758_032026-F.jpg",
+      "descricao": "O cabo HDMI AVANI foi desenvolvido para oferecer transmissão de áudio e vídeo com alta qualidade, garantindo imagem nítida e som limpo para TVs, monitores, videogames e home…",
+      "categoria": "Cabos",
+      "mlb": "MLB41204777",
+      "entrouEm": "2026-12-21"
+    }
+  },
+  {
+    "quando": "2026-12-28",
+    "oferta": {
+      "titulo": "Teclado Mecânico Gamer Tavaro M61 60% 61 Teclas Switch Brown Hot Swap RGB Personalizável por Tecla USB-C Preto com Caracteres em Português",
+      "link": "https://meli.la/1odCa9P",
+      "preco": 149.4,
+      "precoAntigo": 249,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_699490-MLA118193939000_102026-F.jpg",
+      "descricao": "TAVARO M61 – TECLADO MECÂNICO GAMER 60% SWITCH BROWN 61 TECLAS, MAIS ESPAÇO PARA JOGAR Quem joga FPS sabe como faz diferença ter espaço para movimentar o mouse.",
+      "categoria": "Periféricos",
+      "mlb": "MLB80717375",
+      "entrouEm": "2026-12-27"
+    }
   }
 ]
