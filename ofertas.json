@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-28",
+  "atualizado": "2026-12-29",
   "ofertas": [
     {
       "titulo": "Cabo DisplayPort 1.4 8K/4K HDR 3 m Reforçado, 240Hz, G-Sync e FreeSync - Yuso",
@@ -70,7 +70,7 @@
     {
       "titulo": "Notebook Dell Inspiron 15,6\" i5 16GB 1TB SSD Tela Antirreflexo",
       "categoria": "Notebooks",
-      "preco": 8034.42,
+      "preco": 6599.9,
       "descricao": "i5, 16 GB e 1 TB de SSD: leve e pronto para estudo, trabalho e entretenimento.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_687703-MLA114543461032_082026-F.webp",
       "link": "https://meli.la/1GM1cUG",
@@ -106,10 +106,11 @@
     {
       "titulo": "Processador AMD Ryzen 7 9800X3D 104MB 4.7GHz - 5.2GHz AM5",
       "categoria": "Processadores",
-      "preco": 2867.7,
+      "preco": 2969.37,
       "descricao": "O processador mais rápido para jogos, com 3D V-Cache de 2ª geração.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_731713-MLA99495051775_112025-F.webp",
-      "link": "https://meli.la/26QAHjW"
+      "link": "https://meli.la/26QAHjW",
+      "precoAntigo": 3399
     },
     {
       "titulo": "Placa-mãe ASUS B650M-AYW Wi-Fi AMD AM5 DDR5 mATX",
@@ -202,7 +203,7 @@
     {
       "titulo": "Memória RAM Kingston 8GB Ddr3 Pc3 12800 KVR16N11/8 PC",
       "link": "https://meli.la/2uWxPmS",
-      "preco": 126,
+      "preco": 125,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_847477-MLA119550621759_102026-F.jpg",
       "descricao": "A Kingston é sinônimo de trajetória e excelência no mercado tecnológico, principalmente no que diz respeito às memórias ram.",
       "categoria": "Memória",
@@ -212,7 +213,7 @@
     {
       "titulo": "SSD Kingston NV3 1TB M.2 2280 PCIe 4.0 NVMe 6000 MB/s",
       "link": "https://meli.la/2WSACDE",
-      "preco": 1100.78,
+      "preco": 1139.66,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_930129-MLU78451929490_082024-F.jpg",
       "descricao": "SSD Kingston NV3 1TB M.2 2280 PCIe NVMe 4.0 - Leitura 6000MB/s, Gravação 4000MB/s - SNV3S-1000G Leve o desempenho do seu PC ou notebook a outro nível com o SSD Kingston NV3 1TB!",
       "categoria": "Armazenamento",
@@ -308,8 +309,8 @@
     {
       "titulo": "Processador AMD Ryzen 5 5500 3.6GHz 4.2GHz Max Turbo Cache 16MB AM4",
       "link": "https://meli.la/1J96BGy",
-      "preco": 602.68,
-      "precoAntigo": 1220,
+      "preco": 593.87,
+      "precoAntigo": 1499,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_956174-MLA122186941244_122026-F.jpg",
       "descricao": "Processador Ryzen 5 5500 AMD 3.6GHz (4.2GHz Max Turbo) Wraith Stealth AM4 Cache 16MB O Processador Ryzen 5 5500 possui núcleos mais rápidos para jogadores de PC, sendo um jeito…",
       "categoria": "Processadores",
@@ -341,13 +342,13 @@
     {
       "titulo": "Gabinete Mini Tower Micro Atx PC Compacto Preto Slim Desktop",
       "link": "https://meli.la/1uMSXVN",
-      "preco": 72,
+      "preco": 73.65,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_631017-MLA118533178581_092026-F.jpg",
       "descricao": "Gabinete Office – Compacto, Funcional e Versátil O Gabinete Office GB1755 é a escolha ideal para montar ou atualizar computadores compactos para escritório, estudos,…",
       "categoria": "Gabinetes",
       "mlb": "MLB80115610",
       "entrouEm": "2026-12-21",
-      "precoAntigo": 78.99
+      "precoAntigo": 129.99
     },
     {
       "titulo": "Monitor LG FHD Gamer & Office com telaIPS 24”, 1ms (MBR), 144Hz nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Safe, HDMI, Black Stabilizer, Dynamic Action Sync, Preto -24U411B",
@@ -363,12 +364,13 @@
     {
       "titulo": "Mouse Gamer M711 Cobra Chroma Redragon Com fio Para Jogos 12.400 DPI Com Led RGB Preto",
       "link": "https://meli.la/2EzyuxU",
-      "preco": 78,
+      "preco": 72.12,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_898286-MLA95664298408_102025-F.jpg",
       "descricao": "Descrição: O Cobra Chroma tem um design marcante, trazendo a tecnologia Chroma RGB da Redragon para um estilo fantástico, aliado a um sensor de alta performance e uma pegada…",
       "categoria": "Periféricos",
       "mlb": "MLB45160657",
-      "entrouEm": "2026-12-21"
+      "entrouEm": "2026-12-21",
+      "precoAntigo": 143.43
     },
     {
       "titulo": "Cabo HDMI 2.1 8K 4K 1,5 metros 120fps PS5 Xbox Series X/S TV OLED 48Gbps Blindado Compatível com PS5 Xbox Series PC Gamer Notebook TV - YUSO",
@@ -395,7 +397,7 @@
     {
       "titulo": "Processador AMD Ryzen 7 5700X 3.4GHz (4.6GHz Max Turbo) AM4",
       "link": "https://meli.la/2JyapwR",
-      "preco": 1519.9,
+      "preco": 1599.78,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_871623-MLA92019646747_092025-F.jpg",
       "descricao": "Processador Ryzen 7 5700X AMD 4.6GHz AM4 8 Cores 16 Threads Cache 36MB S/ Cooler S/ Vídeo - 100-100000926WOF O processador Ryzen 7 5700X da AMD conta com 8 núcleos e 16…",
       "categoria": "Processadores",
@@ -405,12 +407,13 @@
     {
       "titulo": "Placa De Vídeo MSI RTX 3050 LP OC NVIDIA Geforce 6GB GDDR6",
       "link": "https://meli.la/1KSqBb9",
-      "preco": 1999.9,
+      "preco": 1581,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_935641-MLA99453190476_112025-F.jpg",
       "descricao": "Esse componente eletrônico processa as informações que chegam ao dispositivo e as transforma em imagens ou vídeos para serem exibidos visualmente.",
       "categoria": "Placas de vídeo",
       "mlb": "MLB35152824",
-      "entrouEm": "2026-12-21"
+      "entrouEm": "2026-12-21",
+      "precoAntigo": 1859
     },
     {
       "titulo": "Placa mãe Gigabyte Ultra Durable A520M K V2",
@@ -490,7 +493,7 @@
     {
       "titulo": "Cadeira de Escritório Gamer Alpha Racer Ergonômica Couro Sintético Reclinável Altura Ajustável com Apoio para Pés Preta Vincere Brasil",
       "link": "https://meli.la/2MrEbjY",
-      "preco": 837.7,
+      "preco": 838.8,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_616056-MLA111238600781_052026-F.jpg",
       "descricao": "A Cadeira Gamer Rija Alpha Ergonômica é a escolha perfeita para quem busca conforto e estilo durante longas horas de jogo ou trabalho.",
       "categoria": "Cadeiras",
@@ -500,7 +503,7 @@
     {
       "titulo": "Processador Amd Ryzen 7 5700x Oem Sem Cooler",
       "link": "https://meli.la/2Beoc6F",
-      "preco": 1179.9,
+      "preco": 1279.16,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_860376-MLA114197427868_082026-F.jpg",
       "descricao": "Processador AMD Ryzen 7 5700X OEM (Sem Cooler) Produto OEM 100% original e testado.",
       "categoria": "Processadores",
@@ -510,7 +513,7 @@
     {
       "titulo": "Placa de Vídeo Nvidia GeForce GT 210 Revenger 1GB DDR3 HDMI VGA",
       "link": "https://meli.la/17aueER",
-      "preco": 137.86,
+      "preco": 142.99,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_790454-MLA99992630425_112025-F.jpg",
       "descricao": "A Placa de Vídeo Nvidia Revenger GT 210 1GB 64bit DDR3 é a escolha ideal para quem busca um desempenho gráfico confiável em tarefas do dia a dia.",
       "categoria": "Placas de vídeo",
@@ -561,8 +564,8 @@
     {
       "titulo": "Monitor gamer Aoc Série B30 21.5'' Full Hd Gaming 120hz 1ms 22b30hm23 cor preto",
       "link": "https://meli.la/1wTyzk2",
-      "preco": 399.03,
-      "precoAntigo": 599,
+      "preco": 416.02,
+      "precoAntigo": 569.9,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_789104-MLA109558252012_042026-F.jpg",
       "descricao": "Monitor Gamer AOC 21.5\" Full HD Gaming 120Hz 1ms 22B30HM23 120Hz Eleve sua experiência de jogo a outro nível com 120Hz.",
       "categoria": "Monitores",
@@ -625,7 +628,7 @@
     {
       "titulo": "Placa De Video Clanm Amd Radeon Rx 580 8gb Gddr5 256 Bits",
       "link": "https://meli.la/2ekwNm7",
-      "preco": 1130.7,
+      "preco": 1219.91,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_685315-MLA102630040702_122025-F.jpg",
       "descricao": "A Placa de Vídeo Clanm AMD Radeon RX 580 8GB GDDR5 256 Bits é a escolha ideal para gamers e criadores de conteúdo que buscam desempenho e qualidade gráfica excepcionais.",
       "categoria": "Placas de vídeo",
@@ -635,13 +638,12 @@
     {
       "titulo": "Processador Para Desktop Intel® Core I7-3770 3.40 Ghz",
       "link": "https://meli.la/1q1S278",
-      "preco": 316.91,
+      "preco": 279.29,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_783956-MLA109943940018_042026-F.jpg",
       "descricao": "O processador Intel® Core™ i7 é uma unidade de processamento central projetada para computadores de mesa, baseada na microarquitetura que utiliza o soquete FCLGA1155.",
       "categoria": "Processadores",
       "mlb": "MLB68585468",
-      "entrouEm": "2026-12-21",
-      "precoAntigo": 389.99
+      "entrouEm": "2026-12-21"
     },
     {
       "titulo": "Placa Mãe Revenger Intel 4 Geração Ddr3 M.2 G-h81/m LGA 1150 Preto",
@@ -668,7 +670,7 @@
     {
       "titulo": "Memória Ram DDR4 16gb 3200mhz (1x16gb) Kingston Fury Beast Cor Preta",
       "link": "https://meli.la/2npnM5X",
-      "preco": 1000.08,
+      "preco": 1050.93,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_980958-MLA99558099424_122025-F.jpg",
       "descricao": "A memória Kingston FURY Beast DDR4 proporciona um poderoso aumento de performance para jogos, edição de vídeo e renderização.",
       "categoria": "Memória",
@@ -688,7 +690,7 @@
     {
       "titulo": "Fonte XPG Core Reactor II VE, 850W, 80 Plus Gold, ATX 3.1 PCIe 5.1, Full Modular, PFC Ativo",
       "link": "https://meli.la/2krqt5P",
-      "preco": 699.59,
+      "preco": 779.33,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_884598-MLA108671218237_032026-F.jpg",
       "descricao": "- Marca: Adata Xpg - Modelo: Xpg Core Reactor II VE 850 GOLD - P/N: COREREACTORIIVE850G-BKCAR - EAN: 4711085946256 - UPC: 842243032468 - Classificação 80 PLUS: GOLD - Versão…",
       "categoria": "Fontes",
@@ -742,7 +744,7 @@
     {
       "titulo": "Mouse Ótico para Jogos Logitech G203 LIGHTSYNC Preto",
       "link": "https://meli.la/247PsmD",
-      "preco": 107.46,
+      "preco": 108.27,
       "precoAntigo": 189.9,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_957206-MLA99870256007_112025-F.jpg",
       "descricao": "O mouse G203 LIGHTSYNC possui sensor com sensibilidade ajustável de até 8.000 DPI e iluminação RGB LIGHTSYNC personalizável com aproximadamente 16,8 milhões de cores.",
@@ -786,12 +788,13 @@
     {
       "titulo": "Fone de Ouvido Gamer com Fio - Quantum 100M2 - Driver de 40mm, Microfone Boom Removível, Compatível com PC e Consoles, JBL QuantumSOUND Signature - Preto",
       "link": "https://meli.la/2nWmDj6",
-      "preco": 134,
+      "preco": 161.03,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_913023-MLA110131689717_042026-F.jpg",
       "descricao": "O headset JBL Quantum 100M2 é a escolha perfeita para gamers que buscam imersão total e conforto durante longas sessões de jogo!",
       "categoria": "Áudio",
       "mlb": "MLB47044981",
-      "entrouEm": "2026-12-21"
+      "entrouEm": "2026-12-21",
+      "precoAntigo": 229
     },
     {
       "titulo": "Mouse Pad Gamer Grande Profissional 90x40 Alta Qualidade Estampa Topografia Titorion",
@@ -849,12 +852,13 @@
     {
       "titulo": "Cadeira Gamer Wells Preta Healer",
       "link": "https://meli.la/2PvxS5C",
-      "preco": 398.99,
+      "preco": 519.9,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_859282-MLA105409191484_012026-F.jpg",
       "descricao": "A Cadeira Gamer Wells da Healer foi desenvolvida para quem busca conforto durante longas horas, seja no trabalho, nos estudos ou nas partidas mais longas.",
       "categoria": "Cadeiras",
       "mlb": "MLB36731815",
-      "entrouEm": "2026-12-21"
+      "entrouEm": "2026-12-21",
+      "precoAntigo": 888.07
     },
     {
       "titulo": "Notebook Gamer Acer Nitro V15 ANV15-52-57MC Intel Core i5-13420H 13ª Geração, 8GB DDR5 Expansível até 32GB, 512GB SSD NVMe, NVIDIA GeForce RTX 4050 6GB, Tela 15,6” Full HD IPS 165Hz, Wi-Fi 6, Linux",
@@ -881,7 +885,7 @@
     {
       "titulo": "Placa-mãe Msi A520m-a Pro Am4 Matx Ddr4 Hdmi Dvi M.2",
       "link": "https://meli.la/2yWxxRo",
-      "preco": 449.42,
+      "preco": 434.97,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_644232-MLA99455670876_112025-F.jpg",
       "descricao": "Placa-Mãe MSI A520M-A PRO, AMD AM4, MATX, DDR4 A Placa-Mãe MSI A520M-A da série PRO ajuda os usuários a trabalhar de forma mais inteligente, oferecendo uma experiência única em…",
       "categoria": "Placas-mãe",
@@ -945,7 +949,7 @@
     {
       "titulo": "Cabo DisplayPort 1.4 Yuso de 2m para Monitor Gamer 8K 60Hz com FreeSync e G-Sync",
       "link": "https://meli.la/283oTzC",
-      "preco": 29.99,
+      "preco": 28.79,
       "precoAntigo": 69.99,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_836478-MLA112424549548_062026-F.jpg",
       "descricao": "CABO DISPLAYPORT 1.4 PARA ALTA RESOLUÇÃO E ALTA TAXA DE ATUALIZAÇÃO O Cabo DisplayPort 1.4 Yuso foi desenvolvido para realizar a conexão digital entre equipamentos equipados…",
@@ -998,7 +1002,7 @@
     {
       "titulo": "Memória RAM para Notebook Kingston Fury Impact KF426S15IB 8R DDR4 SODIMM 8GB 2666MHz",
       "link": "https://meli.la/2hkhecx",
-      "preco": 291.89,
+      "preco": 429.99,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_893919-MLA99373391560_112025-F.jpg",
       "descricao": "Torne seu notebook totalmente equipado com Kingston FURY ™ Impact DDR4 SODIMM e minimize o atraso do sistema.",
       "categoria": "Memória",
@@ -1029,7 +1033,7 @@
     {
       "titulo": "Monitor Gamer AOC AGON G50 24\" 144Hz 0,5ms IPS HDR10 G-SYNC 24G50F Preto",
       "link": "https://meli.la/2w79hVS",
-      "preco": 708.24,
+      "preco": 697.74,
       "precoAntigo": 749,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_748152-MLA96322082514_102025-F.jpg",
       "descricao": "Experimente a imersão total com o Monitor Gamer AOC AGON G50 de 24\", projetado para elevar sua experiência de jogo a um novo patamar.",
@@ -1115,7 +1119,7 @@
     {
       "titulo": "Memória Ram Kingston Fury Beast 8gb 3200mhz Ddr4 Cl16 Preto",
       "link": "https://meli.la/2E3bjq1",
-      "preco": 599.9,
+      "preco": 526.9,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_929013-MLA117045808355_092026-F.jpg",
       "descricao": "Aumente o desempenho do seu computador com a Memória Kingston de 8GB DDR4 3200MHz.",
       "categoria": "Memória",
@@ -1188,7 +1192,7 @@
     {
       "titulo": "Cadeira Gamer Husky Tempest 700 Reclinável Preta e Vermelha em Couro Sintético",
       "link": "https://meli.la/16Qde4i",
-      "preco": 777.77,
+      "preco": 833.32,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_634564-MLA117066110536_102026-F.jpg",
       "descricao": "Cadeira Gamer Husky Tempest: Conforto e Performance para o Seu Setup A Husky Tempest é ideal para longas horas de jogo ou trabalho.",
       "categoria": "Cadeiras",
@@ -1208,8 +1212,7 @@
     {
       "titulo": "Processador Intel Core i7-4790 3.6GHz 8MB LGA1150 Gamer 4ª Geração",
       "link": "https://meli.la/2qfjBwx",
-      "preco": 408.45,
-      "precoAntigo": 449,
+      "preco": 410.65,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_932645-MLA99506232020_112025-F.jpg",
       "descricao": "O processador Intel Core i7-4790 tray é uma opção potente e eficiente para desktops de alto desempenho.",
       "categoria": "Processadores",
@@ -1230,7 +1233,7 @@
     {
       "titulo": "Memória RAM Notebook DDr4 verde 8GB 1x8GB Smart SMS4WEC8C1K0446FCG",
       "link": "https://meli.la/1wncG1D",
-      "preco": 356.83,
+      "preco": 323.6,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_680411-MLA116179631406_092026-F.jpg",
       "descricao": "CARACTERÍSTICAS: Memória Ram DDR4 - Marca: SMART - Modelo: Sms4wec8c1k0446fcg - Tipo: SODIMM (laptop) - Velocidade: 3200 mhz - Dual Rank (1xR8) Capacidade de 8 GB distribuída…",
       "categoria": "Memória",
@@ -1251,13 +1254,12 @@
     {
       "titulo": "Gabinete Gamer Clanm Aquario Vidro Frontal E Lateral Mini Tower 290x190x375mm Cor Preto",
       "link": "https://meli.la/1gQ7ARD",
-      "preco": 159.89,
+      "preco": 178.6,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_855772-MLA99449465852_112025-F.jpg",
       "descricao": "Clanm Gabinete Gamer Megalon — Design moderno e estrutura eficiente O Clanm Gabinete Gamer Megalon é a escolha ideal para gamers que buscam um equilíbrio entre design moderno e…",
       "categoria": "Gabinetes",
       "mlb": "MLB39371834",
-      "entrouEm": "2026-12-21",
-      "precoAntigo": 229.9
+      "entrouEm": "2026-12-21"
     },
     {
       "titulo": "Mouse sem fio Redragon King Ultra M999 preto com base de carregamento Tri-mode",
@@ -1325,13 +1327,12 @@
     {
       "titulo": "Mouse Gamer Dual-mode 2.4g Bluetooth 1600 Dpi Estampa Branco",
       "link": "https://meli.la/1egwSjD",
-      "preco": 72,
+      "preco": 30,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_628298-MLA118786919355_102026-F.jpg",
       "descricao": "Mouse Gamer Dual-Mode com estampa decorativa.",
       "categoria": "Periféricos",
       "mlb": "MLB80248155",
-      "entrouEm": "2026-12-21",
-      "precoAntigo": 99
+      "entrouEm": "2026-12-21"
     },
     {
       "titulo": "Cabo Usb-c Para Hdmi Adaptador Conversor 4k 30hz Tipo C 2m Monitor E Tv Para Macbook Notebook Celular Macho - Yuso",
@@ -1412,7 +1413,7 @@
     {
       "titulo": "Memória RAM Verde 8GB PC4-2666V Smart",
       "link": "https://meli.la/1czh74a",
-      "preco": 331.38,
+      "preco": 335.77,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_817818-MLA107002568235_022026-F.jpg",
       "descricao": "Memoria Smart 8 Gb Ddr4 Pc4 2666v Sf4641g8ck8iehlsbg de Note Memória para Laptop DDR4 8GB (1024Mbx8) 2666 MHz CL17 1.2v Esta memória RAM SODIMM de 8 GB é ideal para notebooks,…",
       "categoria": "Memória",
@@ -1508,8 +1509,8 @@
     {
       "titulo": "Teclado Mecânico Ajazz Ak820 75% Hot Swappable Retroiluminado Preto",
       "link": "https://meli.la/1agJSDZ",
-      "preco": 221.88,
-      "precoAntigo": 229.56,
+      "preco": 229.12,
+      "precoAntigo": 299,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_666965-MLA118949722611_102026-F.jpg",
       "descricao": "Teclado Mecânico Ajazz AK820 75% C/ Fio Red Switch US Layout - Preto O Teclado Mecânico Ajazz AK820 é a escolha ideal para gamers e profissionais que buscam um desempenho…",
       "categoria": "Periféricos",
@@ -1563,8 +1564,8 @@
     {
       "titulo": "Roteador TP-Link Aginet EX521 Wi-Fi 6 AX3000 Gigabit Dual Band Com EasyMesh",
       "link": "https://meli.la/25P8Lxu",
-      "preco": 219.99,
-      "precoAntigo": 319.9,
+      "preco": 222.98,
+      "precoAntigo": 329,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_998663-MLA95680409180_102025-F.jpg",
       "descricao": "Roteador TP-Link EX521 WI-FI 6 AX3000 Dual Band 2.4/ 5 GHz - EX521 Wi-Fi 6 Dual Band: velocidades de até 3Gbps, sendo 2402 Mbps em 5 GHz e 574 Mbps em 2,4 GHz.* Cobertura…",
       "categoria": "Rede",
@@ -1636,7 +1637,7 @@
     {
       "titulo": "Water Cooler Kalkan Aura Digital 240mm Argb Tela Lcd Preto",
       "link": "https://meli.la/2FQyypo",
-      "preco": 278.2,
+      "preco": 300.35,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_972292-MLA113726924165_062026-F.jpg",
       "descricao": "Water Cooler Kalkan Aura Digital 240mm ARGB Preto, modelo KLK00100.",
       "categoria": "Refrigeração",
@@ -1679,7 +1680,7 @@
       "titulo": "Cadeira Gamer Pluggei Select Zenith Com Som Bluetooth e Massageador USB",
       "link": "https://meli.la/2CBj1Tx",
       "preco": 958.9,
-      "precoAntigo": 2000,
+      "precoAntigo": 1300,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_786491-MLA117753192732_102026-F.jpg",
       "descricao": "CADEIRA GAMER PLUGGEI SELECT ZENITH T4M4 – LANÇAMENTO 2027 COM SOM BLUETOOTH E MASSAGEADOR LOMBAR USB LANÇAMENTO 2027 – A ZENITH T4M4 EVOLUIU!",
       "categoria": "Cadeiras",
@@ -1695,17 +1696,6 @@
       "descricao": "Placa de Vídeo Revenger GeForce 4GB DDR5 128 Bits Eleve a experiência visual do seu computador com a Placa de Vídeo GeForce GTX960 4GB DDR5.",
       "categoria": "Placas de vídeo",
       "mlb": "MLB40586105",
-      "entrouEm": "2026-12-21"
-    },
-    {
-      "titulo": "Memória RAM CryoStorm Core S3200 8GB DDR4 3200MHz CL19 Desktop Preto",
-      "link": "https://meli.la/1Quwosg",
-      "preco": 589.98,
-      "precoAntigo": 788.46,
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_685563-MLA120883122904_112026-F.jpg",
-      "descricao": "A memória RAM CryoStorm Core S3200 de 8 GB foi pensada para desktops que precisam de um ganho consistente de resposta no dia a dia.",
-      "categoria": "Memória",
-      "mlb": "MLB84725571",
       "entrouEm": "2026-12-21"
     },
     {
@@ -1743,8 +1733,7 @@
     {
       "titulo": "1 Cabo Rca 1 Metro 1m 1 M Blindado Cabos Dupla Blindagem Som Automotivo",
       "link": "https://meli.la/1SMeq8V",
-      "preco": 23,
-      "precoAntigo": 33.9,
+      "preco": 24.75,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_735379-MLA123831830379_122026-F.jpg",
       "descricao": "Alumínio e aço, a malha Trançada em cobre com alumínio altamente condutivo, Ideal para uso em som automotivo em amplificadores, crossovers, processadores, aparelhos de DVD,…",
       "categoria": "Cabos",
@@ -1765,8 +1754,8 @@
     {
       "titulo": "Cadeira Pc Gamer Giratória Ergonômica Couro Com Descanso Cor Azul",
       "link": "https://meli.la/1gE5PAU",
-      "preco": 489.99,
-      "precoAntigo": 715.4,
+      "preco": 474.99,
+      "precoAntigo": 539.99,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_997000-MLA99465468198_112025-F.jpg",
       "descricao": "A Cadeira Gamer foi desenvolvida para proporcionar conforto e praticidade durante jogos, trabalho ou estudos.",
       "categoria": "Cadeiras",
@@ -1776,12 +1765,13 @@
     {
       "titulo": "Processador Amd Ryzen 5 3400g 4.2ghz Am4 4c 8t Cache 6mb",
       "link": "https://meli.la/1Qm5no6",
-      "preco": 699.59,
+      "preco": 751.9,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_618365-MLA99036563874_112025-F.jpg",
       "descricao": "Acompanha cooler",
       "categoria": "Processadores",
       "mlb": "MLB62542915",
-      "entrouEm": "2026-12-21"
+      "entrouEm": "2026-12-21",
+      "precoAntigo": 878
     },
     {
       "titulo": "Processador Intel Xeon E5-2667 V4 3.2GHz Turbo 3.6GHz 8 Núcleos FCLGA2011-3",
@@ -1869,19 +1859,19 @@
     {
       "titulo": "Fone De Ouvido Headset Gamer Havit H2002d P3 Para PS3/PS4/PS5/XBOX/PC Cor Preto",
       "link": "https://meli.la/1tEjBCG",
-      "preco": 196.66,
+      "preco": 188.49,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_759854-MLA99487952684_112025-F.jpg",
       "descricao": "Headset Gamer Havit H2002D Aparência e textura proporcionais, simples e generosas.",
       "categoria": "Áudio",
       "mlb": "MLB15345937",
       "entrouEm": "2026-12-21",
-      "precoAntigo": 329
+      "precoAntigo": 199.99
     },
     {
       "titulo": "Placa de Vídeo VXpro Geforce G210 1GB DDR3 HDMI VGA DVI Nvidia",
       "link": "https://meli.la/1jfK2qe",
-      "preco": 145.09,
-      "precoAntigo": 159,
+      "preco": 138.59,
+      "precoAntigo": 199,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_731450-MLA99965233005_112025-F.jpg",
       "descricao": "PLACA DE VÍDEO VXPRO NVIDIA GEFORCE G210LP, 1GB, DDR3, 64BIT A Placa de Vídeo VXpro NVIDIA GeForce G210LP é a escolha ideal para quem busca uma placa de vídeo de alta qualidade…",
       "categoria": "Placas de vídeo",
@@ -1911,18 +1901,18 @@
     {
       "titulo": "Fonte ATX 500W Fortrek Crusader Para PC Gamer Bivolt",
       "link": "https://meli.la/1zNbjQr",
-      "preco": 131.6,
+      "preco": 118.79,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_652216-MLA119567769937_102026-F.jpg",
       "descricao": "Fonte para montar ou renovar o PC sem complicação: a Crusader 500W da Fortrek trabalha com entrada bivolt manual e cooler de 120 mm.",
       "categoria": "Fontes",
       "mlb": "MLB19907986",
-      "entrouEm": "2026-12-21"
+      "entrouEm": "2026-12-21",
+      "precoAntigo": 134.99
     },
     {
       "titulo": "Water Cooler TGT Spartel V2 Preto Rainbow 240mm com TDP 260W",
       "link": "https://meli.la/14biLii",
-      "preco": 182.93,
-      "precoAntigo": 299.99,
+      "preco": 234.16,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_757080-MLA106473970042_022026-F.jpg",
       "descricao": "WATER COOLER TGT SPARTEL V2, RAINBOW, 240MM _________ O TGT Spartel V2 é a solução definitiva para quem busca alto desempenho térmico e um visual de tirar o fôlego!",
       "categoria": "Refrigeração",
@@ -1996,12 +1986,13 @@
     {
       "titulo": "Placa De Vídeo Nvidia Msi Geforce 5060 8gb shadow 2x oc Edition",
       "link": "https://meli.la/2ufGKcy",
-      "preco": 4683.16,
+      "preco": 3519.23,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_901198-MLA99972929477_112025-F.jpg",
       "descricao": "A Placa de Vídeo MSI RTX 5060 8GB GDDR7 128 Bits Shadow 2X OC foi desenvolvida para oferecer alto desempenho em jogos, criação de conteúdo e aplicações gráficas.",
       "categoria": "Placas de vídeo",
       "mlb": "MLB51032833",
-      "entrouEm": "2026-12-21"
+      "entrouEm": "2026-12-21",
+      "precoAntigo": 3799
     },
     {
       "titulo": "Placa Mãe Ddr3 1155 B75 Gigabit Bluecase Vga Hdmi Usb 3.0 M.2",
@@ -2068,12 +2059,13 @@
     {
       "titulo": "Teclado Membrana Gamer Redragon Karura 2 Português Brasil Preto com RGB de 7 Cores",
       "link": "https://meli.la/1deqAmq",
-      "preco": 89.9,
+      "preco": 102.8,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_663456-MLA96664146464_112025-F.jpg",
       "descricao": "Características: - Teclado full size slim para usuários que não podem ficar sem o teclado numérico em jogos ou durante uso diário.",
       "categoria": "Periféricos",
       "mlb": "MLB9505170",
-      "entrouEm": "2026-12-21"
+      "entrouEm": "2026-12-21",
+      "precoAntigo": 157.92
     },
     {
       "titulo": "Cabo Audio Estéreo P2 Para 2 P10 Mono 5m Vention Barhj",
@@ -2186,13 +2178,13 @@
     {
       "titulo": "Cadeira Gamer Escritório Arcalli Ergonômica Profissional Cor Branco",
       "link": "https://meli.la/2gsAeUb",
-      "preco": 543.51,
+      "preco": 510.57,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_909895-MLA99942594147_112025-F.jpg",
       "descricao": "Cadeira Gamer Arcalli Profissional Reclinável Ergonômica com Apoio para Pernas, Almofadas Lombar e Cervical.",
       "categoria": "Cadeiras",
       "mlb": "MLB53364076",
       "entrouEm": "2026-12-21",
-      "precoAntigo": 585
+      "precoAntigo": 549
     },
     {
       "titulo": "Cabo HDMI para DVI 1,8m Bidirecional Full HD Banhado a Ouro da Yuso",
@@ -2259,12 +2251,13 @@
     {
       "titulo": "Memória Ram Para PC Ddr4 3200mhz CL16 8gb 1x8gb Adata Xpg Spectrix D35g AX4U32008G16A-SBKD35G U-dimm Gamer RGB",
       "link": "https://meli.la/1d8KpTj",
-      "preco": 692.93,
+      "preco": 669.99,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_765352-MLA99964409185_112025-F.jpg",
       "descricao": "Se você perceber que seu computador está com baixo desempenho ou que sua capacidade não se adapta às suas necessidades de uso, é hora de renovar sua RAM.",
       "categoria": "Memória",
       "mlb": "MLB32947978",
-      "entrouEm": "2026-12-21"
+      "entrouEm": "2026-12-21",
+      "precoAntigo": 900.54
     },
     {
       "titulo": "Fonte Alimentacao Preta 650w Gamemax Gp650 80 Plus Bronze Cor Preto",
@@ -2289,8 +2282,8 @@
     {
       "titulo": "Monitor Gamer Samsung Com Tela De 27 165hz E Resolução Qhd+ Preto",
       "link": "https://meli.la/2dGAoV8",
-      "preco": 954.4,
-      "precoAntigo": 1999,
+      "preco": 949.87,
+      "precoAntigo": 1499,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_929601-MLA99994006017_112025-F.jpg",
       "descricao": "SAIA DO FULL HD E ENTRE NO QHD Samsung Odyssey G5 27\" — QHD 165Hz Sua experiência de jogo muda quando você tem mais definição, mais fluidez e uma tela feita para envolver você…",
       "categoria": "Monitores",
@@ -2321,13 +2314,12 @@
     {
       "titulo": "Roteador TP-Link TL-WR829N Wi-Fi N300 2,4 GHz",
       "link": "https://meli.la/3456mEP",
-      "preco": 71.41,
+      "preco": 76,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_917488-MLA104996550450_012026-F.jpg",
       "descricao": "Roteador Wi-Fi Multimodo 300 Mbps A velocidade Wi-Fi de 300 Mbps é ideal para tarefas diárias, incluindo navegação, envio de email e transmissão de vídeo O IPTV suporta IGMP…",
       "categoria": "Rede",
       "mlb": "MLB64830622",
-      "entrouEm": "2026-12-21",
-      "precoAntigo": 107.9
+      "entrouEm": "2026-12-21"
     },
     {
       "titulo": "Cabo Extensor 50cm Extensão P2 Macho Fêmea Áudio Vention",
@@ -2414,7 +2406,7 @@
     {
       "titulo": "Suporte De Mesa Para Headset Fone De Ouvido Headphone Gamer Minimalista Preto",
       "link": "https://meli.la/2iAmUxS",
-      "preco": 19.3,
+      "preco": 19.19,
       "precoAntigo": 34.9,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_733269-MLA111916900030_062026-F.jpg",
       "descricao": "Organize seu setup com estilo e praticidade!",
@@ -2425,12 +2417,13 @@
     {
       "titulo": "Mini Modem Roteador Lte 4g Portátil Wifi 150mbp Branco",
       "link": "https://meli.la/2RL5SeF",
-      "preco": 169.96,
+      "preco": 150,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_837485-MLA109735994545_032026-F.jpg",
       "descricao": "Roteador Portátil 4G LTE Wi-Fi 150Mbps Conectividade estável e alta velocidade em qualquer lugar.",
       "categoria": "Rede",
       "mlb": "MLB67391043",
-      "entrouEm": "2026-12-21"
+      "entrouEm": "2026-12-21",
+      "precoAntigo": 169.96
     },
     {
       "titulo": "Cabo Adaptador Converso Displayport P/ Dvi Macho 1,80 M Cor Preto",
@@ -2542,8 +2535,8 @@
     {
       "titulo": "Teclado Mecânico 60% Vinik Anihi Red Switch RGB ABNT2 USB Preto",
       "link": "https://meli.la/2AZDxrv",
-      "preco": 97.67,
-      "precoAntigo": 199.9,
+      "preco": 99.99,
+      "precoAntigo": 148.9,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_777365-MLA99950759315_112025-F.jpg",
       "descricao": "Com switches mecânicos Red, o Anihi proporciona uma digitação suave, linear e silenciosa, sem feedback tátil, ideal para quem busca velocidade e conforto em longas sessões de…",
       "categoria": "Periféricos",
@@ -2604,16 +2597,6 @@
       "entrouEm": "2026-12-22"
     },
     {
-      "titulo": "Placa De Video GeForce RTX 5060 8Gb Asus Dual Oc Edition",
-      "link": "https://meli.la/32vUNT6",
-      "preco": 4199.59,
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_831157-MLA116077379846_092026-F.jpg",
-      "descricao": "- Marca : ASUS - Modelo : Dual GeForce RTX 5060 8GB GDDR7 OC Edition Advanced - P/N : DUAL-RTX5060-O8G-A - UPC : 199291627468 - EAN : 4711636627467 - Chipset : NVIDIA GeForce…",
-      "categoria": "Placas de vídeo",
-      "mlb": "MLB79221780",
-      "entrouEm": "2026-12-22"
-    },
-    {
       "titulo": "Placa-mãe Am4 Msi B550m A Pro Msi",
       "link": "https://meli.la/2CewXmu",
       "preco": 616.96,
@@ -2637,8 +2620,8 @@
     {
       "titulo": "Monitor Gamer Philips Evnia 27'' Ips 144Hz 0.5ms Fhd27m2n3200nf Preto",
       "link": "https://meli.la/2A2NtXz",
-      "preco": 745.5,
-      "precoAntigo": 1279,
+      "preco": 676.42,
+      "precoAntigo": 1149,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_997395-MLA114299889989_072026-F.jpg",
       "descricao": "Monitor Gamer Philips Evnia 27\", Full HD, IPS, 144Hz, 0,5ms, HDR, G-Sync, 27M2N3200NF/57 O Monitor Gamer Philips Evnia 27M2N3200NF/57 foi desenvolvido para entregar imagens…",
       "categoria": "Monitores",
@@ -2724,7 +2707,7 @@
       "titulo": "Roteador Huawei AX2S WiFi 6 Mesh+ Banda Dupla AX1500 com Controle Parental e 4 Antenas Externas",
       "link": "https://meli.la/1Z28fJU",
       "preco": 169,
-      "precoAntigo": 499,
+      "precoAntigo": 180,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_761101-MLA114281663137_072026-F.jpg",
       "descricao": "Especificações Técnicas.: Marca: Huawei Modelo: AX2S WS7000 Código referência: 35932 Especificações: - Padrão de transmissão: - 802.11ax/ac/a/n 2 × 2 e - 802.11b/g/n 2 × 2,…",
       "categoria": "Rede",
@@ -2786,12 +2769,13 @@
     {
       "titulo": "ROTEADOR WIRELESS WI-FORCE PORTA FAST WIFI W4-300S INTELBRAS",
       "link": "https://meli.la/1YDWoY5",
-      "preco": 195.9,
+      "preco": 128.54,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_933841-MLA107738403562_032026-F.jpg",
       "descricao": "ITENS INCLUSOS: 01 ROTEADOR W4 300S =========================== DESCRIÇÃO: Facilidade na palma da mão Com o App Meu Wi-Fi Intelbras, gerencie sua rede facilmente, mesmo de…",
       "categoria": "Rede",
       "mlb": "MLB49674651",
-      "entrouEm": "2026-12-27"
+      "entrouEm": "2026-12-27",
+      "precoAntigo": 188.69
     },
     {
       "titulo": "Fonte Corsair CX650, 650W, 80 plus bronze, Preto",
@@ -2817,13 +2801,12 @@
     {
       "titulo": "SSD Samsung 990 PRO 1TB, M.2 2280, NVMe PCIe Gen 4.0x4, MLC V-NAND, Leitura até 7450MB/s, Gravação até 6900MB/s, Modelo MZ-V9P1T0B/AM",
       "link": "https://meli.la/18vVHaP",
-      "preco": 2245.78,
+      "preco": 2099.75,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_953130-MLA119129462154_112026-F.jpg",
       "descricao": "Descrição do produto O SSD Samsung 990 PRO 1TB atinge o desempenho máximo do PCIe 4.0 x4 com controle térmico inteligente e excelente eficiência energética.",
       "categoria": "Armazenamento",
       "mlb": "MLB23074847",
-      "entrouEm": "2026-12-27",
-      "precoAntigo": 2495
+      "entrouEm": "2026-12-27"
     },
     {
       "titulo": "Placa De Vídeo Soyo Radeon Rx580 8gb 256bit Gddr5 Hdmi Gamer",
@@ -2839,7 +2822,7 @@
     {
       "titulo": "Processador Intel Core i5-4570 3.6GHz 4 núcleos Gráfico HD 4600 LGA 1150",
       "link": "https://meli.la/2hf5bcN",
-      "preco": 200.8,
+      "preco": 200.99,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_760190-MLA99442057416_112025-F.jpg",
       "descricao": "PROCESSADOR INTEL CORE I5 4570 3.20GHZ 6MB - LGA 1150 - 4ª GERAÇÃO OEM Características principais Marca: Intel Linha: Core i5 Modelo: i5-4570 Outras características Tipos de…",
       "categoria": "Processadores",
@@ -2893,7 +2876,7 @@
     {
       "titulo": "Suporte Headset Gamer Headphone Fone Ouvido Reforçado Mesa Cor Branco",
       "link": "https://meli.la/13Cb7UE",
-      "preco": 18.9,
+      "preco": 19.9,
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_941570-MLA100101629781_122025-F.jpg",
       "descricao": "Descrição do Produto: •Marca: PEKO •Modelo: Suporte Reforçado para Headset Gamer / Headphone (fixação embaixo da mesa) •Material: Plástico robusto e durável •Cores Disponíveis:…",
       "categoria": "Áudio",
@@ -2952,7 +2935,7 @@
     "Ryzen 7 7800X3D": "",
     "Ryzen 7 9800X3D": {
       "link": "https://meli.la/26QAHjW",
-      "preco": 2867.7
+      "preco": 2969.37
     },
     "Core i7-14700K": "",
     "Placa-mãe AM5 B650": {
