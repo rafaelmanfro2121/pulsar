@@ -436,5 +436,32 @@
       "mlb": "MLB79731450",
       "entrouEm": "2026-12-22"
     }
+  },
+  {
+    "quando": "2027-01-01",
+    "oferta": {
+      "titulo": "SSD Kingston NV3 1TB M.2 2280 PCIe 4.0 NVMe 6000 MB/s",
+      "link": "https://meli.la/2WSACDE",
+      "preco": 1099.69,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_930129-MLU78451929490_082024-F.jpg",
+      "descricao": "SSD Kingston NV3 1TB M.2 2280 PCIe NVMe 4.0 - Leitura 6000MB/s, Gravação 4000MB/s - SNV3S-1000G Leve o desempenho do seu PC ou notebook a outro nível com o SSD Kingston NV3 1TB!",
+      "categoria": "Armazenamento",
+      "mlb": "MLB39766120",
+      "entrouEm": "2026-12-21"
+    }
+  },
+  {
+    "quando": "2027-01-01",
+    "oferta": {
+      "titulo": "Repetidor de Sinal Wi-Fi 1200Mbps 6 Antenas 2.4GHz para Longo Alcance Roteador Wireless Amplificador de Sinal Alta Estabilidade Fácil Instalação Eletromind",
+      "link": "https://meli.la/18hcXS4",
+      "preco": 67.1,
+      "precoAntigo": 139.8,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_797870-MLA118136322540_102026-F.jpg",
+      "descricao": "REPETIDOR DE SINAL WI-FI 1200 MBPS COM 6 ANTENAS Cansado de perder o sinal no quarto, no escritório ou perto da TV?",
+      "categoria": "Rede",
+      "mlb": "MLB78854065",
+      "entrouEm": "2026-12-21"
+    }
   }
 ]
